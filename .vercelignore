@@ -1,0 +1,9 @@
+data/
+private/
+output/
+tests/
+committee_review/
+*.zip
+*.csv
+*.xlsx
+.env*

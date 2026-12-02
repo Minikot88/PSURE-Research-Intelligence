@@ -1,0 +1,10 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "buildCommand": "node scripts/check-deployment.mjs",
+ "outputDirectory": "public",
+ "regions": ["sin1"],
+ "functions": {"api/index.mjs": {"includeFiles":"{deployment,assets,public}/**","excludeFiles":"{private,data,output,tests,committee_review}/**","maxDuration":60}},
+ "rewrites": [{"source":"/api/:path*","destination":"/api/index"}],
+ "headers": [{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Content-Security-Policy","value":"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"}]}]
+}

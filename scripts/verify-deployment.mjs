@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+process.env.PSURE_DEPLOYMENT = '1';
+const {handler,engine} = await import('../server.mjs');
+async function request(url,method='GET') {
+ let status,body;
+ await handler({url,method,headers:{host:'psure.example.com'}},{setHeader(){},writeHead(s){status=s;},end(value){body=value;}});
+ return {status,body:JSON.parse(body)};
+}
+const meta=await request('/api/meta');
+assert.equal(meta.status,200);assert.equal(meta.body.reviewWritable,false);assert.equal(meta.body.displayNamesAvailable,false);assert.ok(!meta.body.token);
+const routes=['overview','strategic','network','match?q=food+safety','team?skills=food+safety','landscape?intelligence=2&area=FA10','explorer?intelligence=2&area=FA10','researchers?intelligence=2&area=FA10','geography?intelligence=2&area=FA10','topic-collaboration?intelligence=2&area=FA10','project?id='+engine.projects[0].PSU_PROJECT_ID];
+for(const route of routes){const r=await request('/api/'+route);assert.equal(r.status,200,route);assert.ok(!r.body.error,route);}
+assert.equal((await request('/api/review','POST')).status,405);
+assert.deepEqual((await request('/api/reviews')).body,[]);
+for(const path of ['/private/a.csv','/data/projects.csv','/deployment/snapshot.json.gz','/output/reviews.jsonl'])assert.equal((await request(path)).status,404);
+const report={status:'PASS',projects:engine.projects.length,routes:routes.length,readOnly:true,privatePathsDenied:true};
+fs.mkdirSync('output',{recursive:true});fs.writeFileSync('output/vercel-deployment-check.json',JSON.stringify(report,null,2));console.log(report);
