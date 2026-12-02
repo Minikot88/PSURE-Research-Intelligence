@@ -9,3 +9,6 @@
 .topic-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px;margin:18px 0}.topic-cards button{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;padding:18px;white-space:normal;overflow-wrap:anywhere;background:#f6fafb}.topic-cards strong{font-size:16px}.topic-cards small{font-size:11px;color:#526d80}.evidence-scope select{min-width:280px;max-width:100%}.evidence-scope label{display:flex;align-items:center;gap:16px;flex-wrap:wrap}#themeChoice{max-width:100%;margin:8px 0}#landscapeDetail td{overflow-wrap:anywhere}
 
 .topic-group{border:1px solid #d3e1e6;border-radius:8px;padding:10px;background:#f8fbfc}.topic-group>button{width:100%}.topic-group details button{display:block;margin:5px 0;max-width:100%;font-size:12px}.topic-group summary{padding:9px;cursor:pointer}
+
+/* v0.8.1 committee presentation only */
+nav button:disabled{opacity:.42;cursor:not-allowed}nav button:disabled:hover{background:transparent}.data-scope{font-size:13px;line-height:1.6;color:#456277;background:#eef6f7;border-left:3px solid #138780;padding:10px 14px;margin:12px 0}

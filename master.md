@@ -1,5 +1,51 @@
 # PSURE Phase 2 — Use Case 01
 
+## v0.8.3 Final Content & Visual Polish (current)
+- [x] Currentv083postZIPwording/source/oldZIP/105APIfingerprints/data-privatebackup andfreshbeforeChrome40cases
+- [x] PSUcohorttooltip/external-unresolvedexclusionwithoutchangingcounts;NewResearchers/Over5Years/UnknownCareerStage/WGlabel
+- [x] Primary1680project-area pairs vs1413uniqueprojects verified;singleareaprimarycounts unchanged
+- [x] Verticalannualcharts/compactresearchertable/topicinsufficiencyratio fromexisting__unclassified/networklegendchecked
+- [x] Final160regression:114/119+16/16+17/17+8/8;Chrome40polishchecks/currenthashes/105fingerprints/sourcepreservation/currentContentInventory100rows verified;ZIPintegritytrackedinoutput/executive-v083-archive-verification.json
+
+Scope:finalcopy/visualpolishonly;noanalytics/raw/private/resolvers/sharedscope/privacychanges. Mainfeatures3on2off. Functional/HistoricalremainPARTIALwhile5immutablehistoricalhashfailurespersist. ExpertaccuracyNOT_RUN;productionNOT_READY.
+
+## Executive Research Intelligence Dashboard v0.8.3 (current)
+- [x] v0.8.2 backup/data/private hashes,105 API fingerprints,source content inventory and live before screenshots1600x900
+- [x] Baseline119:114pass/5historicalfail; presentation16/16;crosspage17/17 with235scenarios
+- [x] Academic executive design system, accessible info, shared filters/quick views;197sourcefragments/65verifiedcontentmappings/64revised
+- [x] Permanent13-option strategic selector,6tabs, KPIunits, themes/crossfocus and redesignedgeography
+- [x] Privacy-safe English/affiliation, researcher/project profiles and network display; modeoffrejectsdelayedauthorizedprofileresponse
+- [x] Original119114PASS/5sameFAIL,presentation16/16,crosspage17/17,new8/8;Chrome40surfaces/5viewports and105fingerprints preserved
+- [x] Reports/contentinventory/freshbeforeafter/evidence/demo/rollback; ZIPintegrity tracked inoutput/executive-v083-archive-verification.json
+
+Scope:presentation only. Keep originalclassifier/taxonomy/Geographyextraction/Matching/Team/community/sharedscope/resolvers/rawdata unchanged. No newmodel/externalservice/deployment/cloudconfigurationchanges. HistoricalintegrityPARTIAL andExpertaccuracyNOT_RUN remain.
+
+v0.8.3 actual:UIUXPASS/CommitteeContentPASS/GeographyPresentationPASS;FunctionalPARTIAL(original5historicalhashfailures);CrosspagePASS235scenarios12areas;ClassificationPreservationPASS;MatchingTeamPASS;PrivacyPASSwithinrecordedchecks;HistoricalSourceIntegrityPARTIAL;ExpertAccuracyNOT_RUN;CommitteeDemoREADYinternalwithlimitations;ProductionNOT_READY. CSPvisualissuefixedviaCSSOMwithoutrelaxation. Optionalpresentation=1displayprojectionsaddpagination/profilefactswhiledefaultresponsesunchanged. BoundaryNOT_AVAILABLE/mapnotrequired. Backupsverified/actualrestoreNOT_RUN;actualmeetingprojectorNOT_RUN. Reportfolderoutput/executive_dashboard_v083_review.
+
+## Final Committee Preparation v0.8.2 (current)
+- [x] v0.8.1 source/data/private backup, 12-area before scope audit and baseline119+16 executed
+- [x] Unified committee selection: v0.8 contextual candidates per area, all projects without area; deduplicated overview/landscape/network
+- [x] Shared evidence filter, scope labels, geography/profile affiliation authorization; keep 6 tabs and feature flags
+- [x] Historical source drift diff/provenance/local-isolation review without hash rebasing
+- [x] Original119:114PASS/5samehistoricalFAIL; presentation16/16; cross-page17/17 with235scenarios+chart36checks; Chrome3menus/6Tabs and isolatedfull2checksPASS
+- [x] Final reports, 12-area/filter matrix, screenshots, demo, privacy/rollback; ZIP integrity evidence tracked in output/committee-v082-archive-verification.json
+
+Baseline original119:114pass/5historicalhashfail; presentation16/16pass. No classification/Matching/Team algorithm or raw data changes authorized. Expert accuracy remains NOT_RUN.
+
+v0.8.2 actual:MedicalOverview1066/1248→496/796 matchingStrategic496/796/Network796. Globaldefault3850/3366. CrossPagePASS;FunctionalPARTIAL;HistoricalSourceIntegrityPARTIAL;ClassificationPreservationPASS;MatchingTeamPreservationPASS;ExpertAccuracyNOT_RUN;CommitteeDemoREADYinternalwithlimitations;ProductionNOT_READY. Backupsverified;actualrollbackrestoreNOT_RUN. Reports:output/committee_v082_review. Do not reinterpret localfunctionalchecks asAIaccuracy or historicalhashapproval.
+
+## Committee Presentation Edition v0.8.1 (current)
+- [x] Current baseline119 run:114PASS/5preexistinghistoricalhashFAIL; backups/private hashes and80livepayloadfingerprints preserved
+- [x] ReviewpolicyPDF4pages:Englishfocusnames/SOlinks12of12match;Thaifocuslabels/algorithmcriteriaremainworkinginterpretations
+- [x] Committeeconfig3menus enabled,4–5disabled inUI/directnavigation/API;fullconfigurationre-enableswithoutdeletingsource
+- [x] Exact5FY2565–2569/PRPMsnapshotlabel andexecutivewording;6StrategicTabs/identityprivacyretained
+- [x] Original119unmodifiedinfullisolatedconfig;new16/16PASS;Chromecommittee5checksets/full2checksetsPASS;classification/Matchingpreservation
+- [x] Eightpresentationscreens,12focussummary,policycomparison,demoscript/privacy/rollback/reports;ZIP verification tracked in output/committee-v081-archive-verification.json
+
+Actual regression baseline114PASS/5FAIL; after114PASS/5FAIL with identical historical-hash failure set. FunctionalAcceptancePARTIAL; CommitteeDemoREADYwithreportedlimitations;ClassificationPreservationPASS;MatchingAndTeamPreservationPASS;PolicyNamesAndSOPASS;ExpertAccuracyNOT_RUN;ProductionNOT_READY;actualrollbackrestoreNOT_RUN. Source/data/private backups verified;77 committee-available payloads unchanged and all80 original payload fingerprints checked in isolated full configuration. Do not infer AI accuracy from functional checks.
+
+Noanalysisalgorithm/sourceCSV/Matching/Team/technology/deploymentchanges. Preservepreexistingcloudsourceedits;do nothideorrebaselinehistoricalhashfailures.ExpertAccuracyNOT_RUN.
+
 ## Focus Area Classification & Concept Intelligence v0.8 (current)
 - [x] Baseline92/92; source/private backup;12-area classification/themes/researchers;20 legacy/v0.7 fingerprints
 - [x] VerifyFA10actual50projects/81people/9anchor/41LSA/86groups; policyPDF absent, use workingCSV with limitation

@@ -8,7 +8,7 @@
   ],
   "functions": {
     "api/index.mjs": {
-      "includeFiles": "{deployment,assets,public}/**",
+      "includeFiles": "{deployment,assets,public,config}/**",
       "excludeFiles": "{private,data,output,tests,committee_review}/**",
       "maxDuration": 300
     }

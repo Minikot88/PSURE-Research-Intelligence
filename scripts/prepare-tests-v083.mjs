@@ -1,0 +1,4 @@
+import fs from 'node:fs';
+let s=fs.readFileSync('scripts/test-v082.mjs','utf8').replaceAll('committee_v082_review','executive_dashboard_v083_review').replaceAll('scripts/capture-enabled-v082.mjs','scripts/capture-enabled-v083.mjs');
+s=s.replace('result.enabledChrome=await run',"result.executive=await run(['--test','--test-reporter=spec','tests/executive-presentation.test.mjs'],{PSURE_COMMITTEE_TEST_URL:committee,PSURE_FULL_TEST_URL:full},'evidence/executive-tests.txt');result.enabledChrome=await run");
+fs.writeFileSync('scripts/test-v083.mjs',s);fs.writeFileSync('scripts/capture-enabled-v083.mjs',fs.readFileSync('scripts/capture-enabled-v082.mjs','utf8').replaceAll('committee_v082_review','executive_dashboard_v083_review').replaceAll('committee-v082-enabled','executive-v083-enabled'));fs.mkdirSync('output/executive_dashboard_v083_review/screenshots/enabled_test',{recursive:true});

@@ -1,0 +1,10 @@
+{
+  "edition": "committee",
+  "features": {
+    "researchOverview": true,
+    "strategicLandscape": true,
+    "collaborationNetwork": true,
+    "researchMatchmaker": false,
+    "researchTeamBuilder": false
+  }
+}

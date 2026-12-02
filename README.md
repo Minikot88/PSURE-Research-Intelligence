@@ -1,5 +1,55 @@
 # PSURE Phase 2 — Local Interactive Prototype
 
+## v0.8.3 Final Content & Visual Polish (current)
+
+คงธีม/เมนู/6Tabsเดิม ปรับศัพท์เป็นจำนวนนักวิจัย PSU และคู่ความร่วมมือภายใน PSU ตามประวัติการร่วมโครงการ2565–2569 ไม่ใช่การยืนยันสถานะบุคลากรปัจจุบันจากHR คง New Researchers / Over 5 Years / งานวิจัยรายจังหวัด และใช้ Unknown Career Stage สำหรับข้อมูลอายุงานไม่เพียงพอ
+
+KPIภาพรวม “ความเชื่อมโยงกับหมุดหมายหลัก” 1,680 มีหน่วยคู่โครงการ–หมุดหมายประเภทPrimary (จำนวนโครงการไม่ซ้ำที่มีPrimaryคือ1,413) เลือกหมวดเดียวคงprimaryprojectcountเดิม ปรับกราฟรายปีเป็นแท่งแนวตั้ง ย่อช่องว่างตารางนักวิจัย และแสดงสัดส่วนโครงการที่หลักฐานระบุResearchTopicยังไม่พอจากกลุ่ม__unclassifiedเดิม ไม่เปลี่ยนalgorithmหรือสร้างข้อมูล
+
+ReviewFolder/ZIPเดิมอัปเดตเป็นฉบับFinalPolishพร้อมContentInventoryที่ตรวจเทียบruntimeแล้วและภาพใหม่ Backupsource/ZIPก่อนpolishอยู่output/executive_dashboard_v083_polish_baseline เฉพาะเครื่อง วิธีคืนpre-polishv0.8.3ใน10_ROLLBACK.md ไม่ใช่การย้อนv0.8.2 Startup/node/flagsเหมือนเดิม;Ctrl+F5เพื่ออ่านUIใหม่ Original5historicalhashfailuresคงเดิม ไม่แก้expectedhashes/production/cloud/data/private
+
+## Executive Research Intelligence Dashboard v0.8.3 (current)
+
+Committee Edition ใช้ design system สี Navy/Teal, Segoe UI/Tahoma ในเครื่อง, KPI พร้อมหน่วย และ information popovers แทนข้อความเทคนิคยาว หน้า Strategic คง6tabIDsเดิม แสดง13ตัวเลือก (ทั้งหมด+12หมุดหมาย) ตลอด พร้อมสีหมวดเดียวกันทุกหน้าและquick views ใช้ตัวกรองเดิม ไม่มีexternalfonts/CDN
+
+Research Geography แสดงcoverage/provincebars/top10/table/context/provinceprofile/หลักฐานที่เปิดดูรายละเอียดได้ และนักวิจัยแบบแบ่งหน้า10คน ไม่สร้างแผนที่เมื่อไม่มีverifiedboundary. API geography/profile มี opt-in `presentation=1` เพื่อเพิ่มข้อมูลสำหรับหน้าจอและpaginationจากผลเดิม Defaultresponseเดิมและ105fingerprintsคงเดิม ไม่เปลี่ยน extraction, scope/classifier, taxonomy, ranking, community, Matching/Team หรือข้อมูลต้นฉบับ
+
+เปิดจากrootด้วย `PSURE_PRESENTATION_EDITION=committee`, `PSURE_INTERNAL_PRESENTATION=1`, `VERCEL=0`, `PSURE_DEPLOYMENT=0` แล้ว `node server.mjs` รอlocalhost8765/api/metaHTTP200 อย่าเปิดinstanceซ้ำ กดCtrl+F5หลังอัปเดต UI. `uiVersion=v0.8.3`;presentationVersionv0.8.2/dashboardVersionv0.8.1ยังเป็นcompatibilityfieldsเดิม Menu4–5ยังdisabledUI/navigation/API
+
+`npm run test:committee` รัน original119+presentation16+crosspage17+executive8 ในisolatedcommittee/full โดยไม่เปิด4–5บน8765 Historical5hashfailuresยังคงเดิมและไม่แก้expectedhashes. Crosspage235scenarios+12areas, defaultAPI105fingerprints,privacy/projectionและChrome5viewportsมีหลักฐานใน `output/executive_dashboard_v083_review/`; ReviewZIP `PSURE_Executive_Dashboard_v083_Review.zip`. ไม่มีexpertaccuracyใหม่/productionauthรับรอง/การdeploy/การเปลี่ยนcloudconfig. อ่านFinalReport/ContentInventory/DesignSystem/Demo/Rollbackในreviewfolder
+
+## Final Committee Preparation v0.8.2 (current)
+
+Committee เมนู1–3 ใช้ scope กลางจากผลจำแนก v0.8: เลือกหมุดหมายใช้ Context-supported candidate เป็นค่าเริ่มต้น ไม่เลือกหมุดหมายแสดงทุกโครงการจริง (3,850 ณ snapshot นี้) โดยยังกรองปี/คณะได้ ตัวกรองประเภทหลักฐานร่วมทั้งสามเมนูและ6Tabs; Legacy Anchor/LSA มีป้ายเปรียบเทียบชัดเจน ไม่เปลี่ยน classifier หรือ Matching/Team
+
+Medical ก่อนแก้ Overview1,066/1,248 เทียบ Strategic496/796; หลังเลือก scopeเดียวกัน Overview/Strategic496โครงการ796บุคคล และ Network796บุคคล ค่าทั้งหมดคำนวณจาก Project ID/PERSON_KEY ไม่ hardcode KPI ลด scope label เหลือส่วนกลางหนึ่งจุด และส่งสิทธิ์สังกัดใน Geography/Network/Project/Profile ให้ตรง Internal Presentation Mode
+
+เปิดจาก project root ตามคำสั่ง Committee ด้านล่าง `PSURE_PRESENTATION_EDITION=committee`, `PSURE_INTERNAL_PRESENTATION=1`, `node server.mjs` รอ HTTP ready ไม่เปิด instance ซ้ำ `/api/meta` ใช้ `presentationVersion=v0.8.2`; `dashboardVersion=v0.8.1` คงเป็น compatibility field สำหรับ consumers/tests เดิม ไม่ใช่รุ่น scope ปัจจุบัน เมนู4–5ยังปิดทั้ง UI/API
+
+`npm run test:committee` รัน119เดิม+presentation16โดยไม่แก้ tests และ cross-page tests ใน isolated committee/full ก่อนปิด process ทดสอบ ไม่ต้องเปิด4–5ที่8765 รายงานผลตามจริงใน `output/committee_v082_review/` และ `PSURE_Committee_v082_Review.zip` คำสั่งอาจ exit1 จาก5 historicalhashfailuresที่คงไว้ ต้องอ่านรายงานแยก Functional/Historical/Expert statuses ห้ามตีความการรันได้เป็น AI accuracy
+
+Cloud loader มี provenance จาก commit3756ae3 และ local branch ตรวจแยกจาก cloud ด้วย process flags/fixture โดยไม่เรียก deployment ระบบนี้ยังไม่มี production auth/RBAC ไม่มี expert accuracy evaluation และไม่ deploy ในรอบนี้ วิธี rollbackกลับv0.8.1อยู่ในreviewfolder ไม่เปลี่ยน expectedhashesโดยไม่มี owner review ข้อมูลรายละเอียด v0.8.1 ด้านล่างเป็นประวัติของก่อนงานนี้
+
+## Committee Presentation Edition v0.8.1 (current)
+
+โหมดปกติเปิด Research Overview, Strategic Research Landscape (6 Tabs) และ Research Collaboration Network ส่วน Matchmaker/Team Builder ปิดทั้ง navigation และ API โดยยังเก็บ source/tests/ข้อมูลเดิม เปิดกลับได้ผ่าน configuration และ restart
+
+ข้อมูลโครงการวิจัยย้อนหลัง 5 ปีงบประมาณ พ.ศ. 2565–2569 จากระบบ PRPM ณ วันที่ 1 ธันวาคม 2569
+
+เปิดจาก project root ด้วย PowerShell (หากมี instance บน 8765 อยู่แล้ว ไม่ต้องเปิดซ้ำ):
+
+```powershell
+$env:PSURE_PRESENTATION_EDITION='committee'
+$env:PSURE_INTERNAL_PRESENTATION='1'
+node server.mjs
+```
+
+รอ http://127.0.0.1:8765/api/meta ตอบกลับก่อนเริ่มสาธิต ตรวจ edition=committee และ features เมนู 1–3=true, 4–5=false ชื่ออังกฤษ/สังกัดยังใช้สิทธิ์และ checkbox Internal Presentation Mode เดิม โหมดนี้สำหรับ localhost ภายใน ไม่ใช่ production authentication
+
+ตั้ง `PSURE_PRESENTATION_EDITION=full` แล้ว restart เพื่อเปิด 5 เมนู ไม่ต้องเปลี่ยน Matching Engine หรือข้อมูล ทดสอบครบแบบ isolated ด้วย `npm run test:committee` (รัน original119 ใน full configuration แล้วตรวจ committee และ Chrome) ผลจริง: baseline114/119 และหลัง114/119 ข้อผิดพลาด hash เดิม5รายการไม่เพิ่ม; testsใหม่16/16 และ Chrome ผ่าน จึง Functional Acceptance=PARTIAL ไม่ใช่119/119PASS ไม่แก้ historical assertions เพื่อซ่อน source drift ที่มีอยู่ก่อนรอบนี้
+
+เอกสาร/ภาพปิดชื่อ/สรุป12หมวด/Demo/rollback อยู่ `output/committee_presentation_v081_review/` และ ZIP `PSURE_Committee_Presentation_v081_Review.zip` รายงาน v0.8 ด้านล่างเป็นประวัติก่อนรอบนี้ ปัจจุบันพบ policy PDF ใน docs/reference และตรวจชื่ออังกฤษ/SO links ตรง12/12 แต่ไม่ได้รับรอง classification criteria หรือความแม่นยำ Expert Accuracy=NOT_RUN, Production=NOT_READY ไม่มี deployment/Docker migration/การแก้ source CSV
+
 ## Focus Classification & Concept Intelligence v0.8
 
 Strategic Landscape ใช้ผลจำแนกใหม่แบบ contextual concept/rules แยก primary objective, secondary relevance, supporting context, background และ insufficient evidence พร้อมเหตุผล/source field. ไม่ใช้ LSA หรือคำโดดเป็นการรับรองอัตโนมัติ. แยก concept8ประเภท และ Research Topics แบบ parent/subtopics ออกจาก Methods/Technologies/Geographic Context โดยคง5หน้าหลัก/6Tabsเดิม

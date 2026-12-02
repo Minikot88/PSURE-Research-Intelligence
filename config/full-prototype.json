@@ -1,0 +1,10 @@
+{
+  "edition": "full",
+  "features": {
+    "researchOverview": true,
+    "strategicLandscape": true,
+    "collaborationNetwork": true,
+    "researchMatchmaker": true,
+    "researchTeamBuilder": true
+  }
+}
