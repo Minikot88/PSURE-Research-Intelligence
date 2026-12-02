@@ -1,0 +1,34 @@
+# GOAL MODE — PSURE Phase 2 / Use Case 01
+
+พัฒนา Local Interactive Prototype สำหรับวาระ “แนวทางการใช้ AI จับคู่นักวิจัยกับโจทย์วิจัยตาม 12 หมุดหมายของมหาวิทยาลัย” โดยใช้ข้อมูล PRPM จริง ณ 1 ธันวาคม 2569 จากโฟลเดอร์ `data/` ที่ส่งมอบ (ไฟล์ `metrics.json` และ `manifest.json` เป็น baseline สำหรับตรวจสอบ)
+
+12 Focus Areas เป็นเพียง Use Case 01 ไม่ใช่ขอบเขตของ PSURE Phase 2 ทั้งหมด ให้แยกกรอบหมุดหมายออกจากกลไก matching เพื่อรองรับโจทย์อื่นในอนาคต ไม่ทำ production deployment ไม่เชื่อมฐานข้อมูลจริง ไม่แก้ระบบ PRPM/PSURE เดิม และไม่พัฒนา infrastructure เกินความจำเป็น
+
+## 1. Inspect & preserve
+- ตรวจไฟล์ manifest, hash และ schema; ตรวจจำนวนจริงก่อนเขียนโค้ด: 3,850 โครงการ, 3,366 กลุ่มบุคคลที่ resolve ได้เบื้องต้น, 11,709 person-project relations, 46,200 project-area scores, 3,744 candidate pairs, 15,628 co-project edges. หากไม่ตรงให้รายงานความแตกต่าง ห้ามแก้ข้อมูลเพื่อให้ตรงตัวเลข
+- ใช้ PERSON_KEY เป็นหลัก ไม่ merge ด้วยชื่อ ไม่ใช้ STAFF_ID เป็นจำนวนคน; unresolved staff keys แยกออกจาก person count และ ranking; external memberships เป็นรายการสมาชิก ไม่ใช่จำนวนคนไม่ซ้ำ
+- ต้นฉบับเป็น read-only; เก็บผลคำนวณใหม่ใน output/ พร้อม provenance/version. ห้ามรวมเลขบัตรประชาชน, STAFF_ID จริง, email, เบอร์โทร หรือที่อยู่ลง UI/log/export. ห้ามส่งไฟล์ข้อมูลหรือ query ที่มีข้อมูลวิจัยภายในไป external API/LLM โดยไม่มีการอนุมัติ. ห้าม commit data, private, model cache, generated dataset หรือ credential เข้า Git; ตั้ง .gitignore ก่อนเริ่ม. ตรวจข้อความอิสระเพิ่มเติมก่อนการแสดงผล/ส่งออก; data เป็น local-only ไม่ถือว่า anonymized สมบูรณ์
+- optional: หากผู้ใช้วาง PSURE_UseCase01_Display_Names_INTERNAL_ONLY.csv ใน private/ ให้ใช้ชื่อจริงเฉพาะการสาธิตภายในและเฉพาะแถว SINGLE_OBSERVED_NAME; ที่เหลือใช้ PERSON_KEY พร้อมป้าย review. ไม่ใส่ไฟล์ชื่อใน frontend assets, Git หรือ public build; ส่งให้ browser ผ่าน local backend เฉพาะที่จำเป็น. หากไม่มีไฟล์ชื่อ ให้ทำงานได้โดยใช้ PERSON_KEY
+
+## 2. Contextual classification and evidence
+- คง v0.1 rule และ v0.3 TF-IDF/SVD เป็น baseline แบบ preliminary ไม่เรียกว่า LLM หรือ validated AI. ตรวจ data/review_queue.csv, no_candidate_review.csv และ classification_framework.csv. ใช้ title/abstract/keywords และเกณฑ์ inclusion/exclusion ภาษาไทย–อังกฤษ. PSU_STRATEGIC_TH เป็นหมวดเดิมเพื่อเทียบ ไม่ใช่ ground truth
+- ทดลอง multilingual embedding ที่รัน local หากมีโมเดลพร้อมใช้/ติดตั้งจากแหล่งเชื่อถือได้ตามสิทธิ์; หากไม่มี ให้ทำ local TF-IDF/LSA retrieval ที่ใช้งานได้จริงและรายงาน fallback อย่างชัดเจน. ถ้าทำ contextual classifier เพิ่ม ให้แยกเวอร์ชันและเก็บหลักฐานข้อความประกอบ, rationale, primary/secondary/no-match/uncertain, model version และเกณฑ์; อย่าบังคับทุกโครงการเข้า 12 หมวด. ห้ามอ้าง accuracy ถ้ายังไม่มี expert labels; ทำ review queue และช่องให้ตรวจทาน/บันทึกผลภายในเครื่อง
+- สร้าง researcher expertise profiles จาก project evidence และ role ของบุคคลทุก STAFF_ID ที่ resolve เป็น PERSON_KEY เดียวกันแล้ว; ไม่ถือจำนวนโครงการเป็นความเชี่ยวชาญที่รับรอง. Project owner faculty ไม่ใช่ affiliation ของบุคคล; ห้ามเติม affiliation ที่ไม่มีข้อมูล
+- Early-career: ใช้ earliest observed PROFILE_DATE จากประวัติทุก STAFF_ID ของ USER_ID_CARD เดียวกัน ณ 2026-12-01; cutoff 2021-12-01 (inclusive). คง 393 candidate <=5y, 938 observed >5y, 2,035 unknown history เป็น provisional ตามข้อมูลส่งมอบ; ไม่เปลี่ยน unknown เป็น established หรือ early-career และไม่อ้างวันที่เริ่มงานที่ยืนยันแล้วเมื่อประวัติยังไม่ครบ. ไม่ต้องรอข้อมูลเพิ่มเพื่อทำ demo
+
+## 3. Build functioning local dashboard (5 views)
+เลือก stack ที่ดูแลได้ง่าย (เสนอ Python + Streamlit + SQLite/CSV + scikit-learn + graph visualization; ปรับได้ตาม environment โดยบันทึกเหตุผล). UI ภาษาไทยเป็นหลัก คำเทคนิคภาษาอังกฤษได้. ใช้ข้อมูลจริง ไม่ hardcode KPI ไม่สร้างชื่อนักวิจัย/โครงการ/คะแนนปลอม. ใช้ localhost และ local data only
+1. Research Overview: KPI, ปี 2565–2569, project status, faculty owner, budget requested vs received แยกกัน; นับ unique project/person; แสดง unresolved/unknown และขอบเขตข้อมูล
+2. Strategic Focus Areas: 12 Focus Areas และ SO1–SO5 จาก master; filter year/faculty; drill-down ไป project evidence; แยก rule anchor และ review candidate; แสดง multi-label และ no-match; ห้ามบวกจำนวนทุกหมวดแล้วตีความเป็นจำนวนโครงการ unique
+3. Research Landscape: network ใช้ collaboration_edges.csv (edge = ร่วมโครงการจริง, weight = จำนวนโครงการร่วม) พร้อม filter focus area/year, person drilldown, หลักฐาน project IDs; เมื่อ filter ต้องคำนวณ edge จากโครงการที่ผ่าน filter ไม่ใช้ global edge โดยไม่กรอง; จำกัด node ที่ render เพื่อให้ responsive; แสดง isolated/unresolved แยก. ไม่อนุมานความร่วมมือจาก similarity อย่างเดียว
+4. Research Matchmaker: รับโจทย์ภาษาไทย/อังกฤษหรือเลือก focus area; retrieve/rank โครงการจริงตามเนื้อหา แล้ว aggregate ไปยังบุคคลจาก person_project_relations; แสดง score components, matched project titles, role, year, เหตุผลที่อิงหลักฐาน. Ranking score ไม่ใช่ probability/accuracy; ไม่จัดอันดับตามจำนวนผลงานล้วน; แสดง no-evidence/no-match อย่างซื่อสัตย์. ถ้าใช้ fallback ต้องแสดงชื่อวิธีจริงในหน้า UI
+5. Research Team Builder: ผู้ใช้ระบุความเชี่ยวชาญที่ต้องการหรือเลือกจากโจทย์; เสนอทีมจากหลักฐาน matching และ complementary topics; dedupe PERSON_KEY; แสดง coverage/gap, historical collaboration, early-career candidate ที่มีหลักฐานสอดคล้องและสถานะ provisional; ให้ผู้ใช้เลือกปรับทีมเอง. ไม่รับประกันความพร้อม/ความยินยอมของนักวิจัย และไม่บังคับสร้างทีมเมื่อข้อมูลไม่พอ
+
+## 4. Acceptance criteria and delivery
+- ทำ automated data-integrity tests, scoring/ranking tests, no-match tests, dedup tests, multi-label tests, team skill coverage tests, career-stage boundary tests (5 ปีพอดี/unknown), privacy tests และ UI smoke test ทั้ง 5 views; ใช้ fixture สมมติเฉพาะ unit tests แยกจากข้อมูล demo
+- ทดลอง use case จริงอย่างน้อย 3 แบบ จาก focus areas หรือโจทย์ทดลองที่ระบุชัดว่าเป็นโจทย์สมมติ แต่ evidence และนักวิจัยต้องมาจากข้อมูลจริง ตรวจย้อนกลับ project IDs และ role; แสดงผลตัวอย่างที่ได้จริง (ไม่ส่งข้อมูลส่วนบุคคลที่ไม่จำเป็นในรายงาน)
+- จัดทำ README.md, DATA_DICTIONARY.md, METHOD_AND_LIMITATIONS.md, DEMO_SCRIPT.md, master.md (status checklist และหลักฐาน), requirements/lockfile, คำสั่งเปิด local app บน Windows, test commands, screenshot ถ้าทำได้ และสรุป PoC readiness. เตรียมเนื้อหาสำหรับ presentation 2–3 สไลด์จากผลที่คำนวณจริง
+- ทำงานแบบ end-to-end ภายใต้ scope นี้ เริ่มจาก inspect workspace; ไม่หยุดเพียงการวางแผนถ้าทำงานที่ได้รับอนุญาตต่อได้. ไม่ bypass security gates ไม่ deploy ไม่ push ข้อมูล และไม่ใช้บริการภายนอกกับข้อมูลภายใน. หากโมเดลภาษาไม่พร้อม ให้ทำ baseline retrieval และ dashboard ต่อ พร้อมระบุข้อจำกัด
+
+## 5. Final factual report (บังคับ)
+สรุปสิ่งที่ทำจริง รายชื่อไฟล์ที่สร้าง/แก้ วิธีการที่เลือกและเหตุผล ผลตรวจข้อมูลก่อน/หลัง ผลทดสอบจริงพร้อมคำสั่งและหลักฐาน สิ่งที่ยังไม่ได้ทดสอบ/ยังไม่เสร็จและเหตุผล blocker ที่แท้จริง สถานะตรวจรับทีละรายการ (PASS/PARTIAL/FAIL/NOT_RUN) ความพร้อมสำหรับ internal demo (READY/NOT READY) และขั้นตอนต่อไป. ห้ามรายงาน PASS หากไม่มีหลักฐาน ห้ามอ้าง contextual AI หรือ accuracy หากยังไม่ได้รัน/validate จริง. ระบุวิธีเปิดใช้งาน local app และข้อจำกัดที่ผู้บริหารควรทราบ.

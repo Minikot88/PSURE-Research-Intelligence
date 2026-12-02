@@ -1,0 +1,5 @@
+import fs from 'node:fs';const p='lib/landscape.mjs';let s=fs.readFileSync(p,'utf8');
+s=s.replace("const cross=this.e.areas", "const crossAllowed=new Set(this.e.filtered({...f,area:''}).map(p=>p.PSU_PROJECT_ID));const cross=this.e.areas");
+s=s.replace("c.FOCUS_AREA_ID===a.FOCUS_AREA_ID).map(c=>c.PSU_PROJECT_ID)","c.FOCUS_AREA_ID===a.FOCUS_AREA_ID&&crossAllowed.has(c.PSU_PROJECT_ID)).map(c=>c.PSU_PROJECT_ID)");
+s=s.replace("const rows=[...groups].map", "const allAllowed=new Set(this.e.filtered({...f,area:''}).map(p=>p.PSU_PROJECT_ID)),personAreas=new Map();for(const r of this.e.relations)if(allAllowed.has(r.PSU_PROJECT_ID)){if(!personAreas.has(r.PERSON_KEY))personAreas.set(r.PERSON_KEY,new Set());personAreas.get(r.PERSON_KEY).add(r.PSU_PROJECT_ID);}const selectedTopics=this.topics(projects);const rows=[...groups].map");
+s=s.replace("topics:this.topics(projects).filter", "topics:selectedTopics.filter");s=s.replace("c.FOCUS_AREA_ID!==f.area&&pids.has(c.PSU_PROJECT_ID)","c.FOCUS_AREA_ID!==f.area&&personAreas.get(person)?.has(c.PSU_PROJECT_ID)");fs.writeFileSync(p,s);

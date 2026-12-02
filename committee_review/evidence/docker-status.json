@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-01T09:27:24.407Z",
+  "scope": "Read-only; unrelated PSURE_P2 containers not touched; Docker not required for this workspace per user clarification",
+  "containers": [
+    {
+      "name": "/psure_p2-app-1",
+      "image": "psure_p2-app",
+      "status": "exited",
+      "running": false,
+      "exitCode": 0,
+      "started": "2026-10-09T03:58:48.157652726Z",
+      "finished": "2026-10-09T03:59:18.512791242Z",
+      "health": "unhealthy",
+      "workingDirectory": "D:\\docker-projects\\PSURE_P2",
+      "compose": "D:\\docker-projects\\PSURE_P2\\docker-compose.yml",
+      "ports": {}
+    },
+    {
+      "name": "/psure_p2-web-1",
+      "image": "psure_p2-web",
+      "status": "exited",
+      "running": false,
+      "exitCode": 0,
+      "started": "2026-10-09T03:58:48.150180661Z",
+      "finished": "2026-10-09T03:59:17.885647415Z",
+      "health": "not-configured",
+      "workingDirectory": "D:\\docker-projects\\PSURE_P2",
+      "compose": "D:\\docker-projects\\PSURE_P2\\docker-compose.yml",
+      "ports": {}
+    },
+    {
+      "name": "/psure_p2-db-1",
+      "image": "postgres:16-alpine",
+      "status": "exited",
+      "running": false,
+      "exitCode": 0,
+      "started": "2026-10-09T03:58:48.143010319Z",
+      "finished": "2026-10-09T03:59:18.985431058Z",
+      "health": "unhealthy",
+      "workingDirectory": "D:\\docker-projects\\PSURE_P2",
+      "compose": "D:\\docker-projects\\PSURE_P2\\docker-compose.yml",
+      "ports": {}
+    }
+  ]
+}

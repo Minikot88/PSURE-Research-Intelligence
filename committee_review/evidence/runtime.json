@@ -1,0 +1,4911 @@
+{
+  "at": "2026-12-01T09:27:24.482Z",
+  "base": "http://127.0.0.1:8765",
+  "node": "v24.22.3",
+  "meta": {
+    "areas": [
+      {
+        "FOCUS_AREA_ID": "FA01",
+        "FOCUS_AREA_EN": "Agri",
+        "FOCUS_AREA_TH_WORKING_LABEL": "การเกษตร",
+        "STRATEGIC_OBJECTIVES": "SO1",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA02",
+        "FOCUS_AREA_EN": "Food",
+        "FOCUS_AREA_TH_WORKING_LABEL": "อาหาร",
+        "STRATEGIC_OBJECTIVES": "SO1;SO2;SO3",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA03",
+        "FOCUS_AREA_EN": "Wellness",
+        "FOCUS_AREA_TH_WORKING_LABEL": "สุขภาวะ",
+        "STRATEGIC_OBJECTIVES": "SO2;SO5",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA04",
+        "FOCUS_AREA_EN": "Aging",
+        "FOCUS_AREA_TH_WORKING_LABEL": "สังคมสูงวัย",
+        "STRATEGIC_OBJECTIVES": "SO2",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA05",
+        "FOCUS_AREA_EN": "Medical",
+        "FOCUS_AREA_TH_WORKING_LABEL": "การแพทย์",
+        "STRATEGIC_OBJECTIVES": "SO2",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA06",
+        "FOCUS_AREA_EN": "Ocean",
+        "FOCUS_AREA_TH_WORKING_LABEL": "ทะเลและมหาสมุทร",
+        "STRATEGIC_OBJECTIVES": "SO3",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA07",
+        "FOCUS_AREA_EN": "Climate Change",
+        "FOCUS_AREA_TH_WORKING_LABEL": "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "STRATEGIC_OBJECTIVES": "SO3",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA08",
+        "FOCUS_AREA_EN": "Language Education",
+        "FOCUS_AREA_TH_WORKING_LABEL": "ภาษาและการศึกษา",
+        "STRATEGIC_OBJECTIVES": "SO4",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA09",
+        "FOCUS_AREA_EN": "Peace Conflict",
+        "FOCUS_AREA_TH_WORKING_LABEL": "สันติภาพและความขัดแย้ง",
+        "STRATEGIC_OBJECTIVES": "SO4",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA10",
+        "FOCUS_AREA_EN": "Halal",
+        "FOCUS_AREA_TH_WORKING_LABEL": "ฮาลาล",
+        "STRATEGIC_OBJECTIVES": "SO1;SO4",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA11",
+        "FOCUS_AREA_EN": "Creative Economy",
+        "FOCUS_AREA_TH_WORKING_LABEL": "เศรษฐกิจสร้างสรรค์",
+        "STRATEGIC_OBJECTIVES": "SO5",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      },
+      {
+        "FOCUS_AREA_ID": "FA12",
+        "FOCUS_AREA_EN": "Tourism",
+        "FOCUS_AREA_TH_WORKING_LABEL": "การท่องเที่ยว",
+        "STRATEGIC_OBJECTIVES": "SO5",
+        "SOURCE": "12 หมุดหมายของมหาวิทยาลัย.pdf หน้า 2–4"
+      }
+    ],
+    "years": [
+      "2565",
+      "2566",
+      "2567",
+      "2568",
+      "2569"
+    ],
+    "faculties": [
+      "",
+      "คณะการจัดการสิ่งแวดล้อม",
+      "คณะการบริการและการท่องเที่ยว",
+      "คณะการแพทย์แผนไทย",
+      "คณะทรัพยากรธรรมชาติ",
+      "คณะทันตแพทยศาสตร์",
+      "คณะนวัตกรรมการเกษตร ประมง และอาหาร",
+      "คณะนิติศาสตร์",
+      "คณะพยาบาลศาสตร์",
+      "คณะพยาบาลศาสตร์ วิทยาเขตปัตตานี",
+      "คณะพาณิชยศาสตร์และการจัดการ",
+      "คณะมนุษยศาสตร์และสังคมศาสตร์",
+      "คณะรัฐศาสตร์",
+      "คณะวิทยาการจัดการ",
+      "คณะวิทยาการสื่อสาร",
+      "คณะวิทยาการอิสลาม",
+      "คณะวิทยาศาสตร์",
+      "คณะวิทยาศาสตร์และเทคโนโลยี",
+      "คณะวิทยาศาสตร์และเทคโนโลยีอุตสาหกรรม",
+      "คณะวิศวกรรมศาสตร์",
+      "คณะวิเทศศึกษา",
+      "คณะศิลปกรรมศาสตร์",
+      "คณะศิลปศาสตร์",
+      "คณะศิลปศาสตร์และวิทยาการจัดการ",
+      "คณะศึกษาศาสตร์",
+      "คณะสถาปัตยกรรมศาสตร์",
+      "คณะสัตวแพทยศาสตร์",
+      "คณะอุตสาหกรรมเกษตร",
+      "คณะเทคนิคการแพทย์",
+      "คณะเทคโนโลยีและสิ่งแวดล้อม",
+      "คณะเภสัชศาสตร์",
+      "คณะเศรษฐศาสตร์",
+      "คณะแพทยศาสตร์",
+      "บัณฑิตวิทยาลัย",
+      "วิทยาลัยการคอมพิวเตอร์",
+      "วิทยาลัยนานาชาติ",
+      "วิทยาลัยนานาชาติ วิทยาเขตสุราษฎร์ธานี",
+      "สถาบันขั้นสูงเพื่อความมั่นคงทางอาหารแห่งมหาวิทยาลัยสงขลานครินทร์",
+      "สถาบันนโยบายสาธารณะ",
+      "สถาบันวัฒนธรรมศึกษากัลยาณิวัฒนา",
+      "สถาบันสันติศึกษา",
+      "สถาบันฮาลาล",
+      "สำนักงานวิทยาเขตตรัง",
+      "สำนักงานวิทยาเขตปัตตานี",
+      "สำนักงานวิทยาเขตภูเก็ต",
+      "สำนักงานวิทยาเขตสุราษฎร์ธานี",
+      "สำนักงานวิทยาเขตหาดใหญ่",
+      "สำนักงานอธิการบดี",
+      "สำนักวิจัยและพัฒนา",
+      "อุทยานวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์"
+    ],
+    "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+    "snapshot": "2026-12-01"
+  },
+  "overview": {
+    "projects": 3850,
+    "persons": 3366,
+    "unresolvedMemberships": 594,
+    "unresolvedKeys": 181,
+    "externalMemberships": 211,
+    "budgetRequested": 1622089130,
+    "budgetReceived": 3035321460,
+    "budgetMissing": {
+      "requested": 0,
+      "received": 0
+    },
+    "years": [
+      {
+        "label": "2565",
+        "count": 743
+      },
+      {
+        "label": "2566",
+        "count": 797
+      },
+      {
+        "label": "2567",
+        "count": 806
+      },
+      {
+        "label": "2568",
+        "count": 736
+      },
+      {
+        "label": "2569",
+        "count": 768
+      }
+    ],
+    "statuses": [
+      {
+        "label": "โครงการวิจัยเสร็จสิ้นอย่างสมบูรณ์",
+        "count": 1584
+      },
+      {
+        "label": "โครงการวิจัยอยู่ระหว่างดำเนินการ",
+        "count": 1451
+      },
+      {
+        "label": "ส่งรายงานฉบับสมบูรณ์",
+        "count": 575
+      },
+      {
+        "label": "ส่งร่างรายงานฉบับสมบูรณ์",
+        "count": 240
+      }
+    ],
+    "faculties": [
+      {
+        "label": "คณะทรัพยากรธรรมชาติ",
+        "count": 171
+      },
+      {
+        "label": "คณะวิทยาศาสตร์",
+        "count": 734
+      },
+      {
+        "label": "คณะอุตสาหกรรมเกษตร",
+        "count": 302
+      },
+      {
+        "label": "คณะศิลปศาสตร์",
+        "count": 72
+      },
+      {
+        "label": "คณะการจัดการสิ่งแวดล้อม",
+        "count": 120
+      },
+      {
+        "label": "คณะทันตแพทยศาสตร์",
+        "count": 59
+      },
+      {
+        "label": "คณะแพทยศาสตร์",
+        "count": 207
+      },
+      {
+        "label": "คณะเภสัชศาสตร์",
+        "count": 351
+      },
+      {
+        "label": "คณะรัฐศาสตร์",
+        "count": 56
+      },
+      {
+        "label": "คณะวิทยาการจัดการ",
+        "count": 58
+      },
+      {
+        "label": "คณะพาณิชยศาสตร์และการจัดการ",
+        "count": 44
+      },
+      {
+        "label": "คณะวิศวกรรมศาสตร์",
+        "count": 271
+      },
+      {
+        "label": "คณะเศรษฐศาสตร์",
+        "count": 18
+      },
+      {
+        "label": "คณะวิทยาศาสตร์และเทคโนโลยีอุตสาหกรรม",
+        "count": 92
+      },
+      {
+        "label": "คณะวิทยาศาสตร์และเทคโนโลยี",
+        "count": 190
+      },
+      {
+        "label": "คณะมนุษยศาสตร์และสังคมศาสตร์",
+        "count": 113
+      },
+      {
+        "label": "คณะเทคนิคการแพทย์",
+        "count": 76
+      },
+      {
+        "label": "สำนักวิจัยและพัฒนา",
+        "count": 36
+      },
+      {
+        "label": "คณะศึกษาศาสตร์",
+        "count": 58
+      },
+      {
+        "label": "คณะเทคโนโลยีและสิ่งแวดล้อม",
+        "count": 67
+      },
+      {
+        "label": "คณะการบริการและการท่องเที่ยว",
+        "count": 70
+      },
+      {
+        "label": "คณะการแพทย์แผนไทย",
+        "count": 65
+      },
+      {
+        "label": "คณะศิลปศาสตร์และวิทยาการจัดการ",
+        "count": 97
+      },
+      {
+        "label": "วิทยาลัยการคอมพิวเตอร์",
+        "count": 28
+      },
+      {
+        "label": "สถาบันสันติศึกษา",
+        "count": 32
+      },
+      {
+        "label": "คณะสัตวแพทยศาสตร์",
+        "count": 75
+      },
+      {
+        "label": "วิทยาลัยนานาชาติ",
+        "count": 10
+      },
+      {
+        "label": "คณะพยาบาลศาสตร์",
+        "count": 70
+      },
+      {
+        "label": "คณะนิติศาสตร์",
+        "count": 11
+      },
+      {
+        "label": "คณะวิทยาการอิสลาม",
+        "count": 55
+      },
+      {
+        "label": "คณะนวัตกรรมการเกษตร ประมง และอาหาร",
+        "count": 74
+      },
+      {
+        "label": "คณะวิทยาการสื่อสาร",
+        "count": 38
+      },
+      {
+        "label": "สถาบันวัฒนธรรมศึกษากัลยาณิวัฒนา",
+        "count": 8
+      },
+      {
+        "label": "คณะวิเทศศึกษา",
+        "count": 25
+      },
+      {
+        "label": "คณะพยาบาลศาสตร์ วิทยาเขตปัตตานี",
+        "count": 18
+      },
+      {
+        "label": "สำนักงานอธิการบดี",
+        "count": 11
+      },
+      {
+        "label": "สถาบันฮาลาล",
+        "count": 7
+      },
+      {
+        "label": "สำนักงานวิทยาเขตสุราษฎร์ธานี",
+        "count": 9
+      },
+      {
+        "label": "สำนักงานวิทยาเขตตรัง",
+        "count": 4
+      },
+      {
+        "label": "สำนักงานวิทยาเขตหาดใหญ่",
+        "count": 1
+      },
+      {
+        "label": "สำนักงานวิทยาเขตปัตตานี",
+        "count": 19
+      },
+      {
+        "label": "คณะศิลปกรรมศาสตร์",
+        "count": 5
+      },
+      {
+        "label": "คณะสถาปัตยกรรมศาสตร์",
+        "count": 1
+      },
+      {
+        "label": "วิทยาลัยนานาชาติ วิทยาเขตสุราษฎร์ธานี",
+        "count": 10
+      },
+      {
+        "label": "สถาบันนโยบายสาธารณะ",
+        "count": 6
+      },
+      {
+        "label": "",
+        "count": 1
+      },
+      {
+        "label": "สำนักงานวิทยาเขตภูเก็ต",
+        "count": 1
+      },
+      {
+        "label": "สถาบันขั้นสูงเพื่อความมั่นคงทางอาหารแห่งมหาวิทยาลัยสงขลานครินทร์",
+        "count": 2
+      },
+      {
+        "label": "บัณฑิตวิทยาลัย",
+        "count": 1
+      },
+      {
+        "label": "อุทยานวิทยาศาสตร์ มหาวิทยาลัยสงขลานครินทร์",
+        "count": 1
+      }
+    ],
+    "career": {
+      "EARLY_CAREER_CANDIDATE_UNVERIFIED": 393,
+      "UNKNOWN_NO_HISTORY": 2035,
+      "OVER_5Y_OBSERVED": 938
+    }
+  },
+  "classification": {
+    "uniqueProjects": 3850,
+    "candidateProjects": 2089,
+    "noCandidate": 1761
+  },
+  "network": {
+    "nodes": [
+      {
+        "id": "PERSON-03058",
+        "degree": 303
+      },
+      {
+        "id": "PERSON-01791",
+        "degree": 298
+      },
+      {
+        "id": "PERSON-02240",
+        "degree": 251
+      },
+      {
+        "id": "PERSON-01899",
+        "degree": 232
+      },
+      {
+        "id": "PERSON-02432",
+        "degree": 214
+      },
+      {
+        "id": "PERSON-02015",
+        "degree": 210
+      },
+      {
+        "id": "PERSON-01131",
+        "degree": 209
+      },
+      {
+        "id": "PERSON-01890",
+        "degree": 202
+      },
+      {
+        "id": "PERSON-02341",
+        "degree": 197
+      },
+      {
+        "id": "PERSON-02143",
+        "degree": 192
+      },
+      {
+        "id": "PERSON-00289",
+        "degree": 190
+      },
+      {
+        "id": "PERSON-01980",
+        "degree": 185
+      },
+      {
+        "id": "PERSON-02688",
+        "degree": 183
+      },
+      {
+        "id": "PERSON-00718",
+        "degree": 177
+      },
+      {
+        "id": "PERSON-03171",
+        "degree": 170
+      },
+      {
+        "id": "PERSON-02773",
+        "degree": 168
+      },
+      {
+        "id": "PERSON-02437",
+        "degree": 161
+      },
+      {
+        "id": "PERSON-03173",
+        "degree": 158
+      },
+      {
+        "id": "PERSON-02253",
+        "degree": 155
+      },
+      {
+        "id": "PERSON-02621",
+        "degree": 154
+      },
+      {
+        "id": "PERSON-02482",
+        "degree": 151
+      },
+      {
+        "id": "PERSON-01134",
+        "degree": 147
+      },
+      {
+        "id": "PERSON-01803",
+        "degree": 144
+      },
+      {
+        "id": "PERSON-03135",
+        "degree": 143
+      },
+      {
+        "id": "PERSON-00551",
+        "degree": 138
+      },
+      {
+        "id": "PERSON-00191",
+        "degree": 136
+      },
+      {
+        "id": "PERSON-01133",
+        "degree": 136
+      },
+      {
+        "id": "PERSON-02843",
+        "degree": 136
+      },
+      {
+        "id": "PERSON-02895",
+        "degree": 131
+      },
+      {
+        "id": "PERSON-02812",
+        "degree": 130
+      },
+      {
+        "id": "PERSON-01132",
+        "degree": 129
+      },
+      {
+        "id": "PERSON-00742",
+        "degree": 124
+      },
+      {
+        "id": "PERSON-00743",
+        "degree": 124
+      },
+      {
+        "id": "PERSON-01946",
+        "degree": 123
+      },
+      {
+        "id": "PERSON-02427",
+        "degree": 122
+      },
+      {
+        "id": "PERSON-00159",
+        "degree": 118
+      },
+      {
+        "id": "PERSON-02130",
+        "degree": 116
+      },
+      {
+        "id": "PERSON-02261",
+        "degree": 113
+      },
+      {
+        "id": "PERSON-02758",
+        "degree": 113
+      },
+      {
+        "id": "PERSON-00298",
+        "degree": 112
+      },
+      {
+        "id": "PERSON-02356",
+        "degree": 111
+      },
+      {
+        "id": "PERSON-02023",
+        "degree": 110
+      },
+      {
+        "id": "PERSON-02364",
+        "degree": 109
+      },
+      {
+        "id": "PERSON-01876",
+        "degree": 105
+      },
+      {
+        "id": "PERSON-02893",
+        "degree": 104
+      },
+      {
+        "id": "PERSON-02596",
+        "degree": 103
+      },
+      {
+        "id": "PERSON-02242",
+        "degree": 101
+      },
+      {
+        "id": "PERSON-02537",
+        "degree": 101
+      },
+      {
+        "id": "PERSON-01941",
+        "degree": 100
+      },
+      {
+        "id": "PERSON-02910",
+        "degree": 98
+      },
+      {
+        "id": "PERSON-00146",
+        "degree": 96
+      },
+      {
+        "id": "PERSON-02101",
+        "degree": 96
+      },
+      {
+        "id": "PERSON-02402",
+        "degree": 96
+      },
+      {
+        "id": "PERSON-02076",
+        "degree": 95
+      },
+      {
+        "id": "PERSON-00709",
+        "degree": 94
+      },
+      {
+        "id": "PERSON-01934",
+        "degree": 93
+      },
+      {
+        "id": "PERSON-02378",
+        "degree": 93
+      },
+      {
+        "id": "PERSON-02764",
+        "degree": 93
+      },
+      {
+        "id": "PERSON-01991",
+        "degree": 92
+      },
+      {
+        "id": "PERSON-02193",
+        "degree": 92
+      }
+    ],
+    "edges": [
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-01803",
+        "weight": 1,
+        "projects": [
+          "X650568"
+        ]
+      },
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-02101",
+        "weight": 1,
+        "projects": [
+          "X650568"
+        ]
+      },
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-02341",
+        "weight": 1,
+        "projects": [
+          "24340"
+        ]
+      },
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-02688",
+        "weight": 1,
+        "projects": [
+          "24340"
+        ]
+      },
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-02764",
+        "weight": 1,
+        "projects": [
+          "25044"
+        ]
+      },
+      {
+        "source": "PERSON-00146",
+        "target": "PERSON-02843",
+        "weight": 1,
+        "projects": [
+          "23859"
+        ]
+      },
+      {
+        "source": "PERSON-00159",
+        "target": "PERSON-01134",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-00159",
+        "target": "PERSON-02253",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-00159",
+        "target": "PERSON-02482",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-00159",
+        "target": "PERSON-02773",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-00159",
+        "target": "PERSON-02910",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-00191",
+        "target": "PERSON-01803",
+        "weight": 4,
+        "projects": [
+          "23721",
+          "X650285",
+          "X650286",
+          "X650287"
+        ]
+      },
+      {
+        "source": "PERSON-00191",
+        "target": "PERSON-02621",
+        "weight": 2,
+        "projects": [
+          "24350",
+          "X670023"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-00298",
+        "weight": 1,
+        "projects": [
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-00551",
+        "weight": 5,
+        "projects": [
+          "X650630",
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-00709",
+        "weight": 2,
+        "projects": [
+          "X650630",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-00718",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680276"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01131",
+        "weight": 6,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690153",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01132",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680276"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01133",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680276"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01791",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690153"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01876",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01890",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690153"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01899",
+        "weight": 8,
+        "projects": [
+          "23900",
+          "X650074",
+          "X650630",
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01934",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-01991",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02015",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02130",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02143",
+        "weight": 5,
+        "projects": [
+          "23820",
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02341",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02378",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02402",
+        "weight": 3,
+        "projects": [
+          "23900",
+          "X650074",
+          "X650236"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02432",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02688",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02758",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02812",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-03058",
+        "weight": 7,
+        "projects": [
+          "X650630",
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690153",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-03171",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680276"
+        ]
+      },
+      {
+        "source": "PERSON-00289",
+        "target": "PERSON-03173",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680276"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-00551",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-00718",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670347",
+          "X690274"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01131",
+        "weight": 2,
+        "projects": [
+          "X670347",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01132",
+        "weight": 1,
+        "projects": [
+          "X670347"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01133",
+        "weight": 1,
+        "projects": [
+          "X670347"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01791",
+        "weight": 6,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670293",
+          "X670347",
+          "X690144",
+          "X690274"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01890",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X660444",
+          "X670347",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01899",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X660444",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01934",
+        "weight": 2,
+        "projects": [
+          "X650610",
+          "X660320"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-01991",
+        "weight": 2,
+        "projects": [
+          "X650610",
+          "X660320"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02015",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X660444",
+          "X670347",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02130",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02143",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02758",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02812",
+        "weight": 1,
+        "projects": [
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-02843",
+        "weight": 1,
+        "projects": [
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-03058",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670293",
+          "X670347",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670347"
+        ]
+      },
+      {
+        "source": "PERSON-00298",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670347"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-00709",
+        "weight": 2,
+        "projects": [
+          "X650630",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-00718",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01131",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01132",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01133",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01791",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01890",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01899",
+        "weight": 6,
+        "projects": [
+          "X650630",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01934",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-01991",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02015",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02130",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02143",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02758",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02812",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-03058",
+        "weight": 6,
+        "projects": [
+          "X650630",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-03171",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00551",
+        "target": "PERSON-03173",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-00718",
+        "weight": 2,
+        "projects": [
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-01131",
+        "weight": 3,
+        "projects": [
+          "X680281",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-01132",
+        "weight": 2,
+        "projects": [
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-01133",
+        "weight": 3,
+        "projects": [
+          "X670474",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-01791",
+        "weight": 2,
+        "projects": [
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-01899",
+        "weight": 2,
+        "projects": [
+          "X650630",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X670474",
+          "X680277",
+          "X690151",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-02812",
+        "weight": 5,
+        "projects": [
+          "X670478",
+          "X680277",
+          "X680281",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670478",
+          "X680281",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-03058",
+        "weight": 6,
+        "projects": [
+          "X650630",
+          "X670474",
+          "X680277",
+          "X680281",
+          "X690151",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-03171",
+        "weight": 2,
+        "projects": [
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00709",
+        "target": "PERSON-03173",
+        "weight": 2,
+        "projects": [
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01131",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01132",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01133",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01791",
+        "weight": 10,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X690274"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01890",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01899",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680276",
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01934",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-01991",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02015",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02130",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680277"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02402",
+        "weight": 1,
+        "projects": [
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02758",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-02843",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-03058",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-03171",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00718",
+        "target": "PERSON-03173",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-00742",
+        "target": "PERSON-00743",
+        "weight": 30,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "26029",
+          "X660474",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-00742",
+        "target": "PERSON-01980",
+        "weight": 30,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "26029",
+          "X660474",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-00742",
+        "target": "PERSON-03135",
+        "weight": 29,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "X660474",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-00743",
+        "target": "PERSON-01980",
+        "weight": 30,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "26029",
+          "X660474",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-00743",
+        "target": "PERSON-03135",
+        "weight": 29,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "X660474",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01132",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01133",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01791",
+        "weight": 12,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680276",
+          "X680278",
+          "X680281",
+          "X690137",
+          "X690138",
+          "X690144",
+          "X690152",
+          "X690153",
+          "X690155"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01890",
+        "weight": 12,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X670468",
+          "X670469",
+          "X680272",
+          "X680274",
+          "X680276",
+          "X680278",
+          "X690144",
+          "X690152",
+          "X690153",
+          "X690155"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01899",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01934",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-01991",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02015",
+        "weight": 10,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680274",
+          "X680278",
+          "X690137",
+          "X690138",
+          "X690144",
+          "X690152",
+          "X690155"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02130",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02758",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02812",
+        "weight": 6,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680281",
+          "X690144",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-02843",
+        "weight": 6,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680281",
+          "X690144",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-03058",
+        "weight": 9,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680276",
+          "X680278",
+          "X680281",
+          "X690144",
+          "X690153",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-03171",
+        "weight": 6,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278",
+          "X680281",
+          "X690138"
+        ]
+      },
+      {
+        "source": "PERSON-01131",
+        "target": "PERSON-03173",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01133",
+        "weight": 8,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01791",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01890",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01899",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680276",
+          "X680280",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01934",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-01991",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02015",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02130",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02143",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02402",
+        "weight": 1,
+        "projects": [
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02758",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-02843",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-03058",
+        "weight": 8,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-03171",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01132",
+        "target": "PERSON-03173",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-01791",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-01890",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-01899",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680276",
+          "X680280",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-01934",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-01991",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02015",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02130",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X670474",
+          "X680277",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02402",
+        "weight": 1,
+        "projects": [
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02758",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-02843",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-03058",
+        "weight": 9,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X670474",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X690126"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-03171",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01133",
+        "target": "PERSON-03173",
+        "weight": 7,
+        "projects": [
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01134",
+        "target": "PERSON-02253",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-01134",
+        "target": "PERSON-02427",
+        "weight": 14,
+        "projects": [
+          "23731",
+          "26170",
+          "X650017",
+          "X650200",
+          "X650527",
+          "X650693",
+          "X660343",
+          "X660344",
+          "X660345",
+          "X660347",
+          "X670305",
+          "X670306",
+          "X670307",
+          "X670313"
+        ]
+      },
+      {
+        "source": "PERSON-01134",
+        "target": "PERSON-02482",
+        "weight": 13,
+        "projects": [
+          "23731",
+          "26170",
+          "X650017",
+          "X650273",
+          "X650527",
+          "X650613",
+          "X660343",
+          "X660345",
+          "X660348",
+          "X670305",
+          "X670306",
+          "X670311",
+          "X690058"
+        ]
+      },
+      {
+        "source": "PERSON-01134",
+        "target": "PERSON-02773",
+        "weight": 28,
+        "projects": [
+          "23703",
+          "23731",
+          "24230",
+          "24231",
+          "24313",
+          "24364",
+          "25002",
+          "26168",
+          "26170",
+          "X650014",
+          "X650017",
+          "X650188",
+          "X650200",
+          "X650273",
+          "X650527",
+          "X650613",
+          "X650693",
+          "X660343",
+          "X660344",
+          "X660345",
+          "X660347",
+          "X660348",
+          "X670305",
+          "X670306",
+          "X670307",
+          "X670311",
+          "X670313",
+          "X690058"
+        ]
+      },
+      {
+        "source": "PERSON-01134",
+        "target": "PERSON-02910",
+        "weight": 5,
+        "projects": [
+          "23731",
+          "26170",
+          "X650613",
+          "X660348",
+          "X670311"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-01890",
+        "weight": 10,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680276",
+          "X680278",
+          "X690144",
+          "X690152",
+          "X690153",
+          "X690155"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-01899",
+        "weight": 7,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680276",
+          "X680280",
+          "X690144",
+          "X690154"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-01934",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-01991",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02015",
+        "weight": 12,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680278",
+          "X690137",
+          "X690138",
+          "X690139",
+          "X690144",
+          "X690152",
+          "X690155"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02130",
+        "weight": 6,
+        "projects": [
+          "X650610",
+          "X660236",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02143",
+        "weight": 6,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680277",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02402",
+        "weight": 2,
+        "projects": [
+          "X680280",
+          "X690154"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02758",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02812",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680277",
+          "X680281",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680281",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-03058",
+        "weight": 15,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670293",
+          "X670347",
+          "X680272",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X680300",
+          "X690144",
+          "X690153",
+          "X690154"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-03171",
+        "weight": 10,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281",
+          "X690138"
+        ]
+      },
+      {
+        "source": "PERSON-01791",
+        "target": "PERSON-03173",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02023",
+        "weight": 3,
+        "projects": [
+          "23635",
+          "X650049",
+          "X650161"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02076",
+        "weight": 1,
+        "projects": [
+          "X650161"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02101",
+        "weight": 1,
+        "projects": [
+          "X650568"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02364",
+        "weight": 5,
+        "projects": [
+          "24308",
+          "24974",
+          "X650147",
+          "X650195",
+          "X670409"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02596",
+        "weight": 11,
+        "projects": [
+          "24308",
+          "24974",
+          "X650091",
+          "X650093",
+          "X650096",
+          "X650147",
+          "X650229",
+          "X650484",
+          "X650534",
+          "X650598",
+          "X670409"
+        ]
+      },
+      {
+        "source": "PERSON-01803",
+        "target": "PERSON-02895",
+        "weight": 2,
+        "projects": [
+          "X650167",
+          "X650493"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-01899",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-02341",
+        "weight": 9,
+        "projects": [
+          "23714",
+          "23755",
+          "23900",
+          "24489",
+          "X650071",
+          "X650074",
+          "X650197",
+          "X660062",
+          "X670071"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-02378",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-02402",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-02432",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01876",
+        "target": "PERSON-02688",
+        "weight": 6,
+        "projects": [
+          "23755",
+          "23900",
+          "24489",
+          "X650074",
+          "X660062",
+          "X670071"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-01899",
+        "weight": 6,
+        "projects": [
+          "X660320",
+          "X660444",
+          "X670287",
+          "X680272",
+          "X680276",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-01934",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-01991",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02015",
+        "weight": 13,
+        "projects": [
+          "24385",
+          "X660320",
+          "X660444",
+          "X670287",
+          "X670347",
+          "X680104",
+          "X680272",
+          "X680274",
+          "X680278",
+          "X690144",
+          "X690152",
+          "X690155",
+          "X690217"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02130",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02758",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-02843",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-03058",
+        "weight": 8,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680276",
+          "X680278",
+          "X690144",
+          "X690153"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-03171",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01890",
+        "target": "PERSON-03173",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-01934",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-01991",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02015",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X660444",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02130",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02143",
+        "weight": 6,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690126",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02341",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02378",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02402",
+        "weight": 4,
+        "projects": [
+          "23900",
+          "X650074",
+          "X680280",
+          "X690154"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02432",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02688",
+        "weight": 2,
+        "projects": [
+          "23900",
+          "X650074"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02758",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02812",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-03058",
+        "weight": 10,
+        "projects": [
+          "X650630",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680276",
+          "X680280",
+          "X690126",
+          "X690144",
+          "X690154",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-03171",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680276",
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-01899",
+        "target": "PERSON-03173",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680276",
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-01991",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02015",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02130",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02143",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02758",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02812",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-02843",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-03058",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01934",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01941",
+        "target": "PERSON-02437",
+        "weight": 1,
+        "projects": [
+          "23766"
+        ]
+      },
+      {
+        "source": "PERSON-01941",
+        "target": "PERSON-02537",
+        "weight": 21,
+        "projects": [
+          "23722",
+          "23766",
+          "25632",
+          "25733",
+          "25734",
+          "25739",
+          "25743",
+          "25747",
+          "25762",
+          "25766",
+          "X650069",
+          "X650081",
+          "X650084",
+          "X650086",
+          "X650087",
+          "X650092",
+          "X650099",
+          "X650113",
+          "X650622",
+          "X650686",
+          "X680267"
+        ]
+      },
+      {
+        "source": "PERSON-01941",
+        "target": "PERSON-02893",
+        "weight": 3,
+        "projects": [
+          "23766",
+          "X660046",
+          "X660047"
+        ]
+      },
+      {
+        "source": "PERSON-01941",
+        "target": "PERSON-02895",
+        "weight": 2,
+        "projects": [
+          "23766",
+          "X660046"
+        ]
+      },
+      {
+        "source": "PERSON-01946",
+        "target": "PERSON-02240",
+        "weight": 19,
+        "projects": [
+          "24310",
+          "24749",
+          "25267",
+          "25554",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25842",
+          "25888",
+          "25927",
+          "25932",
+          "X650162",
+          "X650206",
+          "X650227",
+          "X670012",
+          "X670014",
+          "X680113"
+        ]
+      },
+      {
+        "source": "PERSON-01946",
+        "target": "PERSON-02253",
+        "weight": 19,
+        "projects": [
+          "24310",
+          "25267",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25842",
+          "25888",
+          "25927",
+          "25932",
+          "X650162",
+          "X650206",
+          "X650227",
+          "X650246",
+          "X670012",
+          "X670014",
+          "X680113",
+          "X690054"
+        ]
+      },
+      {
+        "source": "PERSON-01946",
+        "target": "PERSON-02261",
+        "weight": 3,
+        "projects": [
+          "24997",
+          "25268",
+          "25671"
+        ]
+      },
+      {
+        "source": "PERSON-01946",
+        "target": "PERSON-02432",
+        "weight": 12,
+        "projects": [
+          "24310",
+          "25554",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25888",
+          "25927",
+          "X650162",
+          "X670012",
+          "X680113"
+        ]
+      },
+      {
+        "source": "PERSON-01946",
+        "target": "PERSON-02621",
+        "weight": 7,
+        "projects": [
+          "24310",
+          "25820",
+          "25834",
+          "25839",
+          "25840",
+          "X650162",
+          "X670014"
+        ]
+      },
+      {
+        "source": "PERSON-01980",
+        "target": "PERSON-02242",
+        "weight": 1,
+        "projects": [
+          "23901"
+        ]
+      },
+      {
+        "source": "PERSON-01980",
+        "target": "PERSON-02437",
+        "weight": 1,
+        "projects": [
+          "X660492"
+        ]
+      },
+      {
+        "source": "PERSON-01980",
+        "target": "PERSON-03135",
+        "weight": 43,
+        "projects": [
+          "23765",
+          "23839",
+          "24004",
+          "24005",
+          "24221",
+          "24259",
+          "24295",
+          "24329",
+          "24336",
+          "24337",
+          "24348",
+          "24355",
+          "24777",
+          "25039",
+          "25056",
+          "25092",
+          "25106",
+          "25116",
+          "25122",
+          "25125",
+          "25148",
+          "25149",
+          "25151",
+          "25152",
+          "25153",
+          "25155",
+          "25157",
+          "25261",
+          "25697",
+          "25698",
+          "25699",
+          "25700",
+          "25701",
+          "26031",
+          "26937",
+          "X660474",
+          "X660492",
+          "X670489",
+          "X680297",
+          "X690020",
+          "X690021",
+          "X690246",
+          "X690306"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02015",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02130",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02143",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02758",
+        "weight": 2,
+        "projects": [
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02812",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-02843",
+        "weight": 1,
+        "projects": [
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-03058",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-01991",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-02130",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-02143",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-02758",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-02843",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-03058",
+        "weight": 7,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-03171",
+        "weight": 6,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680278",
+          "X690138"
+        ]
+      },
+      {
+        "source": "PERSON-02015",
+        "target": "PERSON-03173",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-02023",
+        "target": "PERSON-02076",
+        "weight": 8,
+        "projects": [
+          "24431",
+          "X650100",
+          "X650161",
+          "X650179",
+          "X650212",
+          "X650268",
+          "X650462",
+          "X690229"
+        ]
+      },
+      {
+        "source": "PERSON-02023",
+        "target": "PERSON-02240",
+        "weight": 2,
+        "projects": [
+          "X650007",
+          "X650358"
+        ]
+      },
+      {
+        "source": "PERSON-02023",
+        "target": "PERSON-02356",
+        "weight": 7,
+        "projects": [
+          "X650007",
+          "X650033",
+          "X650100",
+          "X650179",
+          "X650212",
+          "X650358",
+          "X650462"
+        ]
+      },
+      {
+        "source": "PERSON-02023",
+        "target": "PERSON-02378",
+        "weight": 1,
+        "projects": [
+          "X650100"
+        ]
+      },
+      {
+        "source": "PERSON-02023",
+        "target": "PERSON-02764",
+        "weight": 1,
+        "projects": [
+          "X650007"
+        ]
+      },
+      {
+        "source": "PERSON-02076",
+        "target": "PERSON-02356",
+        "weight": 6,
+        "projects": [
+          "26130",
+          "X650100",
+          "X650175",
+          "X650179",
+          "X650212",
+          "X650462"
+        ]
+      },
+      {
+        "source": "PERSON-02076",
+        "target": "PERSON-02378",
+        "weight": 1,
+        "projects": [
+          "X650100"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-02143",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-02758",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-02843",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-03058",
+        "weight": 5,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-02130",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-02758",
+        "weight": 4,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-02812",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680277",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-02843",
+        "weight": 4,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-03058",
+        "weight": 12,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670474",
+          "X670475",
+          "X670476",
+          "X680272",
+          "X680277",
+          "X690126",
+          "X690144",
+          "X690151",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-03171",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680277"
+        ]
+      },
+      {
+        "source": "PERSON-02143",
+        "target": "PERSON-03173",
+        "weight": 4,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X680277"
+        ]
+      },
+      {
+        "source": "PERSON-02193",
+        "target": "PERSON-02242",
+        "weight": 1,
+        "projects": [
+          "24031"
+        ]
+      },
+      {
+        "source": "PERSON-02193",
+        "target": "PERSON-02427",
+        "weight": 2,
+        "projects": [
+          "X650739",
+          "X670340"
+        ]
+      },
+      {
+        "source": "PERSON-02193",
+        "target": "PERSON-02773",
+        "weight": 1,
+        "projects": [
+          "X660080"
+        ]
+      },
+      {
+        "source": "PERSON-02193",
+        "target": "PERSON-02893",
+        "weight": 1,
+        "projects": [
+          "24031"
+        ]
+      },
+      {
+        "source": "PERSON-02193",
+        "target": "PERSON-02895",
+        "weight": 1,
+        "projects": [
+          "24031"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02253",
+        "weight": 25,
+        "projects": [
+          "23988",
+          "24310",
+          "25267",
+          "25514",
+          "25553",
+          "25709",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25842",
+          "25888",
+          "25927",
+          "25932",
+          "X650162",
+          "X650206",
+          "X650210",
+          "X650227",
+          "X650267",
+          "X650306",
+          "X670011",
+          "X670012",
+          "X670014",
+          "X680113"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02356",
+        "weight": 2,
+        "projects": [
+          "X650007",
+          "X650358"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02432",
+        "weight": 27,
+        "projects": [
+          "24224",
+          "24310",
+          "24470",
+          "24874",
+          "24909",
+          "24939",
+          "25181",
+          "25514",
+          "25553",
+          "25554",
+          "25555",
+          "25654",
+          "25709",
+          "25759",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25888",
+          "25927",
+          "X650162",
+          "X650210",
+          "X670011",
+          "X670012",
+          "X670013",
+          "X680113"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02621",
+        "weight": 13,
+        "projects": [
+          "24310",
+          "25514",
+          "25553",
+          "25709",
+          "25820",
+          "25834",
+          "25839",
+          "25840",
+          "X650162",
+          "X650172",
+          "X650267",
+          "X650306",
+          "X670014"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02688",
+        "weight": 1,
+        "projects": [
+          "25181"
+        ]
+      },
+      {
+        "source": "PERSON-02240",
+        "target": "PERSON-02764",
+        "weight": 4,
+        "projects": [
+          "24470",
+          "24536",
+          "X650007",
+          "X650112"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02378",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02432",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02437",
+        "weight": 2,
+        "projects": [
+          "X660421",
+          "X690223"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02688",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02893",
+        "weight": 11,
+        "projects": [
+          "23709",
+          "23760",
+          "24031",
+          "25183",
+          "25857",
+          "X660388",
+          "X670314",
+          "X690196",
+          "X690223",
+          "X690227",
+          "X690250"
+        ]
+      },
+      {
+        "source": "PERSON-02242",
+        "target": "PERSON-02895",
+        "weight": 9,
+        "projects": [
+          "23709",
+          "23760",
+          "24031",
+          "25183",
+          "X650466",
+          "X660388",
+          "X690223",
+          "X690227",
+          "X690250"
+        ]
+      },
+      {
+        "source": "PERSON-02253",
+        "target": "PERSON-02432",
+        "weight": 16,
+        "projects": [
+          "24310",
+          "25514",
+          "25553",
+          "25709",
+          "25820",
+          "25833",
+          "25834",
+          "25839",
+          "25840",
+          "25888",
+          "25927",
+          "X650162",
+          "X650210",
+          "X670011",
+          "X670012",
+          "X680113"
+        ]
+      },
+      {
+        "source": "PERSON-02253",
+        "target": "PERSON-02482",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-02253",
+        "target": "PERSON-02621",
+        "weight": 14,
+        "projects": [
+          "24310",
+          "25514",
+          "25553",
+          "25709",
+          "25820",
+          "25834",
+          "25839",
+          "25840",
+          "25983",
+          "X650162",
+          "X650259",
+          "X650267",
+          "X650306",
+          "X670014"
+        ]
+      },
+      {
+        "source": "PERSON-02253",
+        "target": "PERSON-02773",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-02253",
+        "target": "PERSON-02910",
+        "weight": 1,
+        "projects": [
+          "X650613"
+        ]
+      },
+      {
+        "source": "PERSON-02261",
+        "target": "PERSON-02437",
+        "weight": 1,
+        "projects": [
+          "X690166"
+        ]
+      },
+      {
+        "source": "PERSON-02341",
+        "target": "PERSON-02378",
+        "weight": 3,
+        "projects": [
+          "23900",
+          "X650074",
+          "X650191"
+        ]
+      },
+      {
+        "source": "PERSON-02341",
+        "target": "PERSON-02402",
+        "weight": 7,
+        "projects": [
+          "23810",
+          "23900",
+          "X650074",
+          "X660070",
+          "X660071",
+          "X660072",
+          "X670283"
+        ]
+      },
+      {
+        "source": "PERSON-02341",
+        "target": "PERSON-02432",
+        "weight": 9,
+        "projects": [
+          "23810",
+          "23900",
+          "25134",
+          "X650074",
+          "X650183",
+          "X660072",
+          "X670283",
+          "X680036",
+          "X680043"
+        ]
+      },
+      {
+        "source": "PERSON-02341",
+        "target": "PERSON-02688",
+        "weight": 22,
+        "projects": [
+          "23755",
+          "23810",
+          "23900",
+          "24340",
+          "24489",
+          "25134",
+          "X650074",
+          "X650183",
+          "X650191",
+          "X660062",
+          "X660063",
+          "X660065",
+          "X660070",
+          "X660071",
+          "X660072",
+          "X660214",
+          "X670071",
+          "X670074",
+          "X670283",
+          "X680036",
+          "X680038",
+          "X680043"
+        ]
+      },
+      {
+        "source": "PERSON-02356",
+        "target": "PERSON-02378",
+        "weight": 1,
+        "projects": [
+          "X650100"
+        ]
+      },
+      {
+        "source": "PERSON-02356",
+        "target": "PERSON-02437",
+        "weight": 2,
+        "projects": [
+          "23678",
+          "X650217"
+        ]
+      },
+      {
+        "source": "PERSON-02356",
+        "target": "PERSON-02764",
+        "weight": 1,
+        "projects": [
+          "X650007"
+        ]
+      },
+      {
+        "source": "PERSON-02364",
+        "target": "PERSON-02596",
+        "weight": 14,
+        "projects": [
+          "23654",
+          "23659",
+          "24298",
+          "24308",
+          "24398",
+          "24974",
+          "25001",
+          "25080",
+          "25165",
+          "25848",
+          "25880",
+          "X650147",
+          "X670409",
+          "X690129"
+        ]
+      },
+      {
+        "source": "PERSON-02364",
+        "target": "PERSON-02621",
+        "weight": 1,
+        "projects": [
+          "24398"
+        ]
+      },
+      {
+        "source": "PERSON-02378",
+        "target": "PERSON-02402",
+        "weight": 4,
+        "projects": [
+          "23900",
+          "25171",
+          "X650074",
+          "X650142"
+        ]
+      },
+      {
+        "source": "PERSON-02378",
+        "target": "PERSON-02432",
+        "weight": 3,
+        "projects": [
+          "23900",
+          "X650074",
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02378",
+        "target": "PERSON-02437",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02378",
+        "target": "PERSON-02688",
+        "weight": 4,
+        "projects": [
+          "23900",
+          "X650074",
+          "X650191",
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02402",
+        "target": "PERSON-02432",
+        "weight": 5,
+        "projects": [
+          "23810",
+          "23900",
+          "X650074",
+          "X660072",
+          "X670283"
+        ]
+      },
+      {
+        "source": "PERSON-02402",
+        "target": "PERSON-02688",
+        "weight": 8,
+        "projects": [
+          "23810",
+          "23900",
+          "25705",
+          "X650074",
+          "X660070",
+          "X660071",
+          "X660072",
+          "X670283"
+        ]
+      },
+      {
+        "source": "PERSON-02402",
+        "target": "PERSON-03058",
+        "weight": 2,
+        "projects": [
+          "X680280",
+          "X690154"
+        ]
+      },
+      {
+        "source": "PERSON-02402",
+        "target": "PERSON-03171",
+        "weight": 1,
+        "projects": [
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-02402",
+        "target": "PERSON-03173",
+        "weight": 1,
+        "projects": [
+          "X680280"
+        ]
+      },
+      {
+        "source": "PERSON-02427",
+        "target": "PERSON-02482",
+        "weight": 9,
+        "projects": [
+          "23731",
+          "26170",
+          "X650017",
+          "X650527",
+          "X660343",
+          "X660345",
+          "X670305",
+          "X670306",
+          "X690257"
+        ]
+      },
+      {
+        "source": "PERSON-02427",
+        "target": "PERSON-02773",
+        "weight": 14,
+        "projects": [
+          "23731",
+          "26170",
+          "X650017",
+          "X650200",
+          "X650527",
+          "X650693",
+          "X660343",
+          "X660344",
+          "X660345",
+          "X660347",
+          "X670305",
+          "X670306",
+          "X670307",
+          "X670313"
+        ]
+      },
+      {
+        "source": "PERSON-02427",
+        "target": "PERSON-02910",
+        "weight": 3,
+        "projects": [
+          "23731",
+          "26170",
+          "X690257"
+        ]
+      },
+      {
+        "source": "PERSON-02432",
+        "target": "PERSON-02437",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02432",
+        "target": "PERSON-02621",
+        "weight": 9,
+        "projects": [
+          "24310",
+          "25514",
+          "25553",
+          "25709",
+          "25820",
+          "25834",
+          "25839",
+          "25840",
+          "X650162"
+        ]
+      },
+      {
+        "source": "PERSON-02432",
+        "target": "PERSON-02688",
+        "weight": 11,
+        "projects": [
+          "23810",
+          "23900",
+          "25134",
+          "25181",
+          "X650074",
+          "X650183",
+          "X660072",
+          "X660421",
+          "X670283",
+          "X680036",
+          "X680043"
+        ]
+      },
+      {
+        "source": "PERSON-02432",
+        "target": "PERSON-02764",
+        "weight": 1,
+        "projects": [
+          "24470"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-02537",
+        "weight": 2,
+        "projects": [
+          "23766",
+          "X650520"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-02621",
+        "weight": 1,
+        "projects": [
+          "23770"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-02688",
+        "weight": 1,
+        "projects": [
+          "X660421"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-02893",
+        "weight": 2,
+        "projects": [
+          "23766",
+          "X690223"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-02895",
+        "weight": 5,
+        "projects": [
+          "23766",
+          "24696",
+          "X680248",
+          "X690205",
+          "X690223"
+        ]
+      },
+      {
+        "source": "PERSON-02437",
+        "target": "PERSON-03135",
+        "weight": 1,
+        "projects": [
+          "X660492"
+        ]
+      },
+      {
+        "source": "PERSON-02482",
+        "target": "PERSON-02773",
+        "weight": 13,
+        "projects": [
+          "23731",
+          "26170",
+          "X650017",
+          "X650273",
+          "X650527",
+          "X650613",
+          "X660343",
+          "X660345",
+          "X660348",
+          "X670305",
+          "X670306",
+          "X670311",
+          "X690058"
+        ]
+      },
+      {
+        "source": "PERSON-02482",
+        "target": "PERSON-02910",
+        "weight": 12,
+        "projects": [
+          "23731",
+          "23799",
+          "24294",
+          "24603",
+          "25082",
+          "26170",
+          "X650613",
+          "X650687",
+          "X660348",
+          "X660435",
+          "X670311",
+          "X690257"
+        ]
+      },
+      {
+        "source": "PERSON-02537",
+        "target": "PERSON-02893",
+        "weight": 1,
+        "projects": [
+          "23766"
+        ]
+      },
+      {
+        "source": "PERSON-02537",
+        "target": "PERSON-02895",
+        "weight": 1,
+        "projects": [
+          "23766"
+        ]
+      },
+      {
+        "source": "PERSON-02596",
+        "target": "PERSON-02621",
+        "weight": 1,
+        "projects": [
+          "24398"
+        ]
+      },
+      {
+        "source": "PERSON-02758",
+        "target": "PERSON-02812",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02758",
+        "target": "PERSON-02843",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02758",
+        "target": "PERSON-03058",
+        "weight": 5,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680272",
+          "X680278",
+          "X690144"
+        ]
+      },
+      {
+        "source": "PERSON-02758",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-02758",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X660320",
+          "X670287",
+          "X680278"
+        ]
+      },
+      {
+        "source": "PERSON-02773",
+        "target": "PERSON-02910",
+        "weight": 5,
+        "projects": [
+          "23731",
+          "26170",
+          "X650613",
+          "X660348",
+          "X670311"
+        ]
+      },
+      {
+        "source": "PERSON-02812",
+        "target": "PERSON-02843",
+        "weight": 10,
+        "projects": [
+          "25213",
+          "25797",
+          "X670287",
+          "X670478",
+          "X680272",
+          "X680281",
+          "X690091",
+          "X690144",
+          "X690150",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02812",
+        "target": "PERSON-03058",
+        "weight": 6,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680277",
+          "X680281",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02812",
+        "target": "PERSON-03171",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-02812",
+        "target": "PERSON-03173",
+        "weight": 3,
+        "projects": [
+          "X670287",
+          "X680277",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-02843",
+        "target": "PERSON-03058",
+        "weight": 5,
+        "projects": [
+          "X670287",
+          "X680272",
+          "X680281",
+          "X690144",
+          "X690280"
+        ]
+      },
+      {
+        "source": "PERSON-02843",
+        "target": "PERSON-03171",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-02843",
+        "target": "PERSON-03173",
+        "weight": 2,
+        "projects": [
+          "X670287",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-02893",
+        "target": "PERSON-02895",
+        "weight": 21,
+        "projects": [
+          "23709",
+          "23760",
+          "23766",
+          "24031",
+          "24201",
+          "24851",
+          "25183",
+          "X650543",
+          "X650544",
+          "X650731",
+          "X660017",
+          "X660046",
+          "X660226",
+          "X660388",
+          "X670384",
+          "X670512",
+          "X680229",
+          "X680236",
+          "X690223",
+          "X690227",
+          "X690250"
+        ]
+      },
+      {
+        "source": "PERSON-03058",
+        "target": "PERSON-03171",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-03058",
+        "target": "PERSON-03173",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      },
+      {
+        "source": "PERSON-03171",
+        "target": "PERSON-03173",
+        "weight": 9,
+        "projects": [
+          "X650610",
+          "X660320",
+          "X670287",
+          "X670347",
+          "X680276",
+          "X680277",
+          "X680278",
+          "X680280",
+          "X680281"
+        ]
+      }
+    ],
+    "totalPeople": 3366,
+    "totalEdges": 15628,
+    "isolated": 108,
+    "unresolvedMemberships": 594
+  }
+}

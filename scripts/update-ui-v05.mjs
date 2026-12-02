@@ -1,0 +1,12 @@
+import fs from 'node:fs';const p='public/app.js';let s=fs.readFileSync(p,'utf8');
+s=s.replace('function people(rows){return','function legacyPeople(rows){return');
+s=s.replace("area:$('#area').value}","area:$('#area').value,names:$('#showNames')?.checked?'1':'0'}");
+s=s.replace('Local weighted word TF-IDF / cosine v1 · ไม่ใช้ LLM หรือ pretrained embedding · ไม่รองรับการแปลข้ามภาษาอัตโนมัติ','v0.5 · Local bilingual concepts + contextual lexical reranking · ไม่มี LLM / pretrained embedding');
+s=s.replace('<div id="matches"></div>','<div id="queryAnalysis"></div><div id="matches"></div>');
+s=s.replace("$('#matches').innerHTML=people(await api('match',{q:$('#query').value}));","const q=$('#query').value;$('#queryAnalysis').innerHTML=analysisHTML(await api('analysis',{q}));$('#matches').innerHTML=people(await api('match',{q}));");
+s=s.replace('หนึ่งความเชี่ยวชาญต่อบรรทัด · เสนอสมาชิกเมื่อมีหลักฐานและช่วยเพิ่ม coverage เท่านั้น','ใส่โจทย์เต็มหรือทักษะหลายบรรทัด ระบบแยก Domain / Method / Objective และแสดงช่องว่าง');
+s=s.replace('<div id="teamResults"></div>','<label><span><input type="checkbox" id="preferEarly"> ให้โอกาส Early-career เมื่อ coverage และ tier เท่ากัน (provisional)</span></label><div id="teamResults"></div>');
+s=s.replace("manual:manual.join(',')}","manual:manual.join(','),preferEarly:$('#preferEarly')?.checked?'1':'0'}");
+s=s.replace('${p.person} · ${esc(p.career)}','${esc(p.displayName||p.person)} · ${p.person} · ${esc(p.career)}');
+s=s.replace('<h2>${esc(person)} · Expertise Profile</h2>','<h2>${esc(d.displayName||person)} · ${esc(person)} · Expertise Profile</h2>');
+s=s.replace("$('#method').textContent=meta.method;", "$('#method').textContent=meta.method;const label=document.createElement('label');const span=document.createElement('span');const toggle=document.createElement('input');toggle.type='checkbox';toggle.id='showNames';toggle.disabled=!meta.displayNamesAvailable;span.append(toggle,document.createTextNode(' แสดงชื่อภายในเครื่อง (SINGLE_OBSERVED_NAME เท่านั้น)'));label.append(span);$('#method').after(label);");fs.writeFileSync(p,s);

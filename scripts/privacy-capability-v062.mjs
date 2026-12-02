@@ -1,0 +1,8 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+delete process.env.PSURE_INTERNAL_PRESENTATION;delete process.env.PSURE_DISPLAY_NAMES;
+const {server}=await import('../server.mjs');await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base=`http://127.0.0.1:${server.address().port}`,checks=[];
+try{for(const route of ['researchers?names=1&area=FA02','profile?names=1&person=PERSON-02448']){const response=await fetch(`${base}/api/${route}`),body=await response.text();assert.equal(response.status,200);assert.ok(!body.includes('affiliation')&&!body.includes('displayName'));checks.push({request:route,status:response.status,identityFieldsAbsent:true});}
+for(const params of ['names=1&affiliation=missing','names=1&affiliation=review','names=1&researcherQuery=Example']){const response=await fetch(`${base}/api/researchers?${params}`);assert.equal(response.status,403);checks.push({request:'researchers?'+params,status:response.status});}
+for(const path of ['/private/PSURE_Researcher_Affiliation_INTERNAL_ONLY.csv','/api/affiliations']){const response=await fetch(base+path);assert.equal(response.status,404);checks.push({request:path,status:response.status});}
+fs.writeFileSync('output/researcher_affiliation_v062_review/evidence/capability-off-privacy.json',JSON.stringify({at:new Date().toISOString(),status:'PASS',capability:'Both identity environment flags removed in isolated ephemeral-port process; existing 8765 server not stopped or reconfigured',checks},null,2));console.log('Capability-off privacy: 7 real HTTP checks PASS; existing server unchanged');
+}finally{await new Promise(resolve=>server.close(resolve));}

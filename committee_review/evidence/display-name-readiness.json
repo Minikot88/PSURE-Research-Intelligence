@@ -1,0 +1,12 @@
+{
+  "present": true,
+  "rows": 3366,
+  "uniqueKeys": 3366,
+  "foreignKeys": true,
+  "status": {
+    "SINGLE_OBSERVED_NAME": 3326,
+    "MULTIPLE_NAMES_REVIEW": 40
+  },
+  "uiUsesNames": false,
+  "exportIncludesNames": false
+}

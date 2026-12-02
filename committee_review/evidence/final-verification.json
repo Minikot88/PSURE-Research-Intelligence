@@ -1,0 +1,163 @@
+{
+  "at": "2026-12-01T09:33:39.879Z",
+  "sourceChecks": [
+    {
+      "file": "server.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "lib/data.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "lib/engine.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "public/index.html",
+      "unchanged": true
+    },
+    {
+      "file": "public/app.js",
+      "unchanged": true
+    },
+    {
+      "file": "public/style.css",
+      "unchanged": true
+    },
+    {
+      "file": "README.md",
+      "unchanged": true
+    },
+    {
+      "file": "master.md",
+      "unchanged": true
+    },
+    {
+      "file": "MASTER_PROMPT.md",
+      "unchanged": true
+    },
+    {
+      "file": "metrics.json",
+      "unchanged": true
+    },
+    {
+      "file": "manifest.json",
+      "unchanged": true
+    },
+    {
+      "file": ".gitignore",
+      "unchanged": true
+    },
+    {
+      "file": "package.json",
+      "unchanged": true
+    },
+    {
+      "file": "package-lock.json",
+      "unchanged": true
+    },
+    {
+      "file": "tests/engine.test.mjs",
+      "unchanged": true
+    }
+  ],
+  "dataChecks": [
+    {
+      "file": "data/classification_framework.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/collaboration_edges.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/external_memberships.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/focus_area_summary.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/focus_areas.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/network_focus_area_summary.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/network_person_summary.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/no_candidate_review.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/person_area_profiles.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/person_area_project_evidence.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/person_project_relations.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/persons.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/project_area_candidates.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/project_area_scores.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/project_mapping_summary.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/projects.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/review_queue.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/rule_evidence.csv",
+      "unchanged": true
+    },
+    {
+      "file": "data/unresolved_project_relations.csv",
+      "unchanged": true
+    }
+  ],
+  "checks": {
+    "sourceUnchanged": true,
+    "dataUnchanged": true,
+    "csv20": true,
+    "uniquePersons": true,
+    "apiRankScoreMatch": true,
+    "scoreFormula": true,
+    "evidenceRelations": true,
+    "evidenceTitles": true,
+    "teamEvidence": true,
+    "noSensitiveTextPatterns": true,
+    "noForbiddenFiles": true
+  },
+  "privacy": {
+    "findings": [],
+    "method": "Selected text patterns and exact private-display-name matching; file allowlist excludes corpus/private/browser profile; no actual private names included in report",
+    "limitations": "Not full anonymization certification; PNG contents not OCR-scanned; screenshots render PERSON_KEY only; project titles and selected evidence reviewed"
+  },
+  "nameReadiness": "Lookup single=3326/review=40; UI names NOT READY",
+  "status": "PASS"
+}

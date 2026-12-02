@@ -1,0 +1,710 @@
+[
+  {
+    "id": "natural-rubber",
+    "label": "ยางพารา / Natural rubber",
+    "aliases": [
+      "ยางพารา",
+      "ยางธรรมชาติ",
+      "natural rubber"
+    ]
+  },
+  {
+    "id": "food-safety",
+    "label": "ความปลอดภัยอาหาร / Food safety",
+    "aliases": [
+      "ความปลอดภัยอาหาร",
+      "ความปลอดภัยทางอาหาร",
+      "food safety"
+    ]
+  },
+  {
+    "id": "food-quality",
+    "label": "คุณภาพอาหาร / Food quality",
+    "aliases": [
+      "คุณภาพอาหาร",
+      "คุณภาพของอาหาร",
+      "food quality"
+    ]
+  },
+  {
+    "id": "machine-learning",
+    "label": "การเรียนรู้ของเครื่อง / Machine learning",
+    "aliases": [
+      "การเรียนรู้ของเครื่อง",
+      "การเรียนรู้ด้วยเครื่อง",
+      "machine learning"
+    ]
+  },
+  {
+    "id": "deep-learning",
+    "label": "การเรียนรู้เชิงลึก / Deep learning",
+    "aliases": [
+      "การเรียนรู้เชิงลึก",
+      "deep learning"
+    ]
+  },
+  {
+    "id": "artificial-intelligence",
+    "label": "ปัญญาประดิษฐ์ / Artificial intelligence",
+    "aliases": [
+      "ปัญญาประดิษฐ์",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "id": "computer-vision",
+    "label": "คอมพิวเตอร์วิทัศน์ / Computer vision",
+    "aliases": [
+      "คอมพิวเตอร์วิทัศน์",
+      "computer vision",
+      "machine vision"
+    ]
+  },
+  {
+    "id": "image-processing",
+    "label": "การประมวลผลภาพ / Image processing",
+    "aliases": [
+      "การประมวลผลภาพ",
+      "image processing"
+    ]
+  },
+  {
+    "id": "internet-of-things",
+    "label": "อินเทอร์เน็ตของสรรพสิ่ง / IoT",
+    "aliases": [
+      "อินเทอร์เน็ตของสรรพสิ่ง",
+      "internet of things"
+    ]
+  },
+  {
+    "id": "food-packaging",
+    "label": "บรรจุภัณฑ์อาหาร / Food packaging",
+    "aliases": [
+      "บรรจุภัณฑ์อาหาร",
+      "food packaging"
+    ]
+  },
+  {
+    "id": "food-processing",
+    "label": "การแปรรูปอาหาร / Food processing",
+    "aliases": [
+      "การแปรรูปอาหาร",
+      "food processing"
+    ]
+  },
+  {
+    "id": "shelf-life",
+    "label": "อายุการเก็บรักษา / Shelf life",
+    "aliases": [
+      "อายุการเก็บรักษา",
+      "shelf life",
+      "shelf-life"
+    ]
+  },
+  {
+    "id": "food-fermentation",
+    "label": "การหมัก / Fermentation",
+    "aliases": [
+      "การหมัก",
+      "fermentation"
+    ]
+  },
+  {
+    "id": "probiotics",
+    "label": "โพรไบโอติก / Probiotics",
+    "aliases": [
+      "โพรไบโอติก",
+      "โปรไบโอติก",
+      "probiotic",
+      "probiotics"
+    ]
+  },
+  {
+    "id": "antioxidants",
+    "label": "สารต้านอนุมูลอิสระ / Antioxidants",
+    "aliases": [
+      "สารต้านอนุมูลอิสระ",
+      "antioxidant",
+      "antioxidants",
+      "ฤทธิ์ต้านอนุมูลอิสระ",
+      "ต้านอนุมูลอิสระ"
+    ]
+  },
+  {
+    "id": "bioactive-compounds",
+    "label": "สารออกฤทธิ์ทางชีวภาพ / Bioactive compounds",
+    "aliases": [
+      "สารออกฤทธิ์ทางชีวภาพ",
+      "bioactive compound",
+      "bioactive compounds"
+    ]
+  },
+  {
+    "id": "pathogens",
+    "label": "เชื้อก่อโรค / Pathogens",
+    "aliases": [
+      "เชื้อก่อโรค",
+      "pathogen",
+      "pathogens"
+    ]
+  },
+  {
+    "id": "antimicrobial",
+    "label": "ฤทธิ์ต้านจุลชีพ / Antimicrobial activity",
+    "aliases": [
+      "ฤทธิ์ต้านจุลชีพ",
+      "antimicrobial activity"
+    ]
+  },
+  {
+    "id": "microplastics",
+    "label": "ไมโครพลาสติก / Microplastics",
+    "aliases": [
+      "ไมโครพลาสติก",
+      "microplastic",
+      "microplastics"
+    ]
+  },
+  {
+    "id": "wastewater-treatment",
+    "label": "การบำบัดน้ำเสีย / Wastewater treatment",
+    "aliases": [
+      "การบำบัดน้ำเสีย",
+      "บำบัดน้ำเสีย",
+      "wastewater treatment"
+    ]
+  },
+  {
+    "id": "water-quality",
+    "label": "คุณภาพน้ำ / Water quality",
+    "aliases": [
+      "คุณภาพน้ำ",
+      "water quality"
+    ]
+  },
+  {
+    "id": "water-resources",
+    "label": "ทรัพยากรน้ำ / Water resources",
+    "aliases": [
+      "ทรัพยากรน้ำ",
+      "water resources"
+    ]
+  },
+  {
+    "id": "climate-change",
+    "label": "การเปลี่ยนแปลงสภาพภูมิอากาศ / Climate change",
+    "aliases": [
+      "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+      "climate change"
+    ]
+  },
+  {
+    "id": "biodiversity",
+    "label": "ความหลากหลายทางชีวภาพ / Biodiversity",
+    "aliases": [
+      "ความหลากหลายทางชีวภาพ",
+      "biodiversity"
+    ]
+  },
+  {
+    "id": "marine-ecosystems",
+    "label": "ระบบนิเวศทางทะเล / Marine ecosystems",
+    "aliases": [
+      "ระบบนิเวศทางทะเล",
+      "marine ecosystem",
+      "marine ecosystems"
+    ]
+  },
+  {
+    "id": "mangroves",
+    "label": "ป่าชายเลน / Mangroves",
+    "aliases": [
+      "ป่าชายเลน",
+      "mangrove",
+      "mangroves"
+    ]
+  },
+  {
+    "id": "coral-reefs",
+    "label": "แนวปะการัง / Coral reefs",
+    "aliases": [
+      "แนวปะการัง",
+      "coral reef",
+      "coral reefs"
+    ]
+  },
+  {
+    "id": "aquaculture",
+    "label": "การเพาะเลี้ยงสัตว์น้ำ / Aquaculture",
+    "aliases": [
+      "การเพาะเลี้ยงสัตว์น้ำ",
+      "aquaculture"
+    ]
+  },
+  {
+    "id": "shrimp",
+    "label": "กุ้งขาว / White shrimp",
+    "aliases": [
+      "กุ้งขาว",
+      "white shrimp",
+      "litopenaeus vannamei"
+    ]
+  },
+  {
+    "id": "oil-palm",
+    "label": "ปาล์มน้ำมัน / Oil palm",
+    "aliases": [
+      "ปาล์มน้ำมัน",
+      "oil palm"
+    ]
+  },
+  {
+    "id": "rice",
+    "label": "ข้าว / Rice research",
+    "aliases": [
+      "การปลูกข้าว",
+      "ข้าวพันธุ์",
+      "rice cultivation",
+      "oryza sativa"
+    ]
+  },
+  {
+    "id": "plant-disease",
+    "label": "โรคพืช / Plant disease",
+    "aliases": [
+      "โรคพืช",
+      "plant disease",
+      "plant diseases"
+    ]
+  },
+  {
+    "id": "renewable-energy",
+    "label": "พลังงานหมุนเวียน / Renewable energy",
+    "aliases": [
+      "พลังงานหมุนเวียน",
+      "renewable energy"
+    ]
+  },
+  {
+    "id": "solar-energy",
+    "label": "พลังงานแสงอาทิตย์ / Solar energy",
+    "aliases": [
+      "พลังงานแสงอาทิตย์",
+      "solar energy",
+      "photovoltaic"
+    ]
+  },
+  {
+    "id": "biomass",
+    "label": "ชีวมวล / Biomass",
+    "aliases": [
+      "ชีวมวล",
+      "biomass"
+    ]
+  },
+  {
+    "id": "biodiesel",
+    "label": "ไบโอดีเซล / Biodiesel",
+    "aliases": [
+      "ไบโอดีเซล",
+      "biodiesel"
+    ]
+  },
+  {
+    "id": "hydrogen",
+    "label": "พลังงานไฮโดรเจน / Hydrogen energy",
+    "aliases": [
+      "พลังงานไฮโดรเจน",
+      "hydrogen energy",
+      "hydrogen production"
+    ]
+  },
+  {
+    "id": "energy-storage",
+    "label": "การกักเก็บพลังงาน / Energy storage",
+    "aliases": [
+      "การกักเก็บพลังงาน",
+      "energy storage"
+    ]
+  },
+  {
+    "id": "nanomaterials",
+    "label": "วัสดุนาโน / Nanomaterials",
+    "aliases": [
+      "วัสดุนาโน",
+      "nanomaterial",
+      "nanomaterials"
+    ]
+  },
+  {
+    "id": "nanoparticles",
+    "label": "อนุภาคนาโน / Nanoparticles",
+    "aliases": [
+      "อนุภาคนาโน",
+      "nanoparticle",
+      "nanoparticles"
+    ]
+  },
+  {
+    "id": "polymer-composites",
+    "label": "พอลิเมอร์คอมโพสิต / Polymer composites",
+    "aliases": [
+      "พอลิเมอร์คอมโพสิต",
+      "polymer composite",
+      "polymer composites"
+    ]
+  },
+  {
+    "id": "biodegradable",
+    "label": "วัสดุย่อยสลายทางชีวภาพ / Biodegradable materials",
+    "aliases": [
+      "ย่อยสลายทางชีวภาพ",
+      "biodegradable"
+    ]
+  },
+  {
+    "id": "cancer",
+    "label": "มะเร็ง / Cancer",
+    "aliases": [
+      "มะเร็ง",
+      "cancer"
+    ]
+  },
+  {
+    "id": "diabetes",
+    "label": "เบาหวาน / Diabetes",
+    "aliases": [
+      "เบาหวาน",
+      "diabetes",
+      "diabetic"
+    ]
+  },
+  {
+    "id": "cardiovascular",
+    "label": "โรคหัวใจและหลอดเลือด / Cardiovascular disease",
+    "aliases": [
+      "โรคหัวใจและหลอดเลือด",
+      "cardiovascular disease"
+    ]
+  },
+  {
+    "id": "mental-health",
+    "label": "สุขภาพจิต / Mental health",
+    "aliases": [
+      "สุขภาพจิต",
+      "mental health"
+    ]
+  },
+  {
+    "id": "elderly-care",
+    "label": "การดูแลผู้สูงอายุ / Elderly care",
+    "aliases": [
+      "การดูแลผู้สูงอายุ",
+      "elderly care",
+      "older adult care"
+    ]
+  },
+  {
+    "id": "rehabilitation",
+    "label": "การฟื้นฟูสมรรถภาพ / Rehabilitation",
+    "aliases": [
+      "การฟื้นฟูสมรรถภาพ",
+      "rehabilitation"
+    ]
+  },
+  {
+    "id": "telemedicine",
+    "label": "การแพทย์ทางไกล / Telemedicine",
+    "aliases": [
+      "การแพทย์ทางไกล",
+      "telemedicine"
+    ]
+  },
+  {
+    "id": "oral-health",
+    "label": "สุขภาพช่องปาก / Oral health",
+    "aliases": [
+      "สุขภาพช่องปาก",
+      "oral health"
+    ]
+  },
+  {
+    "id": "herbal-medicine",
+    "label": "สมุนไพร / Herbal medicine",
+    "aliases": [
+      "สมุนไพร",
+      "herbal medicine",
+      "medicinal plant",
+      "medicinal plants"
+    ]
+  },
+  {
+    "id": "sustainable-tourism",
+    "label": "การท่องเที่ยวอย่างยั่งยืน / Sustainable tourism",
+    "aliases": [
+      "การท่องเที่ยวอย่างยั่งยืน",
+      "sustainable tourism"
+    ]
+  },
+  {
+    "id": "community-tourism",
+    "label": "การท่องเที่ยวโดยชุมชน / Community-based tourism",
+    "aliases": [
+      "การท่องเที่ยวโดยชุมชน",
+      "community-based tourism",
+      "community based tourism"
+    ]
+  },
+  {
+    "id": "cultural-heritage",
+    "label": "มรดกวัฒนธรรม / Cultural heritage",
+    "aliases": [
+      "มรดกวัฒนธรรม",
+      "มรดกทางวัฒนธรรม",
+      "cultural heritage"
+    ]
+  },
+  {
+    "id": "digital-literacy",
+    "label": "การรู้เท่าทันดิจิทัล / Digital literacy",
+    "aliases": [
+      "การรู้เท่าทันดิจิทัล",
+      "digital literacy"
+    ]
+  },
+  {
+    "id": "learning-outcomes",
+    "label": "ผลสัมฤทธิ์ทางการเรียน / Learning outcomes",
+    "aliases": [
+      "ผลสัมฤทธิ์ทางการเรียน",
+      "learning outcomes",
+      "สัมฤทธิ์ทางการเรียน"
+    ]
+  },
+  {
+    "id": "peacebuilding",
+    "label": "การสร้างสันติภาพ / Peacebuilding",
+    "aliases": [
+      "การสร้างสันติภาพ",
+      "peacebuilding",
+      "peace building"
+    ]
+  },
+  {
+    "id": "social-inequality",
+    "label": "ความเหลื่อมล้ำทางสังคม / Social inequality",
+    "aliases": [
+      "ความเหลื่อมล้ำทางสังคม",
+      "social inequality"
+    ]
+  },
+  {
+    "id": "supply-chain",
+    "label": "โซ่อุปทาน / Supply chain",
+    "aliases": [
+      "โซ่อุปทาน",
+      "ห่วงโซ่อุปทาน",
+      "supply chain"
+    ]
+  },
+  {
+    "id": "circular-economy",
+    "label": "เศรษฐกิจหมุนเวียน / Circular economy",
+    "aliases": [
+      "เศรษฐกิจหมุนเวียน",
+      "circular economy"
+    ]
+  },
+  {
+    "id": "creative-economy",
+    "label": "เศรษฐกิจสร้างสรรค์ / Creative economy",
+    "aliases": [
+      "เศรษฐกิจสร้างสรรค์",
+      "creative economy"
+    ]
+  },
+  {
+    "id": "cultural-capital",
+    "label": "ทุนวัฒนธรรม / Cultural capital",
+    "aliases": [
+      "ทุนวัฒนธรรม",
+      "ทุนทางวัฒนธรรม",
+      "cultural capital"
+    ]
+  },
+  {
+    "id": "carbon-footprint",
+    "label": "คาร์บอนฟุตพริ้นท์ / Carbon footprint",
+    "aliases": [
+      "คาร์บอนฟุตพริ้นท์",
+      "คาร์บอนฟุตพริ้นต์",
+      "carbon footprint"
+    ]
+  },
+  {
+    "id": "carbon-sequestration",
+    "label": "การกักเก็บคาร์บอน / Carbon sequestration",
+    "aliases": [
+      "การกักเก็บคาร์บอน",
+      "กักเก็บคาร์บอน",
+      "carbon sequestration"
+    ]
+  },
+  {
+    "id": "blue-carbon",
+    "label": "คาร์บอนสีน้ำเงิน / Blue carbon",
+    "aliases": [
+      "คาร์บอนสีน้ำเงิน",
+      "blue carbon"
+    ]
+  },
+  {
+    "id": "seagrass",
+    "label": "หญ้าทะเล / Seagrass",
+    "aliases": [
+      "หญ้าทะเล",
+      "seagrass"
+    ]
+  },
+  {
+    "id": "seaweed",
+    "label": "สาหร่ายทะเล / Seaweed",
+    "aliases": [
+      "สาหร่ายทะเล",
+      "seaweed",
+      "seaweeds"
+    ]
+  },
+  {
+    "id": "older-adults",
+    "label": "ผู้สูงอายุ / Older adults",
+    "aliases": [
+      "ผู้สูงอายุ",
+      "older adults",
+      "elderly people"
+    ]
+  },
+  {
+    "id": "higher-education",
+    "label": "อุดมศึกษา / Higher education",
+    "aliases": [
+      "อุดมศึกษา",
+      "higher education"
+    ]
+  },
+  {
+    "id": "english-teaching",
+    "label": "การสอนภาษาอังกฤษ / English language teaching",
+    "aliases": [
+      "การสอนภาษาอังกฤษ",
+      "english language teaching"
+    ]
+  },
+  {
+    "id": "active-learning",
+    "label": "การเรียนรู้เชิงรุก / Active learning",
+    "aliases": [
+      "การเรียนรู้เชิงรุก",
+      "active learning"
+    ]
+  },
+  {
+    "id": "blended-learning",
+    "label": "การเรียนรู้แบบผสมผสาน / Blended learning",
+    "aliases": [
+      "การเรียนรู้แบบผสมผสาน",
+      "blended learning"
+    ]
+  },
+  {
+    "id": "health-promotion",
+    "label": "การส่งเสริมสุขภาพ / Health promotion",
+    "aliases": [
+      "การส่งเสริมสุขภาพ",
+      "health promotion"
+    ]
+  },
+  {
+    "id": "cultural-tourism",
+    "label": "การท่องเที่ยวเชิงวัฒนธรรม / Cultural tourism",
+    "aliases": [
+      "การท่องเที่ยวเชิงวัฒนธรรม",
+      "cultural tourism"
+    ]
+  },
+  {
+    "id": "peace-process",
+    "label": "กระบวนการสันติภาพ / Peace process",
+    "aliases": [
+      "กระบวนการสันติภาพ",
+      "peace process"
+    ]
+  },
+  {
+    "id": "conflict-resolution",
+    "label": "การจัดการความขัดแย้ง / Conflict resolution",
+    "aliases": [
+      "การจัดการความขัดแย้ง",
+      "การแก้ไขความขัดแย้ง",
+      "conflict resolution"
+    ]
+  },
+  {
+    "id": "social-participation",
+    "label": "การมีส่วนร่วมของประชาชน / Public participation",
+    "aliases": [
+      "การมีส่วนร่วมของประชาชน",
+      "public participation",
+      "community participation"
+    ]
+  },
+  {
+    "id": "entrepreneurship",
+    "label": "ผู้ประกอบการ / Entrepreneurship",
+    "aliases": [
+      "ผู้ประกอบการ",
+      "entrepreneurship"
+    ]
+  },
+  {
+    "id": "logistics",
+    "label": "โลจิสติกส์ / Logistics",
+    "aliases": [
+      "โลจิสติกส์",
+      "logistics"
+    ]
+  },
+  {
+    "id": "electrochemistry",
+    "label": "อิมพีแดนซ์สเปกโทรสโกปี / Impedance spectroscopy",
+    "aliases": [
+      "อิมพีแดนซ์สเปกโทรสโกปี",
+      "impedance spectroscopy"
+    ]
+  },
+  {
+    "id": "tourism-research",
+    "label": "การท่องเที่ยว / Tourism research",
+    "aliases": [
+      "การท่องเที่ยว",
+      "tourism research"
+    ]
+  },
+  {
+    "id": "social-wellbeing",
+    "label": "สุขภาวะ / Well-being",
+    "aliases": [
+      "สุขภาวะ",
+      "social well-being"
+    ]
+  },
+  {
+    "id": "randomized-trial",
+    "label": "การทดลองแบบสุ่ม / Randomized trial",
+    "aliases": [
+      "การทดลองแบบสุ่ม",
+      "randomized controlled trial",
+      "randomised controlled trial"
+    ]
+  }
+]

@@ -1,0 +1,1175 @@
+{
+  "at": "2026-12-01T09:27:24.586Z",
+  "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+  "queryExpansion": false,
+  "filters": {
+    "year": "",
+    "faculty": "",
+    "area": ""
+  },
+  "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+  "returnedProjectCount": 40,
+  "projectRetrievalCap": 40,
+  "returnedPersonCount": 30,
+  "personApiCap": 30,
+  "exportedPersonCount": 20,
+  "rankTieBreak": "PERSON_KEY localeCompare ascending",
+  "relatedAreasEvidence": [
+    {
+      "id": "FA01",
+      "label": "การเกษตร",
+      "en": "Agri",
+      "SO": "SO1",
+      "candidates": 886,
+      "anchors": 60,
+      "latentReview": 826,
+      "handoffCandidates": 886,
+      "handoffAnchors": 60,
+      "match": true,
+      "hitProjects": 11
+    },
+    {
+      "id": "FA02",
+      "label": "อาหาร",
+      "en": "Food",
+      "SO": "SO1;SO2;SO3",
+      "candidates": 605,
+      "anchors": 32,
+      "latentReview": 573,
+      "handoffCandidates": 605,
+      "handoffAnchors": 32,
+      "match": true,
+      "hitProjects": 2
+    },
+    {
+      "id": "FA05",
+      "label": "การแพทย์",
+      "en": "Medical",
+      "SO": "SO2",
+      "candidates": 1066,
+      "anchors": 298,
+      "latentReview": 768,
+      "handoffCandidates": 1066,
+      "handoffAnchors": 298,
+      "match": true,
+      "hitProjects": 3
+    },
+    {
+      "id": "FA08",
+      "label": "ภาษาและการศึกษา",
+      "en": "Language Education",
+      "SO": "SO4",
+      "candidates": 567,
+      "anchors": 243,
+      "latentReview": 324,
+      "handoffCandidates": 567,
+      "handoffAnchors": 243,
+      "match": true,
+      "hitProjects": 7
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "26701",
+      "title": "การแปลภาษาจีนด้วย AI: เปรียบเทียบคุณภาพการแปลภาษาจีนเป็นภาษาไทยระหว่าง DeepSeek\nกับ ChatGPT",
+      "year": "2569",
+      "score": 0.19648738896279686,
+      "matchedTerms": [
+        "ai",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "X680218",
+      "title": "การยกระดับการผลิตเมล็ดพันธุ์ข้าวคุณภาพดีและการเพิ่มมูลค่าเมล็ดพันธุ์ข้าวเศรษฐกิจภาคใต้",
+      "year": "2568",
+      "score": 0.17206851241741047,
+      "matchedTerms": [
+        "เพิ่ม",
+        "ผลิต",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X660438",
+      "title": "การขยายผลเชิงพื้นที่ในการพัฒนาการเลี้ยงและการเพิ่มประสิทธิภาพการผลิตโคเนื้อ-โคนมด้วยสมุนไพรไทยโดยใช้พริกป่นและขมิ้นชันในอาหารสัตว์",
+      "year": "2566",
+      "score": 0.16615878576197873,
+      "matchedTerms": [
+        "ใช้",
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X690249",
+      "title": "พฤติกรรมการใช้ปัญญาประดิษฐ์ (AI) เพื่อการเรียนรู้สู่การเป็นพลเมืองโลกของผู้เรียนระดับอุดมศึกษาในประเทศไทย กรณีศึกษามหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต",
+      "year": "2569",
+      "score": 0.15962534571629045,
+      "matchedTerms": [
+        "ใช้",
+        "ai"
+      ],
+      "focusAreas": [
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "X650562",
+      "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+      "year": "2565",
+      "score": 0.15955459015037304,
+      "matchedTerms": [
+        "ใช้",
+        "ผลิต",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "25308",
+      "title": "ความท้าทายในการบูรณาการ AI: การประเมินภาษาที่ปรับปรุงโดย ChatGPT ในระดับอุดมศึกษา",
+      "year": "2568",
+      "score": 0.15543894899604974,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": [
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "26954",
+      "title": "ปัญญาส่งเสริมในการจัดการความรู้: เส้นทางสู่ความได้เปรียบเชิงตำแหน่งทางความรู้ในวิสาหกิจขนาดกลางและขนาดย่อมภาคการผลิตเกษตรและอาหารของไทย",
+      "year": "2569",
+      "score": 0.15245494663562867,
+      "matchedTerms": [
+        "ai",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X680238",
+      "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+      "year": "2568",
+      "score": 0.1502630734231231,
+      "matchedTerms": [
+        "ai",
+        "เพิ่ม"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X680237",
+      "title": "โครงการสร้างและพัฒนาบุคลากรสมรรถนะสูงและวิศวกรเชี่ยวชาญสำหรับผู้ประกอบการให้บริการซอฟต์แวร์อุตสาหกรรม ให้มีทักษะการประยุกต์ใช้การประมวลผลบนระบบคลาวน์ด้วยนวัตกรรมปัญญาประดิษฐ์",
+      "year": "2568",
+      "score": 0.1493662681375183,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X690030",
+      "title": "การพัฒนาและตรวจสอบคุณภาพแบบประเมินทักษะจิตตปัญญาของนักศึกษาพยาบาล",
+      "year": "2569",
+      "score": 0.14752192994707286,
+      "matchedTerms": [
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "27084",
+      "title": "ความตระหนักรู้และมุมมองต่อการใช้เครื่องมือปัญญาประดิษฐ์ในการเรียนการสอนเภสัชศาสตร์ และการปฏิบัติวิชาชีพในอนาคต: มุมมองจากนักศึกษาเภสัชศาสตร์",
+      "year": "2569",
+      "score": 0.144638940964215,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "ai",
+        "ประสิทธิภาพ",
+        "ตรวจ",
+        "สอบ"
+      ],
+      "focusAreas": [
+        "FA05",
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "25953",
+      "title": "การศึกษาการเพิ่มประสิทธิภาพและการกำหนดลักษณะเฉพาะของการผลิตเม็ดสีจากเชื้อราและศักยภาพของสีธรรมชาติเพื่อใช้เป็นสีผสมอาหาร",
+      "year": "2569",
+      "score": 0.14153761947246213,
+      "matchedTerms": [
+        "ใช้",
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X680221",
+      "title": "การผลิตพืชกระท่อมคุณภาพสูง: จากแปลงปลูกสู่มาตรฐานสากล",
+      "year": "2568",
+      "score": 0.14136852211014753,
+      "matchedTerms": [
+        "ผลิต",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X680277",
+      "title": "การใช้เทคโนโลยีและนวัตกรรมในการผลิตอาหารสัตว์เพื่อเพิ่มประสิทธิภาพและส่งเสริมการแปรรูปผลิตภัณฑ์ปศุสัตว์ตลอดห่วงโซ่คุณค่า",
+      "year": "2568",
+      "score": 0.13924838882714438,
+      "matchedTerms": [
+        "ใช้",
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X670475",
+      "title": "การถ่ายทอดเทคโนโลยีเครื่องสับ อัดพืชอาหารสัตว์อเนกประสงค์ ช่วยเพิ่มประสิทธิภาพการผลิตและส่งเสริมการตลาดสินค้าปศุสัตว์ตลอดห่วงโซ่คุณค่า",
+      "year": "2567",
+      "score": 0.137940246986712,
+      "matchedTerms": [
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X680138",
+      "title": "'-",
+      "year": "2568",
+      "score": 0.13244986680753257,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X670476",
+      "title": "การถ่ายทอดเทคโนโลยีการผลิตปูนขาวจากเปลือกหอยสำหรับผลิตอาหารสัตว์",
+      "year": "2567",
+      "score": 0.13164178933002613,
+      "matchedTerms": [
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X660100",
+      "title": "การเคลือบผิวไม่ชอบน้ำอย่างยิ่งยวดด้วยวัสดุธรรมชาติสำหรับการประยุกต์ใช้ในบรรจุภัณฑ์อาหารและของเหลว",
+      "year": "2566",
+      "score": 0.1304722893405803,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA02"
+      ]
+    },
+    {
+      "projectId": "27212",
+      "title": "แอปพลิเคชันสนับสนุนการเรียนรู้ด้านสัตวแพทยศาสตร์",
+      "year": "2569",
+      "score": 0.12860255820816946,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": [
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "25868",
+      "title": "การเสริมสร้างศักยภาพการใช้เทคโนโลยีปัญญาประดิษฐ์เชิงสร้างสรรค์ (Generative AI) ในการสื่อสารการตลาดดิจิทัลของผู้ประกอบการในพื้นที่สามจังหวัดชายแดนใต้",
+      "year": "2569",
+      "score": 0.12599142195372942,
+      "matchedTerms": [
+        "ใช้",
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X680242",
+      "title": "การพัฒนาและประยุกต์ใช้ระบบ Ticketing เพื่อเพิ่มประสิทธิภาพในการบริหารจัดการคำร้องด้าน IT คณะวิทยาการอิสลาม มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี",
+      "year": "2568",
+      "score": 0.12517952704711333,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "เพิ่ม",
+        "ประสิทธิภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "27157",
+      "title": "คุณภาพของปัญญาเสริมและผลการดำเนินงานด้านนวัตกรรมของสตาร์ทอัพไทย",
+      "year": "2569",
+      "score": 0.12507061543203646,
+      "matchedTerms": [
+        "ai",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "25838",
+      "title": "เทคนิคการวัดอุณหภูมิและฟลักซ์ความร้อนขั้นสูงของหัวเผาแก๊สโดยใช้การประมวลผลภาพและแบบจำลอง AI เชิงคาดการณ์",
+      "year": "2569",
+      "score": 0.12499683287850083,
+      "matchedTerms": [
+        "ใช้",
+        "ai",
+        "ประสิทธิภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X690117",
+      "title": "การเพิ่มประสิทธิภาพการขยายพันธุ์ทุเรียนที่มีคุณภาพดีด้วยวิธีการเพาะเลี้ยงเนื้อเยื่อ",
+      "year": "2569",
+      "score": 0.12458103790993044,
+      "matchedTerms": [
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X670379",
+      "title": "งานติดตามตรวจสอบคุณภาพสิ่งแวดล้อมด้านสังคมเศรษฐกิจและการมีส่วนร่วมของประชาชนที่มีต่อการดำเนินงานโรงไฟฟ้าจะนะ ปี 2567",
+      "year": "2567",
+      "score": 0.12316983272819194,
+      "matchedTerms": [
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "27161",
+      "title": "การพัฒนาระบบ AI สำหรับการป้องกันอาชญากรรมเชิงรุกแบบเรียลไทม์ในพื้นที่ฟื้นฟูหลังน้ำท่วม อำเภอ\nหาดใหญ่ จังหวัดสงขลา",
+      "year": "2569",
+      "score": 0.12133028237105505,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "25755",
+      "title": "การเปลี่ยนขยะอาหารมาเป็นตัวดูดซับที่มีประสิทธิภาพในการกำจัดสีย้อมเพื่อประยุกต์ใช้ในการบำบัดน้ำเสีย",
+      "year": "2569",
+      "score": 0.12066186881347658,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "ประสิทธิภาพ",
+        "อาหาร"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "27322",
+      "title": "การพัฒนาและตรวจสอบคุณภาพทางจิตวิทยาการวัดของดัชนีการจัดระเบียบเชิงพัฒนาการ สำหรับเด็กปฐมวัยในพื้นที่จังหวัดชายแดนภาคใต้ของประเทศไทย",
+      "year": "2569",
+      "score": 0.11605593894349968,
+      "matchedTerms": [
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X650558",
+      "title": "การผลิตเชื้อเพลิงคุณภาพสูงและก๊าซชีวภาพจากเศษไม้ยางพาราด้วยวิธีไฮโดรเทอร์มอล",
+      "year": "2565",
+      "score": 0.11534038934086994,
+      "matchedTerms": [
+        "ผลิต",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X690182",
+      "title": "งานติดตามตรวจสอบคุณภาพสิ่งแวดล้อมโรงไฟฟ้าพลังน้ำเขื่อนบางลาง ปี 2569",
+      "year": "2569",
+      "score": 0.11531631455912149,
+      "matchedTerms": [
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "24214",
+      "title": "การออกแบบและพัฒนาระบบต้นแบบในการตรวจสอบผลกระทบที่เกิดจากอุทกภัยในการเก็บเกี่ยวผลผลิตปาล์มน้ำมันโดยใช้ระบบสารสนเทศภูมิศาสตร์และเทคนิคการเรียนรู้ของเครื่อง",
+      "year": "2567",
+      "score": 0.11500738602766025,
+      "matchedTerms": [
+        "ใช้",
+        "ผลิต",
+        "ตรวจ",
+        "สอบ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X680265",
+      "title": "การพัฒนาระบบการติดตามการกินยาวัณโรคผ่านวิดีโอโทรศัพท์มือถือโดยปัญญาประดิษฐ์",
+      "year": "2568",
+      "score": 0.11455101885976417,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X650580",
+      "title": "การผลิตเอนไซม์มูลค่าสูงทางอุตสาหกรรมจากวัสดุเศษเหลือโรงงานแปรรูปอาหารทะเลและการประยุกต์ใช้ผลิตสารออกฤทธิ์ชีวภาพ",
+      "year": "2565",
+      "score": 0.11447656955286829,
+      "matchedTerms": [
+        "ประยุกต์",
+        "ใช้",
+        "ผลิต",
+        "อาหาร"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "24261",
+      "title": "การใช้น้ำขาออกจากระบบผลิตแก๊สชีวภาพที่เพิ่มความเป็นด่างสำหรับนำไปปรับปรุงคุณภาพของแก๊สชีวภาพและผลิตปุ๋ยอินทรีย์เหลว",
+      "year": "2567",
+      "score": 0.11395417602103959,
+      "matchedTerms": [
+        "ใช้",
+        "เพิ่ม",
+        "ผลิต",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA01"
+      ]
+    },
+    {
+      "projectId": "X650016",
+      "title": "การตรวจสอบย้อนกลับในอาหารแปรรูปจากปลาทะเลและผลิตภัณฑ์ด้วยเทคนิค DNA barcoding",
+      "year": "2565",
+      "score": 0.1118760637038788,
+      "matchedTerms": [
+        "ใช้",
+        "ประสิทธิภาพ",
+        "ผลิต",
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ",
+        "อาหาร"
+      ],
+      "focusAreas": [
+        "FA01",
+        "FA02",
+        "FA05"
+      ]
+    },
+    {
+      "projectId": "26282",
+      "title": "Speak up with AI: Thai EFL Students’ willingness to communicate using ChatGPT as a partner",
+      "year": "2568",
+      "score": 0.11108395443181836,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": [
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "25869",
+      "title": "การพัฒนาระบบฮาร์ดแวร์อินเดอะลูปสำหรับการควบคุมมอเตอร์ซิงโครนัสแม่เหล็กถาวรที่ขับเคลื่อนด้วย AI",
+      "year": "2569",
+      "score": 0.11052242743008941,
+      "matchedTerms": [
+        "ai"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "24520",
+      "title": "การจำแนกและตรวจสอบย้อนกลับไก่เบตงโดยใช้เครื่องหมายดีเอ็นเอ",
+      "year": "2567",
+      "score": 0.10922340736727428,
+      "matchedTerms": [
+        "ใช้",
+        "ตรวจ",
+        "สอบ"
+      ],
+      "focusAreas": []
+    },
+    {
+      "projectId": "X680329",
+      "title": "การใช้ประโยชน์จากเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความตระหนักรู้ทางภาษาในการเขียนภาษาอังกฤษ",
+      "year": "2568",
+      "score": 0.10829403450586426,
+      "matchedTerms": [
+        "ใช้",
+        "ai",
+        "เพิ่ม",
+        "ประสิทธิภาพ",
+        "ตรวจ",
+        "สอบ",
+        "คุณภาพ"
+      ],
+      "focusAreas": [
+        "FA05",
+        "FA08"
+      ]
+    },
+    {
+      "projectId": "25162",
+      "title": "ชุดทดสอบสตริปแบบพกพาสำหรับตรวจหาการปนเปื้อนหรือปลอมปนวัวในอาหาร เพื่อสุขภาพและความปลอดภัย",
+      "year": "2568",
+      "score": 0.10741861478087998,
+      "matchedTerms": [
+        "ตรวจ",
+        "สอบ",
+        "อาหาร"
+      ],
+      "focusAreas": []
+    }
+  ],
+  "researchers": [
+    {
+      "rank": 1,
+      "PERSON_KEY": "PERSON-02659",
+      "score": 0.19648738896279688,
+      "best_project_cosine": 0.19648738896279686,
+      "top3_mean_cosine": 0.19648738896279686,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "26701",
+          "title": "การแปลภาษาจีนด้วย AI: เปรียบเทียบคุณภาพการแปลภาษาจีนเป็นภาษาไทยระหว่าง DeepSeek\nกับ ChatGPT",
+          "year": "2569",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.19648738896279686,
+          "matchedTerms": [
+            "ai",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "PERSON_KEY": "PERSON-02705",
+      "score": 0.19648738896279688,
+      "best_project_cosine": 0.19648738896279686,
+      "top3_mean_cosine": 0.19648738896279686,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "26701",
+          "title": "การแปลภาษาจีนด้วย AI: เปรียบเทียบคุณภาพการแปลภาษาจีนเป็นภาษาไทยระหว่าง DeepSeek\nกับ ChatGPT",
+          "year": "2569",
+          "role": "หัวหน้าโครงการ",
+          "projectCosine": 0.19648738896279686,
+          "matchedTerms": [
+            "ai",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "PERSON_KEY": "PERSON-03152",
+      "score": 0.19648738896279688,
+      "best_project_cosine": 0.19648738896279686,
+      "top3_mean_cosine": 0.19648738896279686,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "EARLY_CAREER_CANDIDATE_UNVERIFIED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "26701",
+          "title": "การแปลภาษาจีนด้วย AI: เปรียบเทียบคุณภาพการแปลภาษาจีนเป็นภาษาไทยระหว่าง DeepSeek\nกับ ChatGPT",
+          "year": "2569",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.19648738896279686,
+          "matchedTerms": [
+            "ai",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "PERSON_KEY": "PERSON-02265",
+      "score": 0.1720685124174105,
+      "best_project_cosine": 0.17206851241741047,
+      "top3_mean_cosine": 0.17206851241741047,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "EARLY_CAREER_CANDIDATE_UNVERIFIED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680218",
+          "title": "การยกระดับการผลิตเมล็ดพันธุ์ข้าวคุณภาพดีและการเพิ่มมูลค่าเมล็ดพันธุ์ข้าวเศรษฐกิจภาคใต้",
+          "year": "2568",
+          "role": "หัวหน้าโครงการย่อย",
+          "projectCosine": 0.17206851241741047,
+          "matchedTerms": [
+            "เพิ่ม",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "PERSON_KEY": "PERSON-01823",
+      "score": 0.15962534571629047,
+      "best_project_cosine": 0.15962534571629045,
+      "top3_mean_cosine": 0.15962534571629045,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "OVER_5Y_OBSERVED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X690249",
+          "title": "พฤติกรรมการใช้ปัญญาประดิษฐ์ (AI) เพื่อการเรียนรู้สู่การเป็นพลเมืองโลกของผู้เรียนระดับอุดมศึกษาในประเทศไทย กรณีศึกษามหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต",
+          "year": "2569",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.15962534571629045,
+          "matchedTerms": [
+            "ใช้",
+            "ai"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "PERSON_KEY": "PERSON-02303",
+      "score": 0.15962534571629047,
+      "best_project_cosine": 0.15962534571629045,
+      "top3_mean_cosine": 0.15962534571629045,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "EARLY_CAREER_CANDIDATE_UNVERIFIED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X690249",
+          "title": "พฤติกรรมการใช้ปัญญาประดิษฐ์ (AI) เพื่อการเรียนรู้สู่การเป็นพลเมืองโลกของผู้เรียนระดับอุดมศึกษาในประเทศไทย กรณีศึกษามหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต",
+          "year": "2569",
+          "role": "หัวหน้าโครงการ",
+          "projectCosine": 0.15962534571629045,
+          "matchedTerms": [
+            "ใช้",
+            "ai"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "PERSON_KEY": "PERSON-00103",
+      "score": 0.15955459015037307,
+      "best_project_cosine": 0.15955459015037304,
+      "top3_mean_cosine": 0.15955459015037304,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "OVER_5Y_OBSERVED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X650562",
+          "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+          "year": "2565",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.15955459015037304,
+          "matchedTerms": [
+            "ใช้",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "PERSON_KEY": "PERSON-00502",
+      "score": 0.15955459015037307,
+      "best_project_cosine": 0.15955459015037304,
+      "top3_mean_cosine": 0.15955459015037304,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "OVER_5Y_OBSERVED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X650562",
+          "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+          "year": "2565",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.15955459015037304,
+          "matchedTerms": [
+            "ใช้",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "PERSON_KEY": "PERSON-01803",
+      "score": 0.15955459015037307,
+      "best_project_cosine": 0.15955459015037304,
+      "top3_mean_cosine": 0.15955459015037304,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "OVER_5Y_OBSERVED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X650562",
+          "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+          "year": "2565",
+          "role": "ที่ปรึกษาโครงการ",
+          "projectCosine": 0.15955459015037304,
+          "matchedTerms": [
+            "ใช้",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "PERSON_KEY": "PERSON-01855",
+      "score": 0.15955459015037307,
+      "best_project_cosine": 0.15955459015037304,
+      "top3_mean_cosine": 0.15955459015037304,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "OVER_5Y_OBSERVED",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X650562",
+          "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+          "year": "2565",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.15955459015037304,
+          "matchedTerms": [
+            "ใช้",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "PERSON_KEY": "PERSON-02362",
+      "score": 0.15773598334635053,
+      "best_project_cosine": 0.15955459015037304,
+      "top3_mean_cosine": 0.1504615561302603,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 2,
+      "reason": "มีโครงการจริง 2 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X650562",
+          "title": "การผลิตพืชกระท่อมคุณภาพภายใต้มาตรฐานการปฏิบัติทางการเกษตรที่ดีเพื่อใช้ประโยชน์ทางการแพทย์",
+          "year": "2565",
+          "role": "หัวหน้าโครงการ",
+          "projectCosine": 0.15955459015037304,
+          "matchedTerms": [
+            "ใช้",
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        },
+        {
+          "projectId": "X680221",
+          "title": "การผลิตพืชกระท่อมคุณภาพสูง: จากแปลงปลูกสู่มาตรฐานสากล",
+          "year": "2568",
+          "role": "หัวหน้าโครงการย่อย",
+          "projectCosine": 0.14136852211014753,
+          "matchedTerms": [
+            "ผลิต",
+            "คุณภาพ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "PERSON_KEY": "PERSON-02277",
+      "score": 0.15543894899604974,
+      "best_project_cosine": 0.15543894899604974,
+      "top3_mean_cosine": 0.15543894899604974,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "25308",
+          "title": "ความท้าทายในการบูรณาการ AI: การประเมินภาษาที่ปรับปรุงโดย ChatGPT ในระดับอุดมศึกษา",
+          "year": "2568",
+          "role": "หัวหน้าโครงการ",
+          "projectCosine": 0.15543894899604974,
+          "matchedTerms": [
+            "ai"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "PERSON_KEY": "PERSON-00525",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "PERSON_KEY": "PERSON-00786",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "PERSON_KEY": "PERSON-01497",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "PERSON_KEY": "PERSON-01507",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "PERSON_KEY": "PERSON-01508",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "PERSON_KEY": "PERSON-01509",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "PERSON_KEY": "PERSON-01510",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "PERSON_KEY": "PERSON-01511",
+      "score": 0.1502630734231231,
+      "best_project_cosine": 0.1502630734231231,
+      "top3_mean_cosine": 0.1502630734231231,
+      "best_weight": 0.8,
+      "mean_weight": 0.2,
+      "career_stage": "UNKNOWN_NO_HISTORY",
+      "evidence_project_count": 1,
+      "reason": "มีโครงการจริง 1 โครงการใน top-40 retrieval ที่มีคำร่วมกับโจทย์; คะแนน 0.8×best + 0.2×top3Mean; ไม่ใช่การรับรองความเชี่ยวชาญ AI",
+      "query": "การประยุกต์ใช้ AI เพื่อเพิ่มประสิทธิภาพการผลิตและตรวจสอบคุณภาพอาหาร",
+      "filters_json": "{\"year\":\"\",\"faculty\":\"\",\"area\":\"\"}",
+      "method": "Local weighted word TF-IDF / cosine v1 (Intl.Segmenter th); no pretrained semantic model",
+      "evidence": [
+        {
+          "projectId": "X680238",
+          "title": "พัฒนาระบบนิเวศน์ด้านเทคโนโลยีปัญญาประดิษฐ์เพื่อเสริมสร้างความรู้ความเข้าใจและเพิ่มขีดความสามารถทางการแข่งขันของเครือข่ายวิศวกรรมปัญญาประดิษฐ์",
+          "year": "2568",
+          "role": "ผู้ร่วมวิจัย",
+          "projectCosine": 0.1502630734231231,
+          "matchedTerms": [
+            "ai",
+            "เพิ่ม"
+          ]
+        }
+      ]
+    }
+  ],
+  "benchmarkCaveat": "Unmodified Thai query; no translations/expansions; no area filter; matches lexical terms, not independently validated relevance"
+}

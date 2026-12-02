@@ -1,0 +1,1 @@
+import fs from 'node:fs';const s=fs.readFileSync('scripts/capture-v062.mjs','utf8'),start=s.slice(0,s.indexOf("await wait(\"document.querySelectorAll('.executive-kpis"));const finish="}finally{ws?.close();chrome.kill();}\n";fs.writeFileSync('scripts/layout-v062.mjs',start+fs.readFileSync('scripts/layout-probe-v062.txt','utf8')+finish);

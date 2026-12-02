@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='public/executive.js';fs.writeFileSync(p,fs.readFileSync(p,'utf8').replace('${a.FOCUS_AREA_ID} ${esc(a.FOCUS_AREA_TH_WORKING_LABEL.slice(0,22))}','${esc(a.FOCUS_AREA_TH_WORKING_LABEL.slice(0,22))}'));

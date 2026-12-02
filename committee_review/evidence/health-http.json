@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-01T09:27:24.735Z",
+  "checks": [
+    {
+      "path": "/api/meta",
+      "status": 200,
+      "ms": 71
+    },
+    {
+      "path": "/api/overview",
+      "status": 200,
+      "ms": 13
+    },
+    {
+      "path": "/api/classification-summary",
+      "status": 200,
+      "ms": 4
+    },
+    {
+      "path": "/api/network",
+      "status": 200,
+      "ms": 33
+    },
+    {
+      "path": "/api/projects",
+      "status": 200,
+      "ms": 13
+    },
+    {
+      "path": "/api/match",
+      "status": 200,
+      "ms": 17
+    },
+    {
+      "path": "/api/team",
+      "status": 200,
+      "ms": 74
+    },
+    {
+      "path": "/api/team",
+      "status": 200,
+      "ms": 56
+    }
+  ]
+}

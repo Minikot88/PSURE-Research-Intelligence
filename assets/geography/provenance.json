@@ -1,0 +1,48 @@
+{
+  "fetchedAt": "2026-12-02T02:24:17.695Z",
+  "sources": [
+    {
+      "file": "province.json",
+      "url": "https://raw.githubusercontent.com/kongvut/thai-province-data/master/api/latest/province.json",
+      "bytes": 21205,
+      "sha256": "8696f01825cde1443f4dacb5efd4d16bd460cbc910870434a524496ef71065b0"
+    },
+    {
+      "file": "district.json",
+      "url": "https://raw.githubusercontent.com/kongvut/thai-province-data/master/api/latest/district.json",
+      "bytes": 310074,
+      "sha256": "0682df1dd2d462f98526fde22343902eeeed7fbaff01cdd608090087412a3200"
+    },
+    {
+      "file": "sub_district.json",
+      "url": "https://raw.githubusercontent.com/kongvut/thai-province-data/master/api/latest/sub_district.json",
+      "bytes": 2932557,
+      "sha256": "946d4db09db3b7f3026c6d050173332d71c1515f083a1a13c4a97244f140ee31"
+    },
+    {
+      "file": "THAI-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/kongvut/thai-province-data/master/LICENSE",
+      "bytes": 1072,
+      "sha256": "dd34a629e3b86890c98c54916b9aae5f1ad6d1c6e4b88f85f36282e2aa2f7c1d"
+    },
+    {
+      "file": "countries-th.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/th/territories.json",
+      "bytes": 16305,
+      "sha256": "e4c6fd21ec75686f51e9bf986856cac2d6a4cddefe9065373282a7510bcefcd0"
+    },
+    {
+      "file": "countries-en.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/en/territories.json",
+      "bytes": 10190,
+      "sha256": "1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04"
+    },
+    {
+      "file": "CLDR-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/LICENSE",
+      "bytes": 2033,
+      "sha256": "220ba0e1c43b99530d2d5bdb892a99dca0989414f51ab695ecd90163eaa1ec3b"
+    }
+  ],
+  "scope": "Public names reference; not official verified research-site data. Runtime offline, no geocoding API."
+}

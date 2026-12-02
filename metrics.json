@@ -1,0 +1,32 @@
+{
+  "snapshot": "2026-12-01",
+  "projects": 3850,
+  "resolved_person_groups": 3366,
+  "person_project_relations": 11709,
+  "projects_with_resolved_person": 3796,
+  "collaboration_edges": 15628,
+  "people_with_collaborators": 3258,
+  "isolated_person_groups": 108,
+  "connected_components_including_isolates": 182,
+  "largest_component": 2992,
+  "repeat_collaboration_edges": 3972,
+  "project_area_scores": 46200,
+  "candidate_project_area_pairs": 3744,
+  "checks": {
+    "unique_project_and_person_keys": "PASS",
+    "unique_person_project_pairs": "PASS",
+    "relation_foreign_keys": "PASS",
+    "complete_project_area_cartesian": "PASS",
+    "candidate_foreign_keys": "PASS",
+    "edge_project_evidence": "PASS"
+  },
+  "limitations": [
+    "Resolved person groups based on nonconflicting card format; 181 staff keys unresolved.",
+    "Focus area assignments preliminary; not expert validated.",
+    "Career stage from earliest observed profile date, completeness not confirmed.",
+    "Co-project edges are historical association, not proof of willingness or current availability.",
+    "Project owner faculty is not person affiliation.",
+    "No pretrained embedding or contextual LLM executed in this handoff."
+  ],
+  "projects_without_resolved_person": 54
+}

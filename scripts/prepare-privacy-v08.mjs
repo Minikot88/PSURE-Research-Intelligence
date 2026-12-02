@@ -1,0 +1,1 @@
+import fs from 'node:fs';let s=fs.readFileSync('scripts/privacy-capability-v07.mjs','utf8').replaceAll('topic_geography_v07_review','classification_concepts_v08_review').replaceAll('intelligence=1','intelligence=2').replaceAll('v0.7','v0.8');fs.writeFileSync('scripts/privacy-capability-v08.mjs',s);

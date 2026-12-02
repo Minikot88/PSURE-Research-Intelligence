@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='scripts/capture-v06.mjs';let s=fs.readFileSync(p,'utf8');s=s.replace("await click('#nodeList [data-person]');","await click('[data-network-edge]');await wait(\"document.querySelector('#edgeInfo [data-project]')!==null\");await click('#nodeList [data-person]');");fs.writeFileSync(p,s);

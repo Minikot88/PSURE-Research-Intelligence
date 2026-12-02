@@ -1,0 +1,1 @@
+import fs from 'node:fs';const path='public/strategic-v08.js';let s=fs.readFileSync(path,'utf8');s=s.replace('<details><summary>Classification evidence v0.8</summary>','<p>${x.classifications.map(c=>`<span class="tag">${esc(c.status)}</span>`).join(" ")}</p><details><summary>Classification evidence v0.8</summary>');fs.writeFileSync(path,s);

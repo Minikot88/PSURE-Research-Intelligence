@@ -1,0 +1,78 @@
+{
+  "version": "contextual-focus-v0.8",
+  "authority": "Working interpretation of data/classification_framework.csv; original university PDF not available locally; not expert policy validation",
+  "rules": [
+    {
+      "area": "FA01",
+      "core": "เกษตร|agricultur|เพาะปลูก|การปลูก|การเลี้ยง|เพาะเลี้ยง|ปศุสัตว์|ฟาร์ม|farming|farm |crop |horticultur|fertiliz|fertilis|ปุ๋ย|โรคพืช|plant disease|plant pathogen|soil fertility|ชลประทาน|irrigation|animal feed|อาหารสัตว์|pest control|plant breeding",
+      "target": "พืช|สัตว์|ปลา|กุ้ง|ดิน|ปุ๋ย|เกษตร|ฟาร์ม|พันธุ์|ผลผลิต|plant|crop|soil|livestock|shrimp|fish|farm|feed|agricultur|pest|seed|animal|irrigation",
+      "exclusion": "Industrial plant-derived material or clinical extract alone is not agricultural production"
+    },
+    {
+      "area": "FA02",
+      "core": "อาหาร|food|โภชนาการ|nutrition|edible|ผลิตภัณฑ์นม|น้ำนม|เบเกอรี่|เครื่องดื่ม|beverage|fish fillet|เนื้อปลา|seafood|meat product",
+      "target": "อาหาร|food|โภชนาการ|nutrition|edible|น้ำนม|ผลิตภัณฑ์นม|เครื่องดื่ม|beverage|seafood|meat|fillet|bakery|เบเกอรี่",
+      "exclusion": "Animal-feed-only and extract-as-medicine-only do not imply human food"
+    },
+    {
+      "area": "FA03",
+      "core": "สุขภาวะ|wellness|wellbeing|well-being|สุขภาพจิต|mental health|ส่งเสริมสุขภาพ|health promotion|คุณภาพชีวิต|quality of life|physical activity|ออกกำลังกาย|disease prevention|ป้องกันโรค|public health|สาธารณสุข|health behavior|health literacy|อาชีวอนามัย",
+      "target": "สุขภาพ|สุขภาวะ|ชีวิต|ผู้|ชุมชน|พฤติกรรม|health|life|people|wellness|wellbeing|physical|exercise|mental",
+      "exclusion": "Clinical therapy alone does not imply wellness"
+    },
+    {
+      "area": "FA04",
+      "core": "ผู้สูงอายุ|ผู้สูงวัย|สังคมสูงวัย|สูงวัย|elderly|older adult|older people|older person|geriatric|aging society|ageing society|population aging|population ageing|age-friendly",
+      "target": "ผู้สูง|สูงวัย|สังคม|คน|มนุษย์|elderly|older|geriatric|population|society|people|adult",
+      "exclusion": "Material/cellular aging alone does not imply human aging"
+    },
+    {
+      "area": "FA05",
+      "core": "ผู้ป่วย|patient|clinical|ทางคลินิก|การแพทย์|medical|มะเร็ง|cancer|carcinoma|tumou?r|เบาหวาน|diabet|โรคไต|kidney disease|โรคหัวใจ|cardiovascular|drug delivery|drug discovery|วัคซีน|vaccine|เภสัช|pharmaceut|การพยาบาล|nursing|ทันต|dental|dentist|biomedical|การวินิจฉัย|diagnos|การสมานแผล|wound healing",
+      "target": "ผู้ป่วย|โรค|การแพทย์|รักษา|ยา|คลินิก|มะเร็ง|เบาหวาน|พยาบาล|ทันต|patient|disease|medical|clinical|therap|drug|cancer|diabet|tumou?r|diagnos|nurs|dental|wound|vaccine|pharmaceut",
+      "exclusion": "Generic bioactivity/antimicrobial action needs a medical target"
+    },
+    {
+      "area": "FA06",
+      "core": "ทะเล|มหาสมุทร|marine|ocean|ชายฝั่ง|coastal|ป่าชายเลน|mangrove|coral|ปะการัง|seagrass|หญ้าทะเล|ทะเลสาบสงขลา|songkhla lagoon|songkhla lake|estuar|ประมงทะเล",
+      "target": "ทะเล|มหาสมุทร|ชายฝั่ง|ปะการัง|ป่าชายเลน|หญ้าทะเล|marine|ocean|coastal|sea |seawater|coral|mangrove|seagrass|lagoon|estuar",
+      "exclusion": "Freshwater or generic aquaculture alone is not marine research"
+    },
+    {
+      "area": "FA07",
+      "core": "ภูมิอากาศ|climate|โลกร้อน|global warming|ก๊าซเรือนกระจก|greenhouse|carbon footprint|carbon sequestration|carbon emission|กักเก็บคาร์บอน|คาร์บอนฟุต|carbon capture|carbon dioxide capture|blue carbon|คาร์บอนสีน้ำเงิน",
+      "target": "ภูมิอากาศ|climate|โลกร้อน|warming|เรือนกระจก|greenhouse|emission|ลดคาร์บอน|คาร์บอน|carbon|adaptation|mitigation",
+      "exclusion": "Energy/environment/disaster/carbon material alone is not climate objective"
+    },
+    {
+      "area": "FA08",
+      "core": "การเรียนการสอน|การจัดการเรียนรู้|หลักสูตร|นักเรียน|ผู้เรียน|ครู|ห้องเรียน|ภาษาไทย|ภาษาอังกฤษ|ภาษามลายู|education|teaching|pedagog|curriculum|student|teacher|classroom|language learning|language teaching|literacy education|academic achievement|ระบบการศึกษา|การจัดการศึกษา|โรงเรียน|การศึกษาปฐมวัย|อุดมศึกษา",
+      "target": "นักเรียน|ผู้เรียน|นักศึกษา|ครู|หลักสูตร|การสอน|การเรียน|ภาษาไทย|ภาษาอังกฤษ|ภาษามลายู|student|teacher|curriculum|education|teaching|classroom|language (?:learning|teaching|education)|literacy|ระบบการศึกษา|โรงเรียน|ปฐมวัย|อุดมศึกษา",
+      "exclusion": "Machine learning/programming language alone is not human education"
+    },
+    {
+      "area": "FA09",
+      "core": "สันติภาพ|peace|ความขัดแย้ง|conflict|ความรุนแรง|violence|สิทธิมนุษยชน|human rights|social cohesion|พหุวัฒนธรรม|multicultural|reconciliation|coexistence|การอยู่ร่วมกัน",
+      "target": "สันติ|สังคม|มนุษย|ชุมชน|ชาติพันธุ์|การเมือง|ศาสนา|พหุวัฒนธรรม|ปรองดอง|peace|social|human|communit|ethnic|politic|religio|intergroup|multicultural|reconciliation|coexistence",
+      "exclusion": "Border location or technical conflict alone is supporting context"
+    },
+    {
+      "area": "FA10",
+      "core": "ฮาลาล|ฮะลาล|หะลาล|(?<![a-z])halal(?![a-z])|muslim[- ]friendly tourism",
+      "target": "อาหาร|ผลิตภัณฑ์|เครื่องสำอาง|ท่องเที่ยว|รับรอง|มาตรฐาน|ตรวจ|ห่วงโซ่|โลจิสติกส์|เศรษฐกิจ|บริการ|อุตสาหกรรม|วัตถุดิบ|ผู้บริโภค|food|product|cosmetic|tourism|certif|standard|authentic|traceab|supply|logistic|econom|service|industr|ingredient|consumer|assurance|pharmaceut",
+      "exclusion": "Tourism/border/religion/Muslim population without halal-related objective is not halal evidence"
+    },
+    {
+      "area": "FA11",
+      "core": "เศรษฐกิจสร้างสรรค์|creative econom|creative industr|ทุนวัฒนธรรม|ทุนทางวัฒนธรรม|cultural capital|cultural econom|มรดกวัฒนธรรม|มรดกทางวัฒนธรรม|cultural heritage|หัตถกรรม|handicraft|soft power|ภูมิปัญญาท้องถิ่น|local wisdom|ผลิตภัณฑ์วัฒนธรรม|cultural product|creative media|สื่อสร้างสรรค์",
+      "target": "วัฒนธรรม|สร้างสรรค์|ภูมิปัญญา|หัตถกรรม|เศรษฐกิจ|cultural|creative|handicraft|wisdom|soft power|heritage",
+      "exclusion": "Generic innovation/technology/design/economy alone is not creative economy"
+    },
+    {
+      "area": "FA12",
+      "core": "ท่องเที่ยว|tourism|tourist|hospitality management|hotel management|การจัดการโรงแรม|ธุรกิจโรงแรม",
+      "target": "ท่องเที่ยว|นักท่องเที่ยว|แหล่งท่องเที่ยว|โรงแรม|touris|destination|hospitality|hotel management|travel experience",
+      "exclusion": "Tourist location/hotel as collection site alone is not tourism objective"
+    }
+  ]
+}

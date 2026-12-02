@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PSURE • Research Intelligence</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <aside>
+        <div class="brand">P<span>◈</span>SURE</div>
+        <p>RESEARCH INTELLIGENCE<br>Phase 2 · Internal prototype</p>
+        <nav id="nav"></nav>
+        <div class="aside-foot">PRPM SNAPSHOT<br><strong>01 ธันวาคม 2569</strong><br>Local processing only<br>12
+            หมุดหมาย = Use Case 01</div>
+    </aside>
+    <main>
+        <header>
+            <div><small>PSU / RESEARCH & INNOVATION</small>
+                <h1 id="heading">ภาพรวมงานวิจัย</h1>
+                <p>จากหลักฐานโครงการ สู่การค้นหาความเชี่ยวชาญและความร่วมมือ</p>
+            </div><span class="pill">● LOCAL PROTOTYPE</span>
+        </header>
+        <div class="notice">ผลจับคู่และหมวดหมู่เป็น baseline เบื้องต้น ยังไม่ผ่านการรับรองโดยผู้เชี่ยวชาญ
+            คะแนนไม่ใช่ความน่าจะเป็นหรือ accuracy · อายุงานอ้างประวัติแรกสุดที่สังเกตได้ ไม่ใช่วันเริ่มงานที่ยืนยันแล้ว
+        </div>
+        <section class="filters"><label>ปีงบประมาณ<select id="year">
+                    <option value="">ทุกปี</option>
+                </select></label><label>คณะเจ้าของโครงการ<select id="faculty">
+                    <option value="">ทุกคณะ</option>
+                </select></label><label>Focus Area<select id="area">
+                    <option value="">ทุกหมวด / ไม่จำกัดกรอบ</option>
+                </select></label><button id="apply">ใช้ตัวกรอง</button></section>
+        <p id="method" class="muted"></p>
+        <div id="error" role="alert"></div>
+        <section id="content" aria-live="polite">กำลังโหลดข้อมูล…</section>
+        <dialog id="detail"><button id="close">ปิด ×</button>
+            <div id="detailContent"></div>
+        </dialog>
+        <footer>ข้อมูลบุคลากรนับ PERSON_KEY · คณะเจ้าของโครงการไม่ใช่สังกัดบุคคล · ข้อมูลภายใน ห้ามเผยแพร่</footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+data/
+private/
+output/
+*.xlsx
+*.csv
+*.zip
+*.sqlite*
+*.db
+.env*
+.venv/
+__pycache__/
+.cache/
+models/
+node_modules/
+*.log
+test-results/
+playwright-report/

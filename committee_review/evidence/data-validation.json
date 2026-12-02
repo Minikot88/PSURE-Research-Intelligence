@@ -1,0 +1,318 @@
+{
+  "at": "2026-12-01T09:27:24.140Z",
+  "snapshot": "2026-12-01",
+  "actual": {
+    "projects": 3850,
+    "resolved_person_groups": 3366,
+    "person_project_relations": 11709,
+    "projects_with_resolved_person": 3796,
+    "projects_without_resolved_person": 54,
+    "collaboration_edges": 15628,
+    "people_with_collaborators": 3258,
+    "isolated_person_groups": 108,
+    "connected_components_including_isolates": 182,
+    "largest_component": 2992,
+    "repeat_collaboration_edges": 3972,
+    "project_area_scores": 46200,
+    "candidate_project_area_pairs": 3744
+  },
+  "baseline": {
+    "snapshot": "2026-12-01",
+    "projects": 3850,
+    "resolved_person_groups": 3366,
+    "person_project_relations": 11709,
+    "projects_with_resolved_person": 3796,
+    "collaboration_edges": 15628,
+    "people_with_collaborators": 3258,
+    "isolated_person_groups": 108,
+    "connected_components_including_isolates": 182,
+    "largest_component": 2992,
+    "repeat_collaboration_edges": 3972,
+    "project_area_scores": 46200,
+    "candidate_project_area_pairs": 3744,
+    "checks": {
+      "unique_project_and_person_keys": "PASS",
+      "unique_person_project_pairs": "PASS",
+      "relation_foreign_keys": "PASS",
+      "complete_project_area_cartesian": "PASS",
+      "candidate_foreign_keys": "PASS",
+      "edge_project_evidence": "PASS"
+    },
+    "limitations": [
+      "Resolved person groups based on nonconflicting card format; 181 staff keys unresolved.",
+      "Focus area assignments preliminary; not expert validated.",
+      "Career stage from earliest observed profile date, completeness not confirmed.",
+      "Co-project edges are historical association, not proof of willingness or current availability.",
+      "Project owner faculty is not person affiliation.",
+      "No pretrained embedding or contextual LLM executed in this handoff."
+    ],
+    "projects_without_resolved_person": 54
+  },
+  "checks": {
+    "dataHashes": true,
+    "keys": true,
+    "uniqueRelations": true,
+    "relationFK": true,
+    "scoresCartesian": true,
+    "candidateFK": true,
+    "edgeEvidence": true,
+    "careerConsistency": true,
+    "baseline": true
+  },
+  "focus": [
+    {
+      "id": "FA01",
+      "label": "การเกษตร",
+      "en": "Agri",
+      "SO": "SO1",
+      "candidates": 886,
+      "anchors": 60,
+      "latentReview": 826,
+      "handoffCandidates": 886,
+      "handoffAnchors": 60,
+      "match": true
+    },
+    {
+      "id": "FA02",
+      "label": "อาหาร",
+      "en": "Food",
+      "SO": "SO1;SO2;SO3",
+      "candidates": 605,
+      "anchors": 32,
+      "latentReview": 573,
+      "handoffCandidates": 605,
+      "handoffAnchors": 32,
+      "match": true
+    },
+    {
+      "id": "FA03",
+      "label": "สุขภาวะ",
+      "en": "Wellness",
+      "SO": "SO2;SO5",
+      "candidates": 128,
+      "anchors": 24,
+      "latentReview": 104,
+      "handoffCandidates": 128,
+      "handoffAnchors": 24,
+      "match": true
+    },
+    {
+      "id": "FA04",
+      "label": "สังคมสูงวัย",
+      "en": "Aging",
+      "SO": "SO2",
+      "candidates": 68,
+      "anchors": 20,
+      "latentReview": 48,
+      "handoffCandidates": 68,
+      "handoffAnchors": 20,
+      "match": true
+    },
+    {
+      "id": "FA05",
+      "label": "การแพทย์",
+      "en": "Medical",
+      "SO": "SO2",
+      "candidates": 1066,
+      "anchors": 298,
+      "latentReview": 768,
+      "handoffCandidates": 1066,
+      "handoffAnchors": 298,
+      "match": true
+    },
+    {
+      "id": "FA06",
+      "label": "ทะเลและมหาสมุทร",
+      "en": "Ocean",
+      "SO": "SO3",
+      "candidates": 154,
+      "anchors": 109,
+      "latentReview": 45,
+      "handoffCandidates": 154,
+      "handoffAnchors": 109,
+      "match": true
+    },
+    {
+      "id": "FA07",
+      "label": "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+      "en": "Climate Change",
+      "SO": "SO3",
+      "candidates": 42,
+      "anchors": 26,
+      "latentReview": 16,
+      "handoffCandidates": 42,
+      "handoffAnchors": 26,
+      "match": true
+    },
+    {
+      "id": "FA08",
+      "label": "ภาษาและการศึกษา",
+      "en": "Language Education",
+      "SO": "SO4",
+      "candidates": 567,
+      "anchors": 243,
+      "latentReview": 324,
+      "handoffCandidates": 567,
+      "handoffAnchors": 243,
+      "match": true
+    },
+    {
+      "id": "FA09",
+      "label": "สันติภาพและความขัดแย้ง",
+      "en": "Peace Conflict",
+      "SO": "SO4",
+      "candidates": 29,
+      "anchors": 19,
+      "latentReview": 10,
+      "handoffCandidates": 29,
+      "handoffAnchors": 19,
+      "match": true
+    },
+    {
+      "id": "FA10",
+      "label": "ฮาลาล",
+      "en": "Halal",
+      "SO": "SO1;SO4",
+      "candidates": 50,
+      "anchors": 9,
+      "latentReview": 41,
+      "handoffCandidates": 50,
+      "handoffAnchors": 9,
+      "match": true
+    },
+    {
+      "id": "FA11",
+      "label": "เศรษฐกิจสร้างสรรค์",
+      "en": "Creative Economy",
+      "SO": "SO5",
+      "candidates": 23,
+      "anchors": 11,
+      "latentReview": 12,
+      "handoffCandidates": 23,
+      "handoffAnchors": 11,
+      "match": true
+    },
+    {
+      "id": "FA12",
+      "label": "การท่องเที่ยว",
+      "en": "Tourism",
+      "SO": "SO5",
+      "candidates": 126,
+      "anchors": 93,
+      "latentReview": 33,
+      "handoffCandidates": 126,
+      "handoffAnchors": 93,
+      "match": true
+    }
+  ],
+  "hashes": [
+    {
+      "file": "data/classification_framework.csv",
+      "expected": "d8460a8baaa6632d694055b36f657bdae4169c2026acd2a8ce6fb6c600150833",
+      "actual": "d8460a8baaa6632d694055b36f657bdae4169c2026acd2a8ce6fb6c600150833"
+    },
+    {
+      "file": "data/collaboration_edges.csv",
+      "expected": "89cda36c47dc9d9960e48a4aa501ff78b76dcdafbc38a86840dfbc1aed4e7f22",
+      "actual": "89cda36c47dc9d9960e48a4aa501ff78b76dcdafbc38a86840dfbc1aed4e7f22"
+    },
+    {
+      "file": "data/external_memberships.csv",
+      "expected": "9e7bc6b06f04c51b4763c07e1c349a883d153d2933b7a334891e1b6b21aeb69d",
+      "actual": "9e7bc6b06f04c51b4763c07e1c349a883d153d2933b7a334891e1b6b21aeb69d"
+    },
+    {
+      "file": "data/focus_area_summary.csv",
+      "expected": "a36b102f7c7384f38bd89152ab9466348485fa841328ca603f174329771a0490",
+      "actual": "a36b102f7c7384f38bd89152ab9466348485fa841328ca603f174329771a0490"
+    },
+    {
+      "file": "data/focus_areas.csv",
+      "expected": "efdd4d9fd197cfbd7fa3937cf4138fd79bc95eeb04bab54897b0d07f90640bc0",
+      "actual": "efdd4d9fd197cfbd7fa3937cf4138fd79bc95eeb04bab54897b0d07f90640bc0"
+    },
+    {
+      "file": "data/network_focus_area_summary.csv",
+      "expected": "94ed1c9eb6133f6405050d96a65920b7fb46ce0e37f34ccf06ae1c88b34662d5",
+      "actual": "94ed1c9eb6133f6405050d96a65920b7fb46ce0e37f34ccf06ae1c88b34662d5"
+    },
+    {
+      "file": "data/network_person_summary.csv",
+      "expected": "87a4927f398802eb8c86f93021dd51f0960074bf79926ec1ec9422c66513b39b",
+      "actual": "87a4927f398802eb8c86f93021dd51f0960074bf79926ec1ec9422c66513b39b"
+    },
+    {
+      "file": "data/no_candidate_review.csv",
+      "expected": "452f6334bf4b029bddcc0f1a5e00a220963cd509399c1b56b10cb47b10eb9630",
+      "actual": "452f6334bf4b029bddcc0f1a5e00a220963cd509399c1b56b10cb47b10eb9630"
+    },
+    {
+      "file": "data/person_area_profiles.csv",
+      "expected": "796aaf77c76d8f5830e9c30623fc6534d29575f45eab7dde82219283e8f3d9bc",
+      "actual": "796aaf77c76d8f5830e9c30623fc6534d29575f45eab7dde82219283e8f3d9bc"
+    },
+    {
+      "file": "data/person_area_project_evidence.csv",
+      "expected": "52c86f98d3076950836518e0f9f79f4b81713c07c6d1b937d07299cf6e011f14",
+      "actual": "52c86f98d3076950836518e0f9f79f4b81713c07c6d1b937d07299cf6e011f14"
+    },
+    {
+      "file": "data/person_project_relations.csv",
+      "expected": "a1b3b87eac02f8c01bf9c9f4017c74d9d77596c20d30b15790d8207466001c54",
+      "actual": "a1b3b87eac02f8c01bf9c9f4017c74d9d77596c20d30b15790d8207466001c54"
+    },
+    {
+      "file": "data/persons.csv",
+      "expected": "acf86847afa5c6652cddc6bea4115fa40e4fd229fa0f6582e34613d2c67f534e",
+      "actual": "acf86847afa5c6652cddc6bea4115fa40e4fd229fa0f6582e34613d2c67f534e"
+    },
+    {
+      "file": "data/project_area_candidates.csv",
+      "expected": "1ad5b85adc6a12ebfd239542b72cf39aafdfcf8d03a6c1925c132b35dc2bad97",
+      "actual": "1ad5b85adc6a12ebfd239542b72cf39aafdfcf8d03a6c1925c132b35dc2bad97"
+    },
+    {
+      "file": "data/project_area_scores.csv",
+      "expected": "c4ff7630f9f3e71a72b3cfb0ee189730c8353315f808802513b006943cde4337",
+      "actual": "c4ff7630f9f3e71a72b3cfb0ee189730c8353315f808802513b006943cde4337"
+    },
+    {
+      "file": "data/project_mapping_summary.csv",
+      "expected": "7ba0788380423ea8d32fc8f637565637adeaec162e077a51a38d518043c38e06",
+      "actual": "7ba0788380423ea8d32fc8f637565637adeaec162e077a51a38d518043c38e06"
+    },
+    {
+      "file": "data/projects.csv",
+      "expected": "8942a038821c55318b0bd7d8e6d3351ab5e0c3fb5b29f0585f0816302baa223c",
+      "actual": "8942a038821c55318b0bd7d8e6d3351ab5e0c3fb5b29f0585f0816302baa223c"
+    },
+    {
+      "file": "data/review_queue.csv",
+      "expected": "f9ac6cbaf4bab29607ef771a753dff7609b548b25528ff75de8772c94b0b0494",
+      "actual": "f9ac6cbaf4bab29607ef771a753dff7609b548b25528ff75de8772c94b0b0494"
+    },
+    {
+      "file": "data/rule_evidence.csv",
+      "expected": "97d43a31761f2c5567b7c59a7f2fa0783be3b968d9f13ba42ad9a3d632cde924",
+      "actual": "97d43a31761f2c5567b7c59a7f2fa0783be3b968d9f13ba42ad9a3d632cde924"
+    },
+    {
+      "file": "data/unresolved_project_relations.csv",
+      "expected": "1d1b6211178431ca7d76dd3d0b6a688c51d2b64490f388b5895dd7b99ad4ccc6",
+      "actual": "1d1b6211178431ca7d76dd3d0b6a688c51d2b64490f388b5895dd7b99ad4ccc6"
+    }
+  ],
+  "career": {
+    "EARLY_CAREER_CANDIDATE_UNVERIFIED": 393,
+    "UNKNOWN_NO_HISTORY": 2035,
+    "OVER_5Y_OBSERVED": 938
+  },
+  "cancelled": 0,
+  "noCandidate": 1761,
+  "multilabel": 1036,
+  "reviewQueue": 135,
+  "existingExpertLabels": 0,
+  "unresolvedKeys": 181,
+  "unresolvedMemberships": 594,
+  "externalMemberships": 211
+}

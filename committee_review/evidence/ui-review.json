@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-01T09:28:38.353Z",
+  "base": "http://127.0.0.1:8765",
+  "method": "Isolated real Chrome headless / CDP, existing UI, no review writes or source changes",
+  "results": [
+    {
+      "view": "Research Overview",
+      "status": "PASS",
+      "check": "4 live KPIs, 3850 projects, full page career and unresolved counts"
+    },
+    {
+      "view": "Strategic Focus Areas",
+      "status": "PASS",
+      "check": "12 areas, summary/no candidate, FA02 scope/exclusions and project evidence"
+    },
+    {
+      "view": "Landscape & Network",
+      "status": "PASS",
+      "check": "FA02/year2569 filters, graph and person evidence interaction"
+    },
+    {
+      "view": "AI Matchmaker",
+      "status": "PASS",
+      "check": "Exact original query returned 30 people; first PERSON-02659 agrees with API; quality concern retained"
+    },
+    {
+      "view": "Team Builder",
+      "status": "PASS",
+      "check": "Exact query 1 member; manually decomposed three skills 3 members, adjustment; coverage is lexical only"
+    }
+  ],
+  "exceptions": [],
+  "network": [
+    {
+      "path": "/api/meta",
+      "status": 200
+    },
+    {
+      "path": "/favicon.ico",
+      "status": 404
+    },
+    {
+      "path": "/api/overview",
+      "status": 200
+    },
+    {
+      "path": "/api/strategic",
+      "status": 200
+    },
+    {
+      "path": "/api/classification-summary",
+      "status": 200
+    },
+    {
+      "path": "/api/strategic",
+      "status": 200
+    },
+    {
+      "path": "/api/projects",
+      "status": 200
+    },
+    {
+      "path": "/api/classification-summary",
+      "status": 200
+    },
+    {
+      "path": "/api/network",
+      "status": 200
+    },
+    {
+      "path": "/api/profile",
+      "status": 200
+    },
+    {
+      "path": "/api/match",
+      "status": 200
+    },
+    {
+      "path": "/api/match",
+      "status": 200
+    },
+    {
+      "path": "/api/team",
+      "status": 200
+    },
+    {
+      "path": "/api/team",
+      "status": 200
+    }
+  ]
+}

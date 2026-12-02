@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='lib/strategic-intelligence.mjs';let s=fs.readFileSync(p,'utf8');s=s.replace("...(authorized?{affiliationOptions:this.affiliations.faculties()}:{}),affiliationNote:AFFILIATION_NOTE","...(authorized?{affiliationOptions:this.affiliations.faculties(),affiliationNote:AFFILIATION_NOTE}:{})");fs.writeFileSync(p,s);

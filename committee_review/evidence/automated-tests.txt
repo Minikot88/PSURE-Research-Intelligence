@@ -1,0 +1,22 @@
+✔ actual data integrity report passes all checks (4.9841ms)
+✔ CSV handles embedded newlines and escaped quotes (1.4129ms)
+✔ career inclusive boundary and unknown (0.2204ms)
+✔ ranking follows content rather than publication counts (3.4413ms)
+✔ no evidence gives no project, person or forced team (102.1468ms)
+✔ actual match deduplicates PERSON_KEY and preserves roles/project evidence (20.8129ms)
+✔ multi-label and no-match are retained (3.621ms)
+✔ network filtered edges recompute evidence and weights (10.4841ms)
+✔ full network agrees with handoff and isolates (25.3644ms)
+✔ team coverage, gaps, dedup and manual selection (89.4512ms)
+✔ privacy redacts common free-text identifiers and API excludes source personnel fields (1.0922ms)
+✔ cancelled and terminated input excluded predicate (0.9504ms)
+✔ API smoke all five views and static deny-list (238.9509ms)
+✔ review mutation rejects missing local token (8.5767ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7075.071

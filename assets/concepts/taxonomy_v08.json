@@ -1,0 +1,1526 @@
+{
+  "version": "typed-concepts-v0.8",
+  "types": [
+    "RESEARCH_DOMAIN",
+    "RESEARCH_TOPIC",
+    "RESEARCH_METHOD",
+    "RESEARCH_TECHNOLOGY",
+    "RESEARCH_OBJECTIVE",
+    "GEOGRAPHIC_CONTEXT",
+    "POPULATION_OR_TARGET_GROUP",
+    "OTHER_OR_UNCERTAIN"
+  ],
+  "roots": [
+    {
+      "id": "group-agriculture",
+      "label": "พืช สัตว์ และระบบการผลิตเกษตร",
+      "areas": [
+        "FA01"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-food-systems",
+      "label": "อาหาร คุณภาพ และสารชีวภาพ",
+      "areas": [
+        "FA02"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-wellbeing",
+      "label": "สุขภาวะและการส่งเสริมสุขภาพ",
+      "areas": [
+        "FA03"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-elderly-care",
+      "label": "การดูแลและคุณภาพชีวิตวัยสูงอายุ",
+      "areas": [
+        "FA04"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-medical-care",
+      "label": "ชีวการแพทย์ การรักษา และการดูแล",
+      "areas": [
+        "FA05"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-ocean-life",
+      "label": "ระบบนิเวศและทรัพยากรทะเล",
+      "areas": [
+        "FA06"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-climate-carbon",
+      "label": "ภูมิอากาศและการจัดการคาร์บอน",
+      "areas": [
+        "FA07"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-learning",
+      "label": "การเรียนรู้ ภาษา และระบบการศึกษา",
+      "areas": [
+        "FA08"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-peace-society",
+      "label": "สันติภาพ ความขัดแย้ง และสังคม",
+      "areas": [
+        "FA09"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-creative-culture",
+      "label": "ทุนวัฒนธรรมและเศรษฐกิจสร้างสรรค์",
+      "areas": [
+        "FA11"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-tourism-services",
+      "label": "การท่องเที่ยวและบริการ",
+      "areas": [
+        "FA12"
+      ],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-materials-energy",
+      "label": "วัสดุ พลังงาน และเทคโนโลยีการผลิต",
+      "areas": [],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-environment-water",
+      "label": "น้ำและสิ่งแวดล้อม",
+      "areas": [],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-industrial-systems",
+      "label": "โซ่อุปทานและระบบเศรษฐกิจ",
+      "areas": [],
+      "relationship": "CURATED_ORGANIZING_RULE_NOT_EXPERT_HIERARCHY"
+    },
+    {
+      "id": "group-halal-products",
+      "label": "ผลิตภัณฑ์ฮาลาล",
+      "areas": [
+        "FA10"
+      ]
+    },
+    {
+      "id": "group-halal-services",
+      "label": "บริการและห่วงโซ่คุณค่าฮาลาล",
+      "areas": [
+        "FA10"
+      ]
+    },
+    {
+      "id": "group-halal-assurance",
+      "label": "มาตรฐานและการตรวจพิสูจน์ฮาลาล",
+      "areas": [
+        "FA10"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "id": "concept-natural-rubber",
+      "label": "ยางพารา / Natural rubber",
+      "aliases": [
+        "ยางพารา",
+        "ยางธรรมชาติ",
+        "natural rubber"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-food-safety",
+      "label": "ความปลอดภัยอาหาร / Food safety",
+      "aliases": [
+        "ความปลอดภัยอาหาร",
+        "ความปลอดภัยทางอาหาร",
+        "food safety"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-food-quality",
+      "label": "คุณภาพอาหาร / Food quality",
+      "aliases": [
+        "คุณภาพอาหาร",
+        "คุณภาพของอาหาร",
+        "food quality"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-machine-learning",
+      "label": "การเรียนรู้ของเครื่อง / Machine learning",
+      "aliases": [
+        "การเรียนรู้ของเครื่อง",
+        "การเรียนรู้ด้วยเครื่อง",
+        "machine learning"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-deep-learning",
+      "label": "การเรียนรู้เชิงลึก / Deep learning",
+      "aliases": [
+        "การเรียนรู้เชิงลึก",
+        "deep learning"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-artificial-intelligence",
+      "label": "ปัญญาประดิษฐ์ / Artificial intelligence",
+      "aliases": [
+        "ปัญญาประดิษฐ์",
+        "artificial intelligence"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-computer-vision",
+      "label": "คอมพิวเตอร์วิทัศน์ / Computer vision",
+      "aliases": [
+        "คอมพิวเตอร์วิทัศน์",
+        "computer vision",
+        "machine vision"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-image-processing",
+      "label": "การประมวลผลภาพ / Image processing",
+      "aliases": [
+        "การประมวลผลภาพ",
+        "image processing"
+      ],
+      "type": "RESEARCH_METHOD",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-internet-of-things",
+      "label": "อินเทอร์เน็ตของสรรพสิ่ง / IoT",
+      "aliases": [
+        "อินเทอร์เน็ตของสรรพสิ่ง",
+        "internet of things"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-food-packaging",
+      "label": "บรรจุภัณฑ์อาหาร / Food packaging",
+      "aliases": [
+        "บรรจุภัณฑ์อาหาร",
+        "food packaging"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-food-processing",
+      "label": "การแปรรูปอาหาร / Food processing",
+      "aliases": [
+        "การแปรรูปอาหาร",
+        "food processing"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-shelf-life",
+      "label": "อายุการเก็บรักษา / Shelf life",
+      "aliases": [
+        "อายุการเก็บรักษา",
+        "shelf life",
+        "shelf-life"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-food-fermentation",
+      "label": "การหมัก / Fermentation",
+      "aliases": [
+        "การหมัก",
+        "fermentation"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-probiotics",
+      "label": "โพรไบโอติก / Probiotics",
+      "aliases": [
+        "โพรไบโอติก",
+        "โปรไบโอติก",
+        "probiotic",
+        "probiotics"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-antioxidants",
+      "label": "สารต้านอนุมูลอิสระ / Antioxidants",
+      "aliases": [
+        "สารต้านอนุมูลอิสระ",
+        "antioxidant",
+        "antioxidants",
+        "ฤทธิ์ต้านอนุมูลอิสระ",
+        "ต้านอนุมูลอิสระ"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-bioactive-compounds",
+      "label": "สารออกฤทธิ์ทางชีวภาพ / Bioactive compounds",
+      "aliases": [
+        "สารออกฤทธิ์ทางชีวภาพ",
+        "bioactive compound",
+        "bioactive compounds"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-pathogens",
+      "label": "เชื้อก่อโรค / Pathogens",
+      "aliases": [
+        "เชื้อก่อโรค",
+        "pathogen",
+        "pathogens"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-antimicrobial",
+      "label": "ฤทธิ์ต้านจุลชีพ / Antimicrobial activity",
+      "aliases": [
+        "ฤทธิ์ต้านจุลชีพ",
+        "antimicrobial activity"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-food-systems",
+      "areas": [
+        "FA02"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-microplastics",
+      "label": "ไมโครพลาสติก / Microplastics",
+      "aliases": [
+        "ไมโครพลาสติก",
+        "microplastic",
+        "microplastics"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-environment-water",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-wastewater-treatment",
+      "label": "การบำบัดน้ำเสีย / Wastewater treatment",
+      "aliases": [
+        "การบำบัดน้ำเสีย",
+        "บำบัดน้ำเสีย",
+        "wastewater treatment"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-environment-water",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-water-quality",
+      "label": "คุณภาพน้ำ / Water quality",
+      "aliases": [
+        "คุณภาพน้ำ",
+        "water quality"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-environment-water",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-water-resources",
+      "label": "ทรัพยากรน้ำ / Water resources",
+      "aliases": [
+        "ทรัพยากรน้ำ",
+        "water resources"
+      ],
+      "type": "RESEARCH_DOMAIN",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-climate-change",
+      "label": "การเปลี่ยนแปลงสภาพภูมิอากาศ / Climate change",
+      "aliases": [
+        "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "climate change"
+      ],
+      "type": "RESEARCH_DOMAIN",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-biodiversity",
+      "label": "ความหลากหลายทางชีวภาพ / Biodiversity",
+      "aliases": [
+        "ความหลากหลายทางชีวภาพ",
+        "biodiversity"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-marine-ecosystems",
+      "label": "ระบบนิเวศทางทะเล / Marine ecosystems",
+      "aliases": [
+        "ระบบนิเวศทางทะเล",
+        "marine ecosystem",
+        "marine ecosystems"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-ocean-life",
+      "areas": [
+        "FA06"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-mangroves",
+      "label": "ป่าชายเลน / Mangroves",
+      "aliases": [
+        "ป่าชายเลน",
+        "mangrove",
+        "mangroves"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-ocean-life",
+      "areas": [
+        "FA06"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-coral-reefs",
+      "label": "แนวปะการัง / Coral reefs",
+      "aliases": [
+        "แนวปะการัง",
+        "coral reef",
+        "coral reefs"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-ocean-life",
+      "areas": [
+        "FA06"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-aquaculture",
+      "label": "การเพาะเลี้ยงสัตว์น้ำ / Aquaculture",
+      "aliases": [
+        "การเพาะเลี้ยงสัตว์น้ำ",
+        "aquaculture"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-shrimp",
+      "label": "กุ้งขาว / White shrimp",
+      "aliases": [
+        "กุ้งขาว",
+        "white shrimp",
+        "litopenaeus vannamei"
+      ],
+      "type": "POPULATION_OR_TARGET_GROUP",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-oil-palm",
+      "label": "ปาล์มน้ำมัน / Oil palm",
+      "aliases": [
+        "ปาล์มน้ำมัน",
+        "oil palm"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-rice",
+      "label": "ข้าว / Rice research",
+      "aliases": [
+        "การปลูกข้าว",
+        "ข้าวพันธุ์",
+        "rice cultivation",
+        "oryza sativa"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-plant-disease",
+      "label": "โรคพืช / Plant disease",
+      "aliases": [
+        "โรคพืช",
+        "plant disease",
+        "plant diseases"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-agriculture",
+      "areas": [
+        "FA01"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-renewable-energy",
+      "label": "พลังงานหมุนเวียน / Renewable energy",
+      "aliases": [
+        "พลังงานหมุนเวียน",
+        "renewable energy"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-solar-energy",
+      "label": "พลังงานแสงอาทิตย์ / Solar energy",
+      "aliases": [
+        "พลังงานแสงอาทิตย์",
+        "solar energy",
+        "photovoltaic"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-biomass",
+      "label": "ชีวมวล / Biomass",
+      "aliases": [
+        "ชีวมวล",
+        "biomass"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-biodiesel",
+      "label": "ไบโอดีเซล / Biodiesel",
+      "aliases": [
+        "ไบโอดีเซล",
+        "biodiesel"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-hydrogen",
+      "label": "พลังงานไฮโดรเจน / Hydrogen energy",
+      "aliases": [
+        "พลังงานไฮโดรเจน",
+        "hydrogen energy",
+        "hydrogen production"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-energy-storage",
+      "label": "การกักเก็บพลังงาน / Energy storage",
+      "aliases": [
+        "การกักเก็บพลังงาน",
+        "energy storage"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-nanomaterials",
+      "label": "วัสดุนาโน / Nanomaterials",
+      "aliases": [
+        "วัสดุนาโน",
+        "nanomaterial",
+        "nanomaterials"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-nanoparticles",
+      "label": "อนุภาคนาโน / Nanoparticles",
+      "aliases": [
+        "อนุภาคนาโน",
+        "nanoparticle",
+        "nanoparticles"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-polymer-composites",
+      "label": "พอลิเมอร์คอมโพสิต / Polymer composites",
+      "aliases": [
+        "พอลิเมอร์คอมโพสิต",
+        "polymer composite",
+        "polymer composites"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-biodegradable",
+      "label": "วัสดุย่อยสลายทางชีวภาพ / Biodegradable materials",
+      "aliases": [
+        "ย่อยสลายทางชีวภาพ",
+        "biodegradable"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-materials-energy",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-cancer",
+      "label": "มะเร็ง / Cancer",
+      "aliases": [
+        "มะเร็ง",
+        "cancer"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-diabetes",
+      "label": "เบาหวาน / Diabetes",
+      "aliases": [
+        "เบาหวาน",
+        "diabetes",
+        "diabetic"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-cardiovascular",
+      "label": "โรคหัวใจและหลอดเลือด / Cardiovascular disease",
+      "aliases": [
+        "โรคหัวใจและหลอดเลือด",
+        "cardiovascular disease"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-mental-health",
+      "label": "สุขภาพจิต / Mental health",
+      "aliases": [
+        "สุขภาพจิต",
+        "mental health"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-wellbeing",
+      "areas": [
+        "FA03"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-elderly-care",
+      "label": "การดูแลผู้สูงอายุ / Elderly care",
+      "aliases": [
+        "การดูแลผู้สูงอายุ",
+        "elderly care",
+        "older adult care"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-elderly-care",
+      "areas": [
+        "FA04"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-rehabilitation",
+      "label": "การฟื้นฟูสมรรถภาพ / Rehabilitation",
+      "aliases": [
+        "การฟื้นฟูสมรรถภาพ",
+        "rehabilitation"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-telemedicine",
+      "label": "การแพทย์ทางไกล / Telemedicine",
+      "aliases": [
+        "การแพทย์ทางไกล",
+        "telemedicine"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-oral-health",
+      "label": "สุขภาพช่องปาก / Oral health",
+      "aliases": [
+        "สุขภาพช่องปาก",
+        "oral health"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-herbal-medicine",
+      "label": "สมุนไพร / Herbal medicine",
+      "aliases": [
+        "สมุนไพร",
+        "herbal medicine",
+        "medicinal plant",
+        "medicinal plants"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-medical-care",
+      "areas": [
+        "FA05"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-sustainable-tourism",
+      "label": "การท่องเที่ยวอย่างยั่งยืน / Sustainable tourism",
+      "aliases": [
+        "การท่องเที่ยวอย่างยั่งยืน",
+        "sustainable tourism"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-tourism-services",
+      "areas": [
+        "FA12"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-community-tourism",
+      "label": "การท่องเที่ยวโดยชุมชน / Community-based tourism",
+      "aliases": [
+        "การท่องเที่ยวโดยชุมชน",
+        "community-based tourism",
+        "community based tourism"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-tourism-services",
+      "areas": [
+        "FA12"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-cultural-heritage",
+      "label": "มรดกวัฒนธรรม / Cultural heritage",
+      "aliases": [
+        "มรดกวัฒนธรรม",
+        "มรดกทางวัฒนธรรม",
+        "cultural heritage"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-creative-culture",
+      "areas": [
+        "FA11"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-digital-literacy",
+      "label": "การรู้เท่าทันดิจิทัล / Digital literacy",
+      "aliases": [
+        "การรู้เท่าทันดิจิทัล",
+        "digital literacy"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-learning-outcomes",
+      "label": "ผลสัมฤทธิ์ทางการเรียน / Learning outcomes",
+      "aliases": [
+        "ผลสัมฤทธิ์ทางการเรียน",
+        "learning outcomes",
+        "สัมฤทธิ์ทางการเรียน"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-peacebuilding",
+      "label": "การสร้างสันติภาพ / Peacebuilding",
+      "aliases": [
+        "การสร้างสันติภาพ",
+        "peacebuilding",
+        "peace building"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-peace-society",
+      "areas": [
+        "FA09"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-social-inequality",
+      "label": "ความเหลื่อมล้ำทางสังคม / Social inequality",
+      "aliases": [
+        "ความเหลื่อมล้ำทางสังคม",
+        "social inequality"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-peace-society",
+      "areas": [
+        "FA09"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-supply-chain",
+      "label": "โซ่อุปทาน / Supply chain",
+      "aliases": [
+        "โซ่อุปทาน",
+        "ห่วงโซ่อุปทาน",
+        "supply chain"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-circular-economy",
+      "label": "เศรษฐกิจหมุนเวียน / Circular economy",
+      "aliases": [
+        "เศรษฐกิจหมุนเวียน",
+        "circular economy"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-creative-economy",
+      "label": "เศรษฐกิจสร้างสรรค์ / Creative economy",
+      "aliases": [
+        "เศรษฐกิจสร้างสรรค์",
+        "creative economy"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-creative-culture",
+      "areas": [
+        "FA11"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-cultural-capital",
+      "label": "ทุนวัฒนธรรม / Cultural capital",
+      "aliases": [
+        "ทุนวัฒนธรรม",
+        "ทุนทางวัฒนธรรม",
+        "cultural capital"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-creative-culture",
+      "areas": [
+        "FA11"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-carbon-footprint",
+      "label": "คาร์บอนฟุตพริ้นท์ / Carbon footprint",
+      "aliases": [
+        "คาร์บอนฟุตพริ้นท์",
+        "คาร์บอนฟุตพริ้นต์",
+        "carbon footprint"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-climate-carbon",
+      "areas": [
+        "FA07"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-carbon-sequestration",
+      "label": "การกักเก็บคาร์บอน / Carbon sequestration",
+      "aliases": [
+        "การกักเก็บคาร์บอน",
+        "กักเก็บคาร์บอน",
+        "carbon sequestration"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-climate-carbon",
+      "areas": [
+        "FA07"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-blue-carbon",
+      "label": "คาร์บอนสีน้ำเงิน / Blue carbon",
+      "aliases": [
+        "คาร์บอนสีน้ำเงิน",
+        "blue carbon"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-climate-carbon",
+      "areas": [
+        "FA07"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-seagrass",
+      "label": "หญ้าทะเล / Seagrass",
+      "aliases": [
+        "หญ้าทะเล",
+        "seagrass"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-ocean-life",
+      "areas": [
+        "FA06"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-seaweed",
+      "label": "สาหร่ายทะเล / Seaweed",
+      "aliases": [
+        "สาหร่ายทะเล",
+        "seaweed",
+        "seaweeds"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-ocean-life",
+      "areas": [
+        "FA06"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-older-adults",
+      "label": "ผู้สูงอายุ / Older adults",
+      "aliases": [
+        "ผู้สูงอายุ",
+        "older adults",
+        "elderly people"
+      ],
+      "type": "POPULATION_OR_TARGET_GROUP",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-higher-education",
+      "label": "อุดมศึกษา / Higher education",
+      "aliases": [
+        "อุดมศึกษา",
+        "higher education"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-english-teaching",
+      "label": "การสอนภาษาอังกฤษ / English language teaching",
+      "aliases": [
+        "การสอนภาษาอังกฤษ",
+        "english language teaching"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-active-learning",
+      "label": "การเรียนรู้เชิงรุก / Active learning",
+      "aliases": [
+        "การเรียนรู้เชิงรุก",
+        "active learning"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-blended-learning",
+      "label": "การเรียนรู้แบบผสมผสาน / Blended learning",
+      "aliases": [
+        "การเรียนรู้แบบผสมผสาน",
+        "blended learning"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-learning",
+      "areas": [
+        "FA08"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-health-promotion",
+      "label": "การส่งเสริมสุขภาพ / Health promotion",
+      "aliases": [
+        "การส่งเสริมสุขภาพ",
+        "health promotion"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-wellbeing",
+      "areas": [
+        "FA03"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-cultural-tourism",
+      "label": "การท่องเที่ยวเชิงวัฒนธรรม / Cultural tourism",
+      "aliases": [
+        "การท่องเที่ยวเชิงวัฒนธรรม",
+        "cultural tourism"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-tourism-services",
+      "areas": [
+        "FA12"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-peace-process",
+      "label": "กระบวนการสันติภาพ / Peace process",
+      "aliases": [
+        "กระบวนการสันติภาพ",
+        "peace process"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-peace-society",
+      "areas": [
+        "FA09"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-conflict-resolution",
+      "label": "การจัดการความขัดแย้ง / Conflict resolution",
+      "aliases": [
+        "การจัดการความขัดแย้ง",
+        "การแก้ไขความขัดแย้ง",
+        "conflict resolution"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-peace-society",
+      "areas": [
+        "FA09"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-social-participation",
+      "label": "การมีส่วนร่วมของประชาชน / Public participation",
+      "aliases": [
+        "การมีส่วนร่วมของประชาชน",
+        "public participation",
+        "community participation"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-peace-society",
+      "areas": [
+        "FA09"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-entrepreneurship",
+      "label": "ผู้ประกอบการ / Entrepreneurship",
+      "aliases": [
+        "ผู้ประกอบการ",
+        "entrepreneurship"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-creative-culture",
+      "areas": [
+        "FA11"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-logistics",
+      "label": "โลจิสติกส์ / Logistics",
+      "aliases": [
+        "โลจิสติกส์",
+        "logistics"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-electrochemistry",
+      "label": "อิมพีแดนซ์สเปกโทรสโกปี / Impedance spectroscopy",
+      "aliases": [
+        "อิมพีแดนซ์สเปกโทรสโกปี",
+        "impedance spectroscopy"
+      ],
+      "type": "RESEARCH_METHOD",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-tourism-research",
+      "label": "การท่องเที่ยว / Tourism research",
+      "aliases": [
+        "การท่องเที่ยว",
+        "tourism research"
+      ],
+      "type": "RESEARCH_DOMAIN",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-social-wellbeing",
+      "label": "สุขภาวะ / Well-being",
+      "aliases": [
+        "สุขภาวะ",
+        "social well-being"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-wellbeing",
+      "areas": [
+        "FA03"
+      ],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-randomized-trial",
+      "label": "การทดลองแบบสุ่ม / Randomized trial",
+      "aliases": [
+        "การทดลองแบบสุ่ม",
+        "randomized controlled trial",
+        "randomised controlled trial"
+      ],
+      "type": "RESEARCH_METHOD",
+      "parent": "group-industrial-systems",
+      "areas": [],
+      "source": "assets/topics/concepts.json v0.7 explicit alias vocabulary"
+    },
+    {
+      "id": "concept-halal-domain",
+      "label": "ฮาลาล / Halal",
+      "aliases": [
+        "ฮาลาล",
+        "ฮะลาล",
+        "หะลาล",
+        "halal"
+      ],
+      "type": "RESEARCH_DOMAIN",
+      "parent": "group-halal-products",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-food",
+      "label": "อาหารฮาลาล / Halal food",
+      "aliases": [
+        "อาหารฮาลาล",
+        "halal food",
+        "halal foods"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-products",
+      "areas": [
+        "FA10",
+        "FA02"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-cosmetics",
+      "label": "เครื่องสำอางฮาลาล / Halal cosmetics",
+      "aliases": [
+        "เครื่องสำอางฮาลาล",
+        "halal cosmetics",
+        "halal cosmetic"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-products",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-tourism",
+      "label": "การท่องเที่ยวฮาลาล / Halal tourism",
+      "aliases": [
+        "การท่องเที่ยวฮาลาล",
+        "halal tourism",
+        "muslim-friendly tourism",
+        "muslim friendly tourism"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-services",
+      "areas": [
+        "FA10",
+        "FA12"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-certification",
+      "label": "การรับรองและมาตรฐานฮาลาล / Halal certification",
+      "aliases": [
+        "การรับรองฮาลาล",
+        "มาตรฐานฮาลาล",
+        "halal certification",
+        "halal assurance",
+        "halal standard"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-assurance",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-logistics",
+      "label": "ห่วงโซ่อุปทานฮาลาล / Halal supply chain",
+      "aliases": [
+        "ห่วงโซ่อุปทานฮาลาล",
+        "halal supply chain",
+        "halal logistics"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-services",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes",
+      "broaderConcepts": [
+        "concept-supply-chain",
+        "concept-logistics"
+      ]
+    },
+    {
+      "id": "concept-halal-authentication",
+      "label": "การตรวจพิสูจน์ฮาลาล / Halal authentication",
+      "aliases": [
+        "ตรวจสอบฮาลาล",
+        "halal authentication",
+        "halal detection",
+        "halal traceability"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-assurance",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-halal-pharmaceutical",
+      "label": "ยาฮาลาล / Halal pharmaceutical",
+      "aliases": [
+        "ยาฮาลาล",
+        "halal pharmaceutical"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-halal-products",
+      "areas": [
+        "FA10"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-pls-sem",
+      "label": "PLS-SEM / โมเดลสมการโครงสร้าง",
+      "aliases": [
+        "PLS-SEM",
+        "partial least squares structural equation",
+        "โมเดลสมการโครงสร้าง"
+      ],
+      "type": "RESEARCH_METHOD",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-artificial-neural-network",
+      "label": "โครงข่ายประสาทเทียม / Artificial neural network",
+      "aliases": [
+        "artificial neural network",
+        "artificial neural networks",
+        "โครงข่ายประสาทเทียม",
+        "โครงข่ายใยประสาทเทียม"
+      ],
+      "type": "RESEARCH_TECHNOLOGY",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-southern-border",
+      "label": "จังหวัดชายแดนภาคใต้ / Southern border provinces",
+      "aliases": [
+        "southern border provinces",
+        "จังหวัดชายแดนภาคใต้",
+        "ชายแดนใต้"
+      ],
+      "type": "GEOGRAPHIC_CONTEXT",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-muslim-population",
+      "label": "ประชากรมุสลิม / Muslim population",
+      "aliases": [
+        "มุสลิม",
+        "muslim population",
+        "muslim consumers"
+      ],
+      "type": "POPULATION_OR_TARGET_GROUP",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-patients",
+      "label": "ผู้ป่วย / Patients",
+      "aliases": [
+        "ผู้ป่วย",
+        "patients"
+      ],
+      "type": "POPULATION_OR_TARGET_GROUP",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-quality-inspection",
+      "label": "การตรวจสอบคุณภาพ / Quality inspection",
+      "aliases": [
+        "ตรวจสอบคุณภาพ",
+        "quality inspection"
+      ],
+      "type": "RESEARCH_OBJECTIVE",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-efficiency-improvement",
+      "label": "การเพิ่มประสิทธิภาพ / Efficiency improvement",
+      "aliases": [
+        "เพิ่มประสิทธิภาพ",
+        "efficiency improvement"
+      ],
+      "type": "RESEARCH_OBJECTIVE",
+      "parent": null,
+      "areas": [],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    },
+    {
+      "id": "concept-climate-adaptation",
+      "label": "การปรับตัวต่อภูมิอากาศ / Climate adaptation",
+      "aliases": [
+        "ปรับตัวต่อการเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "climate adaptation",
+        "climate change adaptation"
+      ],
+      "type": "RESEARCH_TOPIC",
+      "parent": "group-climate-carbon",
+      "areas": [
+        "FA07"
+      ],
+      "source": "v0.8 curated explicit vocabulary; no project IDs or outcomes"
+    }
+  ]
+}
