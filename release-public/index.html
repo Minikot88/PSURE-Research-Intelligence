@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PSURE</title>
+    <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/executive.css">
+<link rel="stylesheet" href="/presentation-v092.css"></head>
+
+<body>
+    <aside>
+        <div class="brand">P<span>◈</span>SURE</div>
+        <p>Phase 2 · Research snapshot</p>
+        <nav id="nav"></nav>
+        <div class="aside-foot">PRPM SNAPSHOT<br><strong>01 ธันวาคม 2569</strong><br>Research evidence snapshot<br>12
+            หมุดหมาย = Use Case 01</div>
+    </aside>
+    <main>
+        <header>
+            <div><small>PSURE</small>
+                <h1 id="heading">ภาพรวมงานวิจัย</h1>
+                <p>จากหลักฐานโครงการ สู่การค้นหาความเชี่ยวชาญและความร่วมมือ</p>
+            </div><span id="editionBadge" class="pill">● RESEARCH PROTOTYPE</span>
+        </header>
+        <p id="dataScope" class="data-scope">ข้อมูลโครงการวิจัยย้อนหลัง 5 ปีงบประมาณ พ.ศ. 2565–2569 จากระบบ PRPM ณ วันที่ 1 ธันวาคม 2569</p>
+        <div class="context-tools"><span class="analysis-status">ผลการวิเคราะห์เบื้องต้น <button class="info-trigger" data-info="preliminary" aria-label="ข้อจำกัดของผลวิเคราะห์" aria-expanded="false">ⓘ</button></span><button data-information="data">เกี่ยวกับข้อมูล</button><button data-information="method">วิธีการวิเคราะห์</button><button data-information="limits">ข้อจำกัดของผลวิเคราะห์</button></div>
+        <section class="filters"><label>ปีงบประมาณ<select id="year">
+                    <option value="">ทุกปี</option>
+                </select></label><label>คณะเจ้าของโครงการ<select id="faculty">
+                    <option value="">ทุกคณะ</option>
+                </select></label><label>หมุดหมายเชิงยุทธศาสตร์<select id="area">
+                    <option value="">ภาพรวมทั้งหมด</option>
+                </select></label><label id="sharedEvidenceControl" hidden>ขอบเขตหลักฐานที่ใช้วิเคราะห์<select id="sharedEvidence"><option value="context">สอดคล้องตามบริบท (ค่าเริ่มต้น)</option><option value="partial">เกี่ยวข้องบางส่วน</option><option value="review">รอตรวจทาน</option><option value="insufficient">หลักฐานไม่พอในรายการเดิม</option><option value="unclassified">ยังไม่มีหมุดหมายรองรับ</option><option value="all">หลักฐานทั้งหมดสำหรับตรวจทาน</option><option value="accepted">คนตรวจ: ควรรวม</option><option value="rejected">คนตรวจ: ควรตัดออก</option><option value="uncertain">คนตรวจ: ยังไม่แน่ใจ</option><option value="anchor">เกณฑ์คำสำคัญรุ่นเดิม — เปรียบเทียบ</option><option value="lsa">ความคล้ายคลึงรุ่นเดิม — เปรียบเทียบ</option></select></label><button id="apply">ใช้ตัวกรอง</button><button id="clearFilters">ล้างตัวกรอง</button></section>
+        <p id="selectedScope" aria-live="polite"></p><div class="quick-views"><span>มุมมองด่วน</span><button data-quick-area="">ภาพรวมทั้งหมด</button><button data-quick-area="FA05">การแพทย์</button><button data-quick-area="FA01">การเกษตร</button><button data-quick-area="FA02">อาหาร</button><button data-quick-area="FA10">ฮาลาล</button></div><p id="method" class="muted"></p>
+        <div id="error" role="alert"></div>
+        <section id="content" aria-live="polite">กำลังโหลดข้อมูล…</section>
+        <dialog id="detail"><button id="close">ปิด ×</button>
+            <div id="detailContent"></div>
+        </dialog>
+        <footer>PSURE Phase 2 · 12 หมุดหมายเป็นหนึ่งกรณีการใช้ประโยชน์ · สำหรับการนำเสนอภายใน</footer>
+    </main>
+    <dialog id="information" class="information-dialog" aria-labelledby="informationTitle"><button id="closeInformation" class="close-dialog">ปิด ×</button><h2 id="informationTitle">ข้อมูลและวิธีการวิเคราะห์</h2><div class="info-body"><section data-section="data"><p>Interactive Prototype v0.9.2 · ประชากรที่ใช้วิเคราะห์ยังอยู่ระหว่างการตรวจรับนิยามจากเจ้าของข้อมูล ไม่ยืนยันสถานะบุคลากร HR ปัจจุบัน รายละเอียดคุณภาพข้อมูลเก็บในชุดรายงานสำหรับเจ้าของข้อมูล</p><h3>ขอบเขตข้อมูล</h3><p>PRPM Snapshot ณ วันที่ 1 ธันวาคม 2569 · ปีงบประมาณ 2565–2569</p><p>ฐานข้อมูลเต็ม <span id="baseProjectCount">กำลังอ่านข้อมูล</span> โครงการ · <span id="basePersonCount">กำลังอ่านข้อมูล</span> นักวิจัย PSU ที่เชื่อมโยงได้ (ก่อนใช้ตัวกรอง)</p><p>นับบุคคลไม่ซ้ำจากข้อมูลสมาชิกโครงการภายใต้เกณฑ์ประชากรที่อยู่ระหว่างการตรวจรับ ไม่ยืนยันบุคลากร HR ปัจจุบัน</p><p>คณะเจ้าของโครงการไม่ใช่ต้นสังกัดบุคคล และ 12 หมุดหมายเป็นหนึ่งกรณีการใช้ประโยชน์ของ PSURE Phase 2</p></section><section data-section="method"><h3>วิธีการวิเคราะห์</h3><p>จัดเตรียมและทำความสะอาดข้อความ วิเคราะห์คำและวลีภาษาไทย–อังกฤษ ใช้ Contextual Rules และ Explicit Concept Taxonomy เพื่อจำแนกความสอดคล้องกับหมุดหมายและเชื่อมโครงการกับนักวิจัย</p><p>วิเคราะห์เครือข่ายจากการร่วมโครงการจริง และสกัดหลักฐานพื้นที่จากข้อความ รุ่นปัจจุบันไม่ได้ใช้ LLM หรือ pretrained embedding</p><p>ทุกเมนูใช้ shared scope เดียวกันจาก v0.8.2 การปรับหน้าจอไม่เปลี่ยน classification algorithm หรือความแม่นยำทางวิชาการ</p></section><section data-section="limits"><h3>ข้อจำกัดของผลวิเคราะห์</h3><ul><li>ผลวิเคราะห์เบื้องต้น ยังไม่มี expert accuracy evaluation</li><li>คะแนนความเกี่ยวข้องไม่ใช่ความน่าจะเป็นหรือค่าความแม่นยำ</li><li>อายุงานอ้างอิงประวัติแรกสุดที่พบ ยังไม่ยืนยันวันเริ่มงานครั้งแรก</li><li>ต้นสังกัด PRPM ยังไม่ได้ยืนยันจาก HR</li><li>พื้นที่จากหลักฐานข้อความ ยังไม่ได้ยืนยันสถานที่จริง</li><li>โครงการและนักวิจัยอาจเกี่ยวข้องหลายหมุดหมาย ห้ามรวมยอดหมวดเป็นจำนวนทั้งหมดโดยตรง</li><li>ข้อมูลบางส่วนยังไม่สมบูรณ์ เครือข่ายไม่ยืนยันความพร้อมหรือความเชี่ยวชาญ</li></ul></section></div></dialog>
+    <script type="module" src="/app.js"></script>
+</body>
+
+</html>

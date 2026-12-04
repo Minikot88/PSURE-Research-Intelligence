@@ -1,0 +1,12 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {formatRecord,displayCase,PresentationNames,canonical} from '../staging/v092/names.mjs';
+const results=[],test=(name,fn)=>{try{fn();results.push({name,status:'PASS'});}catch{results.push({name,status:'FAIL',error:'Case rule assertion failed; values suppressed'});}},r=(name,aliases=[])=>({PERSON_KEY:'UNIT',DISPLAY_NAME:name,DISPLAY_NAME_LANGUAGE:'en',DISPLAY_NAME_STATUS:'SOURCE_NAME_RESOLVED',SEARCH_ALIASES:aliases});
+test('Observed mixed-case same-name evidence preferred',()=>assert.equal(formatRecord(r('ANNA MCDONALD',['Prof. Anna McDonald'])).name,'Anna McDonald'));
+test('No cross-person/spelling substitution from aliases',()=>assert.equal(formatRecord(r('ANNA EXAMPLE',['Anne Example'])).name,'Anna Example'));
+test('Case-only fallback preserves hyphens/apostrophes/accents',()=>assert.equal(displayCase("ÉLODIE JEAN-LUC D'ARCY"),"Élodie Jean-Luc D'Arcy"));
+test('Observed foreign casing retained',()=>assert.equal(formatRecord(r('ANNA VAN DER WAALS',['Anna van der Waals'])).name,'Anna van der Waals'));
+test('Initials and observed roman suffix preserve characters',()=>assert.equal(displayCase('A. B. EXAMPLE III'),'A. B. Example III'));
+test('Already mixed-case names untouched',()=>assert.equal(formatRecord(r('Anne O’Neil')).name,'Anne O’Neil'));
+test('Two unresolved source names remain key fallbacks, not invented display names',()=>{const n=new PresentationNames({enabled:true,rows:[{...r(''),DISPLAY_NAME_STATUS:'PERSON_KEY_FALLBACK'}]});assert.ok(!n.selected('UNIT').displayName);});
+test('Capability-off never returns formatted names',()=>{const n=new PresentationNames({enabled:false,rows:[r('ANNA EXAMPLE')]});assert.ok(!n.selected('UNIT').displayName);});
+test('Search remains case-insensitive and source spelling identical',()=>{const n=new PresentationNames({enabled:true,rows:[r('ANNA EXAMPLE',['Dr. ANNA EXAMPLE'])]});assert.ok(n.searchText('UNIT').includes(canonical('Anna Example')));assert.equal(canonical(n.selected('UNIT').displayName),canonical('ANNA EXAMPLE'));});
+const report={at:new Date().toISOString(),pass:results.filter(r=>r.status==='PASS').length,fail:results.filter(r=>r.status==='FAIL').length,results,fixtures:'Synthetic unit inputs only, never inserted into real dataset or dashboard'};fs.writeFileSync('output/committee_v092_review/evidence/format-tests.json',JSON.stringify(report,null,2));console.log(JSON.stringify({pass:report.pass,fail:report.fail}));process.exitCode=report.fail?1:0;

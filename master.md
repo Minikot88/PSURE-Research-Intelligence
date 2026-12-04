@@ -1,5 +1,53 @@
 # PSURE Phase 2 — Use Case 01
 
+## v0.9.2 Final Presentation Polish — current staging 8769
+- [x] Preserve v0.9.1 baseline, 104 live analytics payloads and 112 protected data/private/source/test files; 7 rollback source copies verified
+- [x] Format 2,122 uppercase names using same-person observed mixed-case evidence; 2,128 English names and 2 unresolved fallbacks retained; source spelling, punctuation, PERSON_KEY and private lookup unchanged
+- [x] Overview career counts, percentages and horizontal bars share scoped PSU denominator with nationality; aligned two-column cards and provisional first-observed-history caveat
+- [x] Explicit all-12-focus comparison, selected-area highlight and year/faculty/evidence scope; no classification changes
+- [x] One header prototype badge; snapshot/preliminary/privacy/Navy–Teal/12selectors/6tabs preserved; menus 4–5 disabled UI/API
+- [x] Fresh 9 format unit + 26 API/privacy + 16 focus-scope checks; 220 named objects checked; 17 Chrome checks including 24 responsive surfaces; 2 additional rendered focus scenarios
+- [x] 104 analytics exact matches and 112 protected hashes unchanged; original 160 regression evidence reused 155 PASS / 5 historical FAIL, no expected-hash changes
+- [x] Review reports, 24 names-off before/after screenshots, run/demo/rollback and source inventory in output/committee_v092_review
+- [ ] Owner resolves 2 name cases, SQL difference 4, 2 nationality reviews and population/current-HR/first-hire/external definitions before main promotion
+
+UI Acceptance PASS; Data Preservation PASS; Data Validation PARTIAL; overall Functional Acceptance PARTIAL (historical 5 failures retained). Committee demo supported for controlled internal staging; Production NOT_READY. Expert accuracy and final live rollback drill NOT_RUN. Main v0.8.3 port 8765 remains unchanged; no Data Foundation rebuild or production/deployment/external AI work.
+
+## v0.9.1 Committee Presentation & Researcher Display — current staging
+- [x] Preserve104exact analytics payloads and104protected original/population files; v0.8.3main8765unchanged
+- [x] Thai scoped demographic counts/percentages; paired Overview career/nationality panels; compact Strategic strip and original12selectors/6tabs
+- [x] Main developer diagnostics removed; prototype/preliminary labels retained; pending population/version in tooltip/About;3menus enabled/4–5disabled
+- [x] Private source-backed title/format/component name resolver:1915→2128English;207title/1format/5component recoveries;2honest fallbacks; no fuzzy/STAFF-only identity merge/legacy transfer
+- [x] Climate PERSON-V09-02815 and01305 resolved; central names/search/profile/geography/network/tooltip and source provenance verified
+- [x]24name unit/26API checks,220named objects,16Chrome checks,24responsive surfaces at1280/1600/1920,8matched-scope comparison captures
+- [x] Original160regression evidence reused155PASS/5historicalFAIL unchanged; current original module/test hashes verified; display fields compared separately
+- [x] Reports/screenshots/rollback in output/committee_v091_review; originalv09staging source/lookup preserved
+- [ ] Owner clarifies2remaining source-name variants and exact legacy crosswalk if needed; existing SQL4/nationality2/HR/population/external governance remains pending
+
+UIAcceptancePASS; DisplayNameValidationPARTIAL(two source cases, rule checksPASS); DataPreservationPASS; DataValidation/overallFunctionalPARTIAL; productionNOT_READY. Actual final rollback/default switch/expert accuracyNOT_RUN. No original data/private lookup/cloud/Docker/production changes or external AI calls.
+
+## v0.9 Final Data Reconciliation — current staging review
+- [x] Owner-approved project scope3922 minus statuses12/13(total72) equals3850; project budgets and v0.8classification retained
+- [x] Exact owner SQL FYconditions emulated locally:2143before /2130after; DB2147difference4 remains owner-side investigation; read-only SQL prepared, DB NOT_RUN
+- [x] Audited91exact nationality source values;9Yreviews examined,7resolved by explicit aliases,2WORY COAST retained; final Thai2083/International45/Review2
+- [x] PSU/STAFF/HR temporal cross-tab;1479provisionally identifiable N_ONLY candidates not confirmed external;402New Researchers provisional
+- [x] New nationality20/source7/staged67checks PASS; Chrome13checks; source diff with28identity/19CSVcomparisons; old160results reused155PASS/5historicalFAIL with unchanged protected sources
+- [x] Final review in output/population_v09_final_reconciliation_review/ with owner-only questions and explicit local switch/rollback plan
+- [ ] Owner approves researcher population/external definitions, resolves SQL4 and nationality2, verifies first hire/current employment, reviews hash baseline governance and migration crosswalk
+
+Main8765 remains v0.8.3. Staging8769 updated only. Project scope approved; population definition pending. No production/deploy/external AI. Actual runtime switch/rollback drill and expert accuracy NOT_RUN. Overall acceptance PARTIAL; controlled staging owner review supported by current evidence.
+
+## v0.9 Original Data Reconciliation — staging only
+- [x] Original3XLSX local text-cell/schema/hash audit; Y2143 before /2130 after project exclusions reproduced; SQL2147 gap4 remains owner review
+- [x] Exact-text USER_ID_CARD grouping, non13/leading-zero support, separate PERSON-V09 namespace; missing/shared/staff-link conflicts retained for review
+- [x] Staged Y population, conservative nationality, earliest observed history, strict same-project Y-Y8944 graph and355communities; original3850projects/budgets/classifier preserved
+- [x] Source-derived private English/affiliation lookups; original theme/navigation/6tabs/privacy retained; menus4–5 disabledUI/API
+- [x] New source7/staged67checks PASS; all160originaltests rerun:155PASS/5historicalhashFAIL unchanged; Chrome3menus/6tabs and before/after anonymous screenshots
+- [x] Owner-review reports, private row lineage, aggregate reconciliation tables and rollback/run instructions in output/population_v09_review/
+- [ ] Owner approval of membership, SQL discrepancy, nationality9review, shared identifiers/STAFF_ID links and verified first-hire/external definitions
+
+Default v0.8.3 localhost8765 and original data/private/source remain unchanged. v0.9 review staging localhost8769 only; no cloud/production/deploy or promotion. Overall acceptance PARTIAL; staging functional checks PASS; expert accuracy NOT_RUN; production NOT_READY. ZIP privacy/integrity results recorded separately before handoff.
+
 ## v0.8.3 Final Content & Visual Polish (current)
 - [x] Currentv083postZIPwording/source/oldZIP/105APIfingerprints/data-privatebackup andfreshbeforeChrome40cases
 - [x] PSUcohorttooltip/external-unresolvedexclusionwithoutchangingcounts;NewResearchers/Over5Years/UnknownCareerStage/WGlabel
@@ -141,3 +189,4 @@ Node.js built-in HTTP server + vanilla browser UI. Python command unavailable. N
 Generated local reports live in ignored output/. Source data are read-only.
 
 Final: 14 automated tests passed, 0 failed; Chrome 5/5 views PASS. output/post-verification.json confirms data hashes unchanged. Internal baseline demo READY. Detailed acceptance and NOT_RUN items in FINAL_REPORT.md. No expert accuracy evaluation, pretrained semantic model, production or deployment. Server remains on 127.0.0.1:8765 for review.
+

@@ -1,3 +1,4 @@
+import {PublicNames} from './lib/public-names.mjs';
 import {geographyPresentation,profilePresentation} from './lib/executive-presentation.mjs';
 import {committeeScope} from './lib/committee-scope.mjs';
 import {loadPresentationConfig,disabledFeature} from './config/presentation.mjs';
@@ -9,7 +10,7 @@ import http from 'node:http'; import fs from 'node:fs'; import crypto from 'node
 import { DisplayNames, normalizeIdentitySearch } from './lib/display-names.mjs';
 import { Geography } from './lib/geography.mjs';
 import { Landscape } from './lib/landscape.mjs';
-const displayNames = new DisplayNames(CLOUD ? {enabled:true,rows:JSON.parse(fs.readFileSync(`${ROOT}/deployment/english-names.json`,'utf8'))} : {}); const affiliations = new Affiliations({ enabled: displayNames.enabled, ...(CLOUD ? {rows:[]} : {}) }), affiliationDirectory = new AffiliationDirectory(affiliations, displayNames);
+const released=CLOUD&&fs.existsSync(`${ROOT}/deployment/release.json`);const displayNames = released?new PublicNames(JSON.parse(fs.readFileSync(`${ROOT}/deployment/public-names.json`,'utf8'))):new DisplayNames(CLOUD ? {enabled:true,rows:JSON.parse(fs.readFileSync(`${ROOT}/deployment/english-names.json`,'utf8'))} : {}); const affiliations = new Affiliations({ enabled: displayNames.enabled, ...(CLOUD ? {rows:released?JSON.parse(fs.readFileSync(`${ROOT}/deployment/affiliations.json`,'utf8')):[]} : {}) }), affiliationDirectory = new AffiliationDirectory(affiliations, displayNames);
 export const presentation = loadPresentationConfig({cloud:CLOUD});
 export const engine = new Engine(); const token = crypto.randomBytes(24).toString('hex');
 export const geography = new Geography(engine.projects), landscape = new Landscape(engine, geography);

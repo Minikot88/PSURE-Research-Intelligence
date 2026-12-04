@@ -12,3 +12,7 @@ Vercel runs api/index.mjs on Node.js and serves public/ as static assets. Cloud 
 Existing historical tests include immutable source hash assertions. Changes to lib/data.mjs intentionally invalidate those historical hash assertions; functional checks should be assessed separately, without rewriting historical evidence.
 
 Public English names were explicitly authorized on 2026-12-02. Run node scripts/prepare-public-names.mjs locally to export only PERSON_KEY and verified single English names. Missing, conflicting and duplicate records retain PERSON_KEY fallback. The UI keeps name display opt-in. Private affiliation files and contact information are not published.
+
+## v0.9.2 release (2026-12-04)
+
+The user approved the localhost:8769 Committee edition for public deployment, including resolved Thai fallback names, affiliation, and aggregate nationality/career statistics. Run node scripts/prepare-v092-deployment.mjs locally, then node scripts/verify-v092-deployment.mjs against localhost:8769. Public source IDs and exact employment dates are excluded. Demographic calculation rows contain project memberships and categories, without person keys or names; the API returns aggregate statistics only. The release keeps Committee feature flags and all12-area comparison behavior. Static files are materialized in release-public/ from the staging asset adapter.
